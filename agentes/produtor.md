@@ -27,6 +27,7 @@ Depois de cada etapa: atualize o status no `pautas.csv`, faça commit e push (`p
 3. Leia o resultado com `creative_get_flow_run_status` (flow_id e session_ids da chamada), esperando alguns segundos entre leituras, até `all_completed`.
 4. Grave o primeiro item de `media` (com `url` e `words`) em `<pasta>/videos/<id>/elevenlabs_resultado.json` e rode `python3 ferramentas/narracao_conector.py <pasta>/videos/<id>`.
 5. Isso já cria `transcricao.json` com o tempo exato de cada palavra: o Animador **pula a etapa de transcrição**.
+6. Se o resultado vier **sem `words`**, baixe o mp3 da `url` para `midia/narracao.mp3` e transcreva: `python3 ferramentas/transcrever.py <pasta>/videos/<id> "" en` (use `pt` no Sabão). Os tempos de cada palavra do roteiro saem de `alinhar()` em `ferramentas/legendas_alinhadas.py`.
 
 ## Rotor Lab (inglês): o que muda
 - Tudo o que vai ao ar é em **inglês americano** (roteiro, narração, legenda, título, descrição). As instruções e os registros continuam em português.
