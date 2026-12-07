@@ -1,0 +1,243 @@
+1
+00:00:00,000 --> 00:00:01,424
+O primeiro motor elétrico
+
+2
+00:00:01,424 --> 00:00:02,848
+da história não movia
+
+3
+00:00:02,848 --> 00:00:04,272
+nada. Era só um
+
+4
+00:00:04,272 --> 00:00:05,696
+fio dando voltas. E
+
+5
+00:00:05,696 --> 00:00:07,120
+quase acabou com a
+
+6
+00:00:07,120 --> 00:00:08,544
+carreira de quem o
+
+7
+00:00:08,544 --> 00:00:08,900
+criou.
+
+8
+00:00:08,900 --> 00:00:10,336
+Lembra do assistente de
+
+9
+00:00:10,336 --> 00:00:11,773
+laboratório na Inglaterra? Ele
+
+10
+00:00:11,773 --> 00:00:13,209
+era filho de ferreiro
+
+11
+00:00:13,209 --> 00:00:14,645
+e foi aprendiz de
+
+12
+00:00:14,645 --> 00:00:16,082
+encadernador dos 14 aos
+
+13
+00:00:16,082 --> 00:00:16,800
+21 anos.
+
+14
+00:00:16,800 --> 00:00:18,236
+Assistiu às palestras de
+
+15
+00:00:18,236 --> 00:00:19,673
+um químico famoso, mandou
+
+16
+00:00:19,673 --> 00:00:21,109
+suas anotações para ele
+
+17
+00:00:21,109 --> 00:00:22,545
+e pediu um emprego.
+
+18
+00:00:22,545 --> 00:00:23,982
+Conseguiu: virou assistente no
+
+19
+00:00:23,982 --> 00:00:24,700
+laboratório dele.
+
+20
+00:00:24,700 --> 00:00:26,133
+Em 1821, pediram a
+
+21
+00:00:26,133 --> 00:00:27,567
+ele um resumo de
+
+22
+00:00:27,567 --> 00:00:29,000
+tudo o que se
+
+23
+00:00:29,000 --> 00:00:30,433
+sabia sobre eletromagnetismo. Ele
+
+24
+00:00:30,433 --> 00:00:31,867
+foi além: repetiu os
+
+25
+00:00:31,867 --> 00:00:33,300
+experimentos, um por um.
+
+26
+00:00:33,300 --> 00:00:34,729
+Outro cientista inglês queria
+
+27
+00:00:34,729 --> 00:00:36,157
+fazer um fio com
+
+28
+00:00:36,157 --> 00:00:37,586
+corrente girar em torno
+
+29
+00:00:37,586 --> 00:00:39,014
+do próprio eixo. O
+
+30
+00:00:39,014 --> 00:00:40,443
+assistente pensou diferente: e
+
+31
+00:00:40,443 --> 00:00:41,871
+se o fio girasse
+
+32
+00:00:41,871 --> 00:00:43,300
+em volta do ímã?
+
+33
+00:00:43,300 --> 00:00:44,724
+Num porão à luz
+
+34
+00:00:44,724 --> 00:00:46,147
+de velas, ele prendeu
+
+35
+00:00:46,147 --> 00:00:47,571
+um ímã em pé
+
+36
+00:00:47,571 --> 00:00:48,994
+numa tigela de mercúrio,
+
+37
+00:00:48,994 --> 00:00:50,418
+pendurou um fio e
+
+38
+00:00:50,418 --> 00:00:51,841
+ligou a bateria. O
+
+39
+00:00:51,841 --> 00:00:53,265
+fio começou a girar
+
+40
+00:00:53,265 --> 00:00:54,688
+em volta do ímã.
+
+41
+00:00:54,688 --> 00:00:55,400
+Sem parar.
+
+42
+00:00:55,400 --> 00:00:56,832
+Foi a primeira vez
+
+43
+00:00:56,832 --> 00:00:58,263
+que a eletricidade gerou
+
+44
+00:00:58,263 --> 00:00:59,695
+movimento contínuo. O mesmo
+
+45
+00:00:59,695 --> 00:01:01,126
+princípio de todo motor
+
+46
+00:01:01,126 --> 00:01:02,200
+elétrico até hoje.
+
+47
+00:01:02,200 --> 00:01:03,632
+Mas tinha um problema.
+
+48
+00:01:03,632 --> 00:01:05,065
+Ele publicou sem dar
+
+49
+00:01:05,065 --> 00:01:06,497
+crédito ao outro cientista
+
+50
+00:01:06,497 --> 00:01:07,929
+nem ao próprio chefe.
+
+51
+00:01:07,929 --> 00:01:09,361
+Dias depois, o mentor
+
+52
+00:01:09,361 --> 00:01:10,794
+que tinha dado a
+
+53
+00:01:10,794 --> 00:01:12,226
+chance a ele o
+
+54
+00:01:12,226 --> 00:01:13,300
+acusou de plágio.
+
+55
+00:01:13,300 --> 00:01:14,722
+Ele superou o escândalo
+
+56
+00:01:14,722 --> 00:01:16,144
+e virou um dos
+
+57
+00:01:16,144 --> 00:01:17,567
+maiores cientistas da história.
+
+58
+00:01:17,567 --> 00:01:18,989
+Mas aquele fio girando
+
+59
+00:01:18,989 --> 00:01:20,411
+ainda não movia nada.
+
+60
+00:01:20,411 --> 00:01:21,833
+Para virar máquina, faltava
+
+61
+00:01:21,833 --> 00:01:22,900
+força. Parte 3.

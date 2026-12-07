@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0}text{font-family:"DejaVu Sans",sans-serif;font-weight:700}</style></head><body>
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter id="papel" x="-5%" y="-5%" width="110%" height="115%">
+ <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/>
+ <feColorMatrix in="n" type="saturate" values="0" result="ng"/>
+ <feComponentTransfer in="ng" result="nf"><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+ <feComposite in="nf" in2="SourceGraphic" operator="in" result="tex"/>
+ <feMerge result="m"><feMergeNode in="SourceGraphic"/><feMergeNode in="tex"/></feMerge>
+ <feDropShadow dx="0" dy="12" stdDeviation="9" flood-color="#3A2A1A" flood-opacity="0.45"/>
+</filter>
+<filter id="borda"><feTurbulence baseFrequency="0.04" numOctaves="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="10"/></filter>
+</defs>
+<rect width="1080" height="1920" fill="#F4E4C1"/>
+<g filter="url(#papel)">
+ <circle cx="800" cy="520" r="150" fill="#FFB238"/>
+ <g filter="url(#borda)"><path d="M0,1000 Q200,760 420,900 T900,850 L1080,880 L1080,1920 L0,1920 Z" fill="#9CCB86"/></g>
+</g>
+<g filter="url(#papel)"><g filter="url(#borda)"><path d="M0,1150 Q300,980 600,1120 T1080,1060 L1080,1920 L0,1920 Z" fill="#5FA36A"/></g></g>
+<g filter="url(#papel)"><path d="M0,1330 L1080,1250 L1080,1500 L0,1580 Z" fill="#5C5C66"/></g>
+<g filter="url(#papel)"><path d="M60,1440 L200,1430 M330,1420 L470,1410 M600,1400 L740,1390 M870,1380 L1010,1370" stroke="#F4E4C1" stroke-width="16" stroke-linecap="round"/></g>
+<g filter="url(#papel)">
+ <path d="M250,1290 Q260,1170 380,1150 L520,1060 Q600,1020 700,1040 L820,1110 Q900,1130 910,1200 L915,1290 Z" fill="#1FA2C9"/>
+ <path d="M540,1080 Q600,1052 680,1066 L760,1112 L530,1120 Z" fill="#CFEFFF"/>
+ <circle cx="390" cy="1300" r="62" fill="#2E2E36"/><circle cx="390" cy="1300" r="26" fill="#C9C9D1"/>
+ <circle cx="800" cy="1290" r="62" fill="#2E2E36"/><circle cx="800" cy="1290" r="26" fill="#C9C9D1"/>
+ <path d="M560,1180 L600,1180 L580,1215 L615,1215 L565,1265 L580,1225 L548,1225 Z" fill="#FFE14D"/>
+</g>
+<g filter="url(#papel)"><rect x="160" y="160" width="760" height="230" rx="20" fill="#FFFFFF" transform="rotate(-2 540 275)"/></g>
+<text x="540" y="260" text-anchor="middle" font-size="70" fill="#2E2E36" transform="rotate(-2 540 275)">CARRO ELÉTRICO</text>
+<text x="540" y="345" text-anchor="middle" font-size="50" fill="#1FA2C9" transform="rotate(-2 540 275)">NO BRASIL</text>
+<script>function render(t){}</script></svg></body></html>

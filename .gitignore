@@ -1,0 +1,17 @@
+# segredos nunca vão para o repositório
+*.key
+*_key
+.env
+config/segredos*
+# arquivos temporários de produção (podem ser refeitos)
+**/saida/tmp/
+**/saida/rascunho.mp4
+**/saida/*.png
+**/midia/cena_*.mp4
+**/midia/*.tmp.mp4
+**/cenas2d/*.png
+__pycache__/
+estilos/*.png
+
+# vídeos não vão para o repositório (ficam no YouTube); a narração fica
+*.mp4

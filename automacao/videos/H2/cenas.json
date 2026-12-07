@@ -1,0 +1,65 @@
+[
+  {
+    "cena": 1,
+    "inicio": 0,
+    "fim": 8.24,
+    "narracao": "O primeiro motor elétrico da história não movia nada. Era só um fio dando voltas. E quase acabou com a carreira de quem o criou.",
+    "visual": "Fio girando em volta de um ímã, em close, luz de vela. Legenda: **\"O PRIMEIRO MOTOR\"**"
+  },
+  {
+    "cena": 2,
+    "inicio": 8.24,
+    "fim": 15.86,
+    "narracao": "Lembra do assistente de laboratório na Inglaterra? Ele era filho de ferreiro e foi aprendiz de encadernador dos 14 aos 21 anos.",
+    "visual": "Ilustração de uma oficina de encadernação do século 19, livros empilhados. Legenda: **\"INGLATERRA\"**"
+  },
+  {
+    "cena": 3,
+    "inicio": 15.86,
+    "fim": 24.1,
+    "narracao": "Assistiu às palestras de um químico famoso, mandou suas anotações para ele e pediu um emprego. Conseguiu: virou assistente no laboratório dele.",
+    "visual": "Ilustração de anfiteatro de palestra; caderno com anotações caprichadas; carta sendo entregue."
+  },
+  {
+    "cena": 4,
+    "inicio": 24.1,
+    "fim": 34.26,
+    "narracao": "Em 1821, pediram a ele um resumo de tudo o que se sabia sobre eletromagnetismo. Ele foi além: repetiu os experimentos, um por um.",
+    "visual": "Pilha de revistas científicas crescendo; Faraday na bancada refazendo montagens."
+  },
+  {
+    "cena": 5,
+    "inicio": 34.26,
+    "fim": 43.44,
+    "narracao": "Outro cientista inglês queria fazer um fio com corrente girar em torno do próprio eixo. O assistente pensou diferente: e se o fio girasse em volta do ímã?",
+    "visual": "Animação: fio tentando girar no próprio eixo (com \"?\") e, ao lado, um fio dando a volta em um ímã."
+  },
+  {
+    "cena": 6,
+    "inicio": 43.44,
+    "fim": 53.54,
+    "narracao": "Num porão à luz de velas, ele prendeu um ímã em pé numa tigela de mercúrio, pendurou um fio e ligou a bateria. O fio começou a girar em volta do ímã. Sem parar.",
+    "visual": "Ilustração do porão à luz de velas. Depois, diagrama animado da montagem: tigela, mercúrio, ímã, fio, bateria; o fio começa a girar. Legenda: **\"1821\"**"
+  },
+  {
+    "cena": 7,
+    "inicio": 53.54,
+    "fim": 61.24,
+    "narracao": "Foi a primeira vez que a eletricidade gerou movimento contínuo. O mesmo princípio de todo motor elétrico até hoje.",
+    "visual": "Corte do fio girando para o rotor de um motor moderno girando. Legenda: **\"CORRENTE → CAMPO → MOVIMENTO\"**"
+  },
+  {
+    "cena": 8,
+    "inicio": 61.24,
+    "fim": 71.6,
+    "narracao": "Mas tinha um problema. Ele publicou sem dar crédito ao outro cientista nem ao próprio chefe. Dias depois, o mentor que tinha dado a chance a ele o acusou de plágio.",
+    "visual": "Jornal antigo com a palavra **\"PLÁGIO?\"**; silhuetas do mentor e do assistente frente a frente."
+  },
+  {
+    "cena": 9,
+    "inicio": 71.6,
+    "fim": 81.162,
+    "narracao": "Ele superou o escândalo e virou um dos maiores cientistas da história. Mas aquele fio girando ainda não movia nada. Para virar máquina, faltava força.",
+    "visual": "O fio girando cada vez menor na tela; texto: **\"PARTE 3: FALTAVA FORÇA\"**"
+  }
+]

@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0}text{font-family:"DejaVu Sans",sans-serif;font-weight:700}</style></head><body>
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter id="lousa"><feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="3" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0.2  0 0 0 0 0.3  0 0 0 0 0.26  0 0 0 0.25 0"/></filter>
+<filter id="giz" x="-10%" y="-10%" width="120%" height="120%">
+ <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" result="n"/>
+ <feDisplacementMap in="SourceGraphic" in2="n" scale="6" result="d"/>
+ <feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" result="n2"/>
+ <feColorMatrix in="n2" type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 0.05" result="mask"/>
+ <feComposite in="d" in2="mask" operator="in"/>
+</filter>
+</defs>
+<rect width="1080" height="1920" fill="#253B33"/><rect width="1080" height="1920" filter="url(#lousa)"/>
+<g filter="url(#giz)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <text x="540" y="290" text-anchor="middle" font-size="96" fill="#F5F5EE" stroke="none">1820</text>
+ <path d="M300,330 Q540,360 780,325" stroke="#FFE14D" stroke-width="10"/>
+ <circle cx="540" cy="820" r="220" stroke="#F5F5EE" stroke-width="12"/>
+ <path d="M540,620 L575,820 L505,820 Z" stroke="#FF8A8A" stroke-width="12" fill="#FF8A8A" fill-opacity="0.35" transform="rotate(25 540 820)"/>
+ <path d="M540,1020 L575,820 L505,820 Z" stroke="#9AD4FF" stroke-width="12" transform="rotate(25 540 820)"/>
+ <path d="M120,700 L960,700" stroke="#FFB067" stroke-width="16"/>
+ <path d="M150,630 L150,770 M190,650 L190,750 M230,630 L230,770" stroke="#F5F5EE" stroke-width="10"/>
+ <path d="M760,520 Q880,470 900,600" stroke="#FFE14D" stroke-width="10"/><path d="M880,585 L902,612 L918,580" stroke="#FFE14D" stroke-width="10"/>
+ <text x="540" y="1180" text-anchor="middle" font-size="64" fill="#F5F5EE" stroke="none">A AGULHA SE MEXEU!</text>
+ <path d="M380,1215 L700,1215" stroke="#F5F5EE" stroke-width="8"/>
+</g>
+<script>function render(t){}</script></svg></body></html>

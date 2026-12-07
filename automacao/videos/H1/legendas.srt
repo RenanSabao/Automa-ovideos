@@ -1,0 +1,207 @@
+1
+00:00:00,000 --> 00:00:01,422
+Todo motor elétrico do
+
+2
+00:00:01,422 --> 00:00:02,844
+mundo começou com uma
+
+3
+00:00:02,844 --> 00:00:04,267
+bússola que se mexeu
+
+4
+00:00:04,267 --> 00:00:05,689
+sozinha. E não foi
+
+5
+00:00:05,689 --> 00:00:06,400
+por acaso.
+
+6
+00:00:06,400 --> 00:00:07,820
+Em 1820, eletricidade e
+
+7
+00:00:07,820 --> 00:00:09,240
+magnetismo eram vistos como
+
+8
+00:00:09,240 --> 00:00:10,660
+duas forças separadas. Ninguém
+
+9
+00:00:10,660 --> 00:00:12,080
+tinha provado que uma
+
+10
+00:00:12,080 --> 00:00:13,500
+mexia com a outra.
+
+11
+00:00:13,500 --> 00:00:14,932
+Naquele ano, na Dinamarca,
+
+12
+00:00:14,932 --> 00:00:16,365
+um professor ligou uma
+
+13
+00:00:16,365 --> 00:00:17,797
+corrente num fio perto
+
+14
+00:00:17,797 --> 00:00:19,229
+de uma bússola, no
+
+15
+00:00:19,229 --> 00:00:20,661
+meio de uma aula.
+
+16
+00:00:20,661 --> 00:00:22,094
+A agulha se mexeu.
+
+17
+00:00:22,094 --> 00:00:23,526
+Tão pouco que a
+
+18
+00:00:23,526 --> 00:00:24,600
+plateia nem percebeu.
+
+19
+00:00:24,600 --> 00:00:26,029
+Muita gente conta que
+
+20
+00:00:26,029 --> 00:00:27,457
+foi um acidente. Mas
+
+21
+00:00:27,457 --> 00:00:28,886
+ele já procurava essa
+
+22
+00:00:28,886 --> 00:00:30,314
+ligação havia dois anos.
+
+23
+00:00:30,314 --> 00:00:31,743
+Repetiu o teste com
+
+24
+00:00:31,743 --> 00:00:33,171
+uma bateria mais forte.
+
+25
+00:00:33,171 --> 00:00:34,600
+Agora não havia dúvida.
+
+26
+00:00:34,600 --> 00:00:36,033
+Ele publicou o resultado
+
+27
+00:00:36,033 --> 00:00:37,467
+e mandou para cientistas
+
+28
+00:00:37,467 --> 00:00:38,900
+de toda a Europa.
+
+29
+00:00:38,900 --> 00:00:40,326
+Na França, a notícia
+
+30
+00:00:40,326 --> 00:00:41,752
+foi recebida com desconfiança.
+
+31
+00:00:41,752 --> 00:00:43,178
+Até que repetiram o
+
+32
+00:00:43,178 --> 00:00:44,604
+experimento na frente da
+
+33
+00:00:44,604 --> 00:00:46,030
+Academia de Ciências. Aí
+
+34
+00:00:46,030 --> 00:00:47,100
+ninguém mais duvidou.
+
+35
+00:00:47,100 --> 00:00:48,526
+Uma semana depois, outro
+
+36
+00:00:48,526 --> 00:00:49,952
+cientista francês mostrou algo
+
+37
+00:00:49,952 --> 00:00:51,378
+novo: dois fios com
+
+38
+00:00:51,378 --> 00:00:52,804
+corrente se atraem ou
+
+39
+00:00:52,804 --> 00:00:54,230
+se repelem, dependendo do
+
+40
+00:00:54,230 --> 00:00:55,300
+sentido da corrente.
+
+41
+00:00:55,300 --> 00:00:56,729
+Juntando tudo: corrente elétrica
+
+42
+00:00:56,729 --> 00:00:58,157
+cria campo magnético, e
+
+43
+00:00:58,157 --> 00:00:59,586
+campos magnéticos puxam e
+
+44
+00:00:59,586 --> 00:01:01,014
+empurram. É isso que
+
+45
+00:01:01,014 --> 00:01:02,443
+faz qualquer motor elétrico
+
+46
+00:01:02,443 --> 00:01:02,800
+girar.
+
+47
+00:01:02,800 --> 00:01:04,233
+Mas até ali, ninguém
+
+48
+00:01:04,233 --> 00:01:05,667
+tinha feito a eletricidade
+
+49
+00:01:05,667 --> 00:01:07,100
+girar de verdade. Na
+
+50
+00:01:07,100 --> 00:01:08,533
+Inglaterra, um assistente de
+
+51
+00:01:08,533 --> 00:01:09,967
+laboratório estava prestes a
+
+52
+00:01:09,967 --> 00:01:11,400
+fazer isso. Parte 2.

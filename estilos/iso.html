@@ -1,0 +1,31 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0}text{font-family:"DejaVu Sans",sans-serif;font-weight:700}</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="spot" cx="0.5" cy="0.45" r="0.6"><stop offset="0" stop-color="#1E2A4A"/><stop offset="1" stop-color="#05070F"/></radialGradient>
+<filter id="gl"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1080" height="1920" fill="url(#spot)"/>
+<text x="540" y="250" text-anchor="middle" font-size="80" fill="#FFFFFF">FÁBRICA</text>
+<text x="540" y="345" text-anchor="middle" font-size="80" fill="#39E1FF" filter="url(#gl)">NO ESCURO</text>
+<g id="g"></g>
+</svg>
+<script>
+const NS="http://www.w3.org/2000/svg", g=document.getElementById("g");
+const O={x:540,y:980}, U=72;
+const P=(x,y,z)=>[O.x+(x-y)*U*0.866, O.y+(x+y)*U*0.5 - z*U];
+function poly(pts,fill,stroke){const p=document.createElementNS(NS,"polygon");p.setAttribute("points",pts.map(q=>q.join(",")).join(" "));p.setAttribute("fill",fill);if(stroke){p.setAttribute("stroke",stroke);p.setAttribute("stroke-width",2)}g.appendChild(p);return p}
+function caixa(x,y,z,w,d,h,top,left,right){
+ poly([P(x,y,z+h),P(x+w,y,z+h),P(x+w,y+d,z+h),P(x,y+d,z+h)],top);
+ poly([P(x,y+d,z),P(x+w,y+d,z),P(x+w,y+d,z+h),P(x,y+d,z+h)],left);
+ poly([P(x+w,y,z),P(x+w,y+d,z),P(x+w,y+d,z+h),P(x+w,y,z+h)],right);
+}
+// piso em grade
+for(let i=-6;i<6;i++)for(let j=-6;j<6;j++){poly([P(i,j,0),P(i+1,j,0),P(i+1,j+1,0),P(i,j+1,0)],(i+j)%2?"#0F1830":"#121D3A","#1C2B52")}
+// esteira
+caixa(-5,-0.6,0,10,1.2,0.6,"#2C3A5E","#1A2440","#223056");
+for(let k=-4;k<5;k+=2)caixa(k,-0.4,0.6,0.8,0.8,0.7,"#F2A93B","#B36F14","#D98B22");
+// braços robóticos
+function robo(x,y){caixa(x,y,0,1.2,1.2,0.5,"#39E1FF","#127A99","#1BA3C7");caixa(x+0.35,y+0.35,0.5,0.5,0.5,2.6,"#E8F1FF","#8CA0C6","#B5C4E2");caixa(x+0.35,y-1.4,3.1,0.5,2.3,0.45,"#E8F1FF","#8CA0C6","#B5C4E2");caixa(x+0.3,y-1.6,2.5,0.6,0.6,0.6,"#FF5C7A","#A3243D","#CC3352");}
+robo(-3,2);robo(1.5,2);robo(-1,-3.5);
+// luzes de status
+[[-2.4,2.6],[2.1,2.6],[-0.4,-2.9]].forEach(([x,y])=>{const c=document.createElementNS(NS,"circle");const p=P(x,y,0.55);c.setAttribute("cx",p[0]);c.setAttribute("cy",p[1]);c.setAttribute("r",10);c.setAttribute("fill","#7CFF6B");c.setAttribute("filter","url(#gl)");g.appendChild(c)});
+function render(t){}
+</script></body></html>

@@ -1,0 +1,65 @@
+[
+  {
+    "cena": 1,
+    "inicio": 0,
+    "fim": 6.28,
+    "narracao": "Todo motor elétrico do mundo começou com uma bússola que se mexeu sozinha. E não foi por acaso.",
+    "visual": "cenas2d/cena_01.html"
+  },
+  {
+    "cena": 2,
+    "inicio": 6.28,
+    "fim": 15.36,
+    "narracao": "Em 1820, eletricidade e magnetismo eram vistos como duas forças separadas. Ninguém tinha provado que uma mexia com a outra.",
+    "visual": "cenas2d/cena_02.html"
+  },
+  {
+    "cena": 3,
+    "inicio": 15.36,
+    "fim": 25.8,
+    "narracao": "Naquele ano, na Dinamarca, um professor ligou uma corrente num fio perto de uma bússola, no meio de uma aula. A agulha se mexeu. Tão pouco que a plateia nem percebeu.",
+    "visual": "cenas2d/cena_03.html"
+  },
+  {
+    "cena": 4,
+    "inicio": 25.8,
+    "fim": 36.24,
+    "narracao": "Muita gente conta que foi um acidente. Mas ele já procurava essa ligação havia dois anos. Repetiu o teste com uma bateria mais forte. Agora não havia dúvida.",
+    "visual": "cenas2d/cena_04.html"
+  },
+  {
+    "cena": 5,
+    "inicio": 36.24,
+    "fim": 40.36,
+    "narracao": "Ele publicou o resultado e mandou para cientistas de toda a Europa.",
+    "visual": "cenas2d/cena_05.html"
+  },
+  {
+    "cena": 6,
+    "inicio": 40.36,
+    "fim": 49.44,
+    "narracao": "Na França, a notícia foi recebida com desconfiança. Até que repetiram o experimento na frente da Academia de Ciências. Aí ninguém mais duvidou.",
+    "visual": "cenas2d/cena_06.html"
+  },
+  {
+    "cena": 7,
+    "inicio": 49.44,
+    "fim": 59.02,
+    "narracao": "Uma semana depois, outro cientista francês mostrou algo novo: dois fios com corrente se atraem ou se repelem, dependendo do sentido da corrente.",
+    "visual": "cenas2d/cena_07.html"
+  },
+  {
+    "cena": 8,
+    "inicio": 59.02,
+    "fim": 68.58,
+    "narracao": "Juntando tudo: corrente elétrica cria campo magnético, e campos magnéticos puxam e empurram. É isso que faz qualquer motor elétrico girar.",
+    "visual": "cenas2d/cena_08.html"
+  },
+  {
+    "cena": 9,
+    "inicio": 68.58,
+    "fim": 77.009,
+    "narracao": "Mas até ali, ninguém tinha feito a eletricidade girar de verdade. Na Inglaterra, um assistente de laboratório estava prestes a fazer isso.",
+    "visual": "cenas2d/cena_09.html"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "canal": "automacao",
+  "pasta": "automacao",
+  "voz": {
+    "fornecedor": "elevenlabs_conector",
+    "nome": "Kleber Cavalheiro - Informative",
+    "voice_id": "WOCHndQzGvDjX24utqWO",
+    "model_id": "eleven_v4",
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "publicacao": {
+    "metodo": "chrome_youtube_studio",
+    "visibilidade_inicial": "agendado",
+    "horarios": [
+      "12:00",
+      "19:00"
+    ],
+    "fuso": "America/Sao_Paulo",
+    "conteudo_sintetico_realista": false,
+    "feito_para_criancas": false
+  },
+  "aprovacao": {
+    "pautas_novas": true,
+    "roteiro": false,
+    "video_final": false
+  },
+  "ritmo": {
+    "videos_por_dia": 1,
+    "pautas_por_semana": 7,
+    "minimo_pautas_aprovadas_na_fila": 3
+  }
+}

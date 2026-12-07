@@ -1,0 +1,17 @@
+Todo motor elétrico do mundo começou com uma bússola que se mexeu sozinha. E não foi por acaso.
+
+Em 1820, eletricidade e magnetismo eram vistos como duas forças separadas. Ninguém tinha provado que uma mexia com a outra.
+
+Naquele ano, na Dinamarca, um professor ligou uma corrente num fio perto de uma bússola, no meio de uma aula. A agulha se mexeu. Tão pouco que a plateia nem percebeu.
+
+Muita gente conta que foi um acidente. Mas ele já procurava essa ligação havia dois anos. Repetiu o teste com uma bateria mais forte. Agora não havia dúvida.
+
+Ele publicou o resultado e mandou para cientistas de toda a Europa.
+
+Na França, a notícia foi recebida com desconfiança. Até que repetiram o experimento na frente da Academia de Ciências. Aí ninguém mais duvidou.
+
+Uma semana depois, outro cientista francês mostrou algo novo: dois fios com corrente se atraem ou se repelem, dependendo do sentido da corrente.
+
+Juntando tudo: corrente elétrica cria campo magnético, e campos magnéticos puxam e empurram. É isso que faz qualquer motor elétrico girar.
+
+Mas até ali, ninguém tinha feito a eletricidade girar de verdade. Na Inglaterra, um assistente de laboratório estava prestes a fazer isso. Parte 2.

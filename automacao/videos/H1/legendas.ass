@@ -1,0 +1,210 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Legenda,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.18,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TODO{\r} MOTOR ELÉTRICO DO
+Dialogue: 0,0:00:00.18,0:00:00.58,Legenda,,0,0,0,,TODO {\c&H0000E5FF&\fscx110\fscy110}MOTOR{\r} ELÉTRICO DO
+Dialogue: 0,0:00:00.58,0:00:01.10,Legenda,,0,0,0,,TODO MOTOR {\c&H0000E5FF&\fscx110\fscy110}ELÉTRICO{\r} DO
+Dialogue: 0,0:00:01.10,0:00:01.30,Legenda,,0,0,0,,TODO MOTOR ELÉTRICO {\c&H0000E5FF&\fscx110\fscy110}DO{\r}
+Dialogue: 0,0:00:01.30,0:00:01.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MUNDO{\r} COMEÇOU COM UMA
+Dialogue: 0,0:00:01.78,0:00:02.24,Legenda,,0,0,0,,MUNDO {\c&H0000E5FF&\fscx110\fscy110}COMEÇOU{\r} COM UMA
+Dialogue: 0,0:00:02.24,0:00:02.60,Legenda,,0,0,0,,MUNDO COMEÇOU {\c&H0000E5FF&\fscx110\fscy110}COM{\r} UMA
+Dialogue: 0,0:00:02.60,0:00:02.82,Legenda,,0,0,0,,MUNDO COMEÇOU COM {\c&H0000E5FF&\fscx110\fscy110}UMA{\r}
+Dialogue: 0,0:00:02.82,0:00:03.34,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BÚSSOLA{\r} QUE SE MEXEU
+Dialogue: 0,0:00:03.34,0:00:03.50,Legenda,,0,0,0,,BÚSSOLA {\c&H0000E5FF&\fscx110\fscy110}QUE{\r} SE MEXEU
+Dialogue: 0,0:00:03.50,0:00:03.64,Legenda,,0,0,0,,BÚSSOLA QUE {\c&H0000E5FF&\fscx110\fscy110}SE{\r} MEXEU
+Dialogue: 0,0:00:03.64,0:00:03.90,Legenda,,0,0,0,,BÚSSOLA QUE SE {\c&H0000E5FF&\fscx110\fscy110}MEXEU{\r}
+Dialogue: 0,0:00:03.90,0:00:04.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SOZINHA.{\r}
+Dialogue: 0,0:00:04.90,0:00:05.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}E{\r} NÃO FOI POR
+Dialogue: 0,0:00:05.04,0:00:05.16,Legenda,,0,0,0,,E {\c&H0000E5FF&\fscx110\fscy110}NÃO{\r} FOI POR
+Dialogue: 0,0:00:05.16,0:00:05.38,Legenda,,0,0,0,,E NÃO {\c&H0000E5FF&\fscx110\fscy110}FOI{\r} POR
+Dialogue: 0,0:00:05.38,0:00:05.56,Legenda,,0,0,0,,E NÃO FOI {\c&H0000E5FF&\fscx110\fscy110}POR{\r}
+Dialogue: 0,0:00:05.56,0:00:06.32,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ACASO.{\r}
+Dialogue: 0,0:00:06.40,0:00:06.52,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}EM{\r} 1820,
+Dialogue: 0,0:00:06.52,0:00:07.88,Legenda,,0,0,0,,EM {\c&H0000E5FF&\fscx110\fscy110}1820,{\r}
+Dialogue: 0,0:00:08.12,0:00:08.82,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ELETRICIDADE{\r} E MAGNETISMO ERAM
+Dialogue: 0,0:00:08.82,0:00:09.00,Legenda,,0,0,0,,ELETRICIDADE {\c&H0000E5FF&\fscx110\fscy110}E{\r} MAGNETISMO ERAM
+Dialogue: 0,0:00:09.00,0:00:09.74,Legenda,,0,0,0,,ELETRICIDADE E {\c&H0000E5FF&\fscx110\fscy110}MAGNETISMO{\r} ERAM
+Dialogue: 0,0:00:09.74,0:00:09.92,Legenda,,0,0,0,,ELETRICIDADE E MAGNETISMO {\c&H0000E5FF&\fscx110\fscy110}ERAM{\r}
+Dialogue: 0,0:00:09.92,0:00:10.32,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}VISTOS{\r} COMO DUAS FORÇAS
+Dialogue: 0,0:00:10.32,0:00:10.56,Legenda,,0,0,0,,VISTOS {\c&H0000E5FF&\fscx110\fscy110}COMO{\r} DUAS FORÇAS
+Dialogue: 0,0:00:10.56,0:00:10.90,Legenda,,0,0,0,,VISTOS COMO {\c&H0000E5FF&\fscx110\fscy110}DUAS{\r} FORÇAS
+Dialogue: 0,0:00:10.90,0:00:11.36,Legenda,,0,0,0,,VISTOS COMO DUAS {\c&H0000E5FF&\fscx110\fscy110}FORÇAS{\r}
+Dialogue: 0,0:00:11.36,0:00:12.38,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SEPARADAS.{\r}
+Dialogue: 0,0:00:12.52,0:00:12.82,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NINGUÉM{\r} TINHA PROVADO QUE
+Dialogue: 0,0:00:12.82,0:00:13.16,Legenda,,0,0,0,,NINGUÉM {\c&H0000E5FF&\fscx110\fscy110}TINHA{\r} PROVADO QUE
+Dialogue: 0,0:00:13.16,0:00:13.68,Legenda,,0,0,0,,NINGUÉM TINHA {\c&H0000E5FF&\fscx110\fscy110}PROVADO{\r} QUE
+Dialogue: 0,0:00:13.68,0:00:13.90,Legenda,,0,0,0,,NINGUÉM TINHA PROVADO {\c&H0000E5FF&\fscx110\fscy110}QUE{\r}
+Dialogue: 0,0:00:13.90,0:00:14.14,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}UMA{\r} MEXIA COM A
+Dialogue: 0,0:00:14.14,0:00:14.54,Legenda,,0,0,0,,UMA {\c&H0000E5FF&\fscx110\fscy110}MEXIA{\r} COM A
+Dialogue: 0,0:00:14.54,0:00:14.72,Legenda,,0,0,0,,UMA MEXIA {\c&H0000E5FF&\fscx110\fscy110}COM{\r} A
+Dialogue: 0,0:00:14.72,0:00:14.82,Legenda,,0,0,0,,UMA MEXIA COM {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:14.82,0:00:15.38,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OUTRA.{\r}
+Dialogue: 0,0:00:15.48,0:00:15.82,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NAQUELE{\r} ANO, NA DINAMARCA,
+Dialogue: 0,0:00:15.82,0:00:16.36,Legenda,,0,0,0,,NAQUELE {\c&H0000E5FF&\fscx110\fscy110}ANO,{\r} NA DINAMARCA,
+Dialogue: 0,0:00:16.36,0:00:16.44,Legenda,,0,0,0,,NAQUELE ANO, {\c&H0000E5FF&\fscx110\fscy110}NA{\r} DINAMARCA,
+Dialogue: 0,0:00:16.44,0:00:17.38,Legenda,,0,0,0,,NAQUELE ANO, NA {\c&H0000E5FF&\fscx110\fscy110}DINAMARCA,{\r}
+Dialogue: 0,0:00:17.38,0:00:17.48,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}UM{\r} PROFESSOR LIGOU UMA
+Dialogue: 0,0:00:17.48,0:00:17.78,Legenda,,0,0,0,,UM {\c&H0000E5FF&\fscx110\fscy110}PROFESSOR{\r} LIGOU UMA
+Dialogue: 0,0:00:17.78,0:00:18.22,Legenda,,0,0,0,,UM PROFESSOR {\c&H0000E5FF&\fscx110\fscy110}LIGOU{\r} UMA
+Dialogue: 0,0:00:18.22,0:00:18.40,Legenda,,0,0,0,,UM PROFESSOR LIGOU {\c&H0000E5FF&\fscx110\fscy110}UMA{\r}
+Dialogue: 0,0:00:18.40,0:00:18.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CORRENTE{\r} NUM FIO PERTO
+Dialogue: 0,0:00:18.90,0:00:19.06,Legenda,,0,0,0,,CORRENTE {\c&H0000E5FF&\fscx110\fscy110}NUM{\r} FIO PERTO
+Dialogue: 0,0:00:19.06,0:00:19.42,Legenda,,0,0,0,,CORRENTE NUM {\c&H0000E5FF&\fscx110\fscy110}FIO{\r} PERTO
+Dialogue: 0,0:00:19.42,0:00:19.82,Legenda,,0,0,0,,CORRENTE NUM FIO {\c&H0000E5FF&\fscx110\fscy110}PERTO{\r}
+Dialogue: 0,0:00:19.82,0:00:20.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DE{\r} UMA BÚSSOLA, NO
+Dialogue: 0,0:00:20.06,0:00:20.18,Legenda,,0,0,0,,DE {\c&H0000E5FF&\fscx110\fscy110}UMA{\r} BÚSSOLA, NO
+Dialogue: 0,0:00:20.18,0:00:20.72,Legenda,,0,0,0,,DE UMA {\c&H0000E5FF&\fscx110\fscy110}BÚSSOLA,{\r} NO
+Dialogue: 0,0:00:20.72,0:00:20.96,Legenda,,0,0,0,,DE UMA BÚSSOLA, {\c&H0000E5FF&\fscx110\fscy110}NO{\r}
+Dialogue: 0,0:00:20.96,0:00:21.28,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MEIO{\r} DE UMA AULA.
+Dialogue: 0,0:00:21.28,0:00:21.44,Legenda,,0,0,0,,MEIO {\c&H0000E5FF&\fscx110\fscy110}DE{\r} UMA AULA.
+Dialogue: 0,0:00:21.44,0:00:21.60,Legenda,,0,0,0,,MEIO DE {\c&H0000E5FF&\fscx110\fscy110}UMA{\r} AULA.
+Dialogue: 0,0:00:21.60,0:00:22.18,Legenda,,0,0,0,,MEIO DE UMA {\c&H0000E5FF&\fscx110\fscy110}AULA.{\r}
+Dialogue: 0,0:00:22.28,0:00:22.40,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} AGULHA SE MEXEU.
+Dialogue: 0,0:00:22.40,0:00:22.78,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}AGULHA{\r} SE MEXEU.
+Dialogue: 0,0:00:22.78,0:00:22.96,Legenda,,0,0,0,,A AGULHA {\c&H0000E5FF&\fscx110\fscy110}SE{\r} MEXEU.
+Dialogue: 0,0:00:22.96,0:00:23.70,Legenda,,0,0,0,,A AGULHA SE {\c&H0000E5FF&\fscx110\fscy110}MEXEU.{\r}
+Dialogue: 0,0:00:23.82,0:00:23.96,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TÃO{\r} POUCO QUE A
+Dialogue: 0,0:00:23.96,0:00:24.32,Legenda,,0,0,0,,TÃO {\c&H0000E5FF&\fscx110\fscy110}POUCO{\r} QUE A
+Dialogue: 0,0:00:24.32,0:00:24.60,Legenda,,0,0,0,,TÃO POUCO {\c&H0000E5FF&\fscx110\fscy110}QUE{\r} A
+Dialogue: 0,0:00:24.60,0:00:24.70,Legenda,,0,0,0,,TÃO POUCO QUE {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:24.70,0:00:25.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PLATEIA{\r} NEM PERCEBEU.
+Dialogue: 0,0:00:25.04,0:00:25.28,Legenda,,0,0,0,,PLATEIA {\c&H0000E5FF&\fscx110\fscy110}NEM{\r} PERCEBEU.
+Dialogue: 0,0:00:25.28,0:00:25.92,Legenda,,0,0,0,,PLATEIA NEM {\c&H0000E5FF&\fscx110\fscy110}PERCEBEU.{\r}
+Dialogue: 0,0:00:25.92,0:00:26.54,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MUITA{\r} GENTE CONTA QUE
+Dialogue: 0,0:00:26.54,0:00:26.76,Legenda,,0,0,0,,MUITA {\c&H0000E5FF&\fscx110\fscy110}GENTE{\r} CONTA QUE
+Dialogue: 0,0:00:26.76,0:00:27.16,Legenda,,0,0,0,,MUITA GENTE {\c&H0000E5FF&\fscx110\fscy110}CONTA{\r} QUE
+Dialogue: 0,0:00:27.16,0:00:27.36,Legenda,,0,0,0,,MUITA GENTE CONTA {\c&H0000E5FF&\fscx110\fscy110}QUE{\r}
+Dialogue: 0,0:00:27.36,0:00:27.52,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FOI{\r} UM ACIDENTE.
+Dialogue: 0,0:00:27.52,0:00:27.64,Legenda,,0,0,0,,FOI {\c&H0000E5FF&\fscx110\fscy110}UM{\r} ACIDENTE.
+Dialogue: 0,0:00:27.64,0:00:28.44,Legenda,,0,0,0,,FOI UM {\c&H0000E5FF&\fscx110\fscy110}ACIDENTE.{\r}
+Dialogue: 0,0:00:28.44,0:00:28.76,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MAS{\r} ELE JÁ PROCURAVA
+Dialogue: 0,0:00:28.76,0:00:28.90,Legenda,,0,0,0,,MAS {\c&H0000E5FF&\fscx110\fscy110}ELE{\r} JÁ PROCURAVA
+Dialogue: 0,0:00:28.90,0:00:29.04,Legenda,,0,0,0,,MAS ELE {\c&H0000E5FF&\fscx110\fscy110}JÁ{\r} PROCURAVA
+Dialogue: 0,0:00:29.04,0:00:29.48,Legenda,,0,0,0,,MAS ELE JÁ {\c&H0000E5FF&\fscx110\fscy110}PROCURAVA{\r}
+Dialogue: 0,0:00:29.48,0:00:29.66,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ESSA{\r} LIGAÇÃO HAVIA DOIS
+Dialogue: 0,0:00:29.66,0:00:30.12,Legenda,,0,0,0,,ESSA {\c&H0000E5FF&\fscx110\fscy110}LIGAÇÃO{\r} HAVIA DOIS
+Dialogue: 0,0:00:30.12,0:00:30.40,Legenda,,0,0,0,,ESSA LIGAÇÃO {\c&H0000E5FF&\fscx110\fscy110}HAVIA{\r} DOIS
+Dialogue: 0,0:00:30.40,0:00:30.78,Legenda,,0,0,0,,ESSA LIGAÇÃO HAVIA {\c&H0000E5FF&\fscx110\fscy110}DOIS{\r}
+Dialogue: 0,0:00:30.78,0:00:31.20,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ANOS.{\r}
+Dialogue: 0,0:00:31.20,0:00:31.96,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}REPETIU{\r}
+Dialogue: 0,0:00:32.12,0:00:32.28,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}O{\r} TESTE COM UMA
+Dialogue: 0,0:00:32.28,0:00:32.52,Legenda,,0,0,0,,O {\c&H0000E5FF&\fscx110\fscy110}TESTE{\r} COM UMA
+Dialogue: 0,0:00:32.52,0:00:32.78,Legenda,,0,0,0,,O TESTE {\c&H0000E5FF&\fscx110\fscy110}COM{\r} UMA
+Dialogue: 0,0:00:32.78,0:00:32.90,Legenda,,0,0,0,,O TESTE COM {\c&H0000E5FF&\fscx110\fscy110}UMA{\r}
+Dialogue: 0,0:00:32.90,0:00:33.30,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BATERIA{\r} MAIS FORTE.
+Dialogue: 0,0:00:33.30,0:00:33.54,Legenda,,0,0,0,,BATERIA {\c&H0000E5FF&\fscx110\fscy110}MAIS{\r} FORTE.
+Dialogue: 0,0:00:33.54,0:00:34.26,Legenda,,0,0,0,,BATERIA MAIS {\c&H0000E5FF&\fscx110\fscy110}FORTE.{\r}
+Dialogue: 0,0:00:34.36,0:00:34.76,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AGORA{\r} NÃO HAVIA DÚVIDA.
+Dialogue: 0,0:00:34.76,0:00:35.06,Legenda,,0,0,0,,AGORA {\c&H0000E5FF&\fscx110\fscy110}NÃO{\r} HAVIA DÚVIDA.
+Dialogue: 0,0:00:35.06,0:00:35.34,Legenda,,0,0,0,,AGORA NÃO {\c&H0000E5FF&\fscx110\fscy110}HAVIA{\r} DÚVIDA.
+Dialogue: 0,0:00:35.34,0:00:36.26,Legenda,,0,0,0,,AGORA NÃO HAVIA {\c&H0000E5FF&\fscx110\fscy110}DÚVIDA.{\r}
+Dialogue: 0,0:00:36.36,0:00:36.50,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ELE{\r} PUBLICOU O RESULTADO
+Dialogue: 0,0:00:36.50,0:00:36.98,Legenda,,0,0,0,,ELE {\c&H0000E5FF&\fscx110\fscy110}PUBLICOU{\r} O RESULTADO
+Dialogue: 0,0:00:36.98,0:00:37.10,Legenda,,0,0,0,,ELE PUBLICOU {\c&H0000E5FF&\fscx110\fscy110}O{\r} RESULTADO
+Dialogue: 0,0:00:37.10,0:00:37.54,Legenda,,0,0,0,,ELE PUBLICOU O {\c&H0000E5FF&\fscx110\fscy110}RESULTADO{\r}
+Dialogue: 0,0:00:37.54,0:00:37.98,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}E{\r} MANDOU PARA CIENTISTAS
+Dialogue: 0,0:00:37.98,0:00:38.24,Legenda,,0,0,0,,E {\c&H0000E5FF&\fscx110\fscy110}MANDOU{\r} PARA CIENTISTAS
+Dialogue: 0,0:00:38.24,0:00:38.44,Legenda,,0,0,0,,E MANDOU {\c&H0000E5FF&\fscx110\fscy110}PARA{\r} CIENTISTAS
+Dialogue: 0,0:00:38.44,0:00:39.02,Legenda,,0,0,0,,E MANDOU PARA {\c&H0000E5FF&\fscx110\fscy110}CIENTISTAS{\r}
+Dialogue: 0,0:00:39.02,0:00:39.24,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DE{\r} TODA A EUROPA.
+Dialogue: 0,0:00:39.24,0:00:39.54,Legenda,,0,0,0,,DE {\c&H0000E5FF&\fscx110\fscy110}TODA{\r} A EUROPA.
+Dialogue: 0,0:00:39.54,0:00:39.59,Legenda,,0,0,0,,DE TODA {\c&H0000E5FF&\fscx110\fscy110}A{\r} EUROPA.
+Dialogue: 0,0:00:39.54,0:00:40.20,Legenda,,0,0,0,,DE TODA A {\c&H0000E5FF&\fscx110\fscy110}EUROPA.{\r}
+Dialogue: 0,0:00:40.48,0:00:40.60,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NA{\r} FRANÇA, A NOTÍCIA
+Dialogue: 0,0:00:40.60,0:00:41.40,Legenda,,0,0,0,,NA {\c&H0000E5FF&\fscx110\fscy110}FRANÇA,{\r} A NOTÍCIA
+Dialogue: 0,0:00:41.40,0:00:41.45,Legenda,,0,0,0,,NA FRANÇA, {\c&H0000E5FF&\fscx110\fscy110}A{\r} NOTÍCIA
+Dialogue: 0,0:00:41.44,0:00:41.76,Legenda,,0,0,0,,NA FRANÇA, A {\c&H0000E5FF&\fscx110\fscy110}NOTÍCIA{\r}
+Dialogue: 0,0:00:41.76,0:00:41.94,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FOI{\r} RECEBIDA COM DESCONFIANÇA.
+Dialogue: 0,0:00:41.94,0:00:42.38,Legenda,,0,0,0,,FOI {\c&H0000E5FF&\fscx110\fscy110}RECEBIDA{\r} COM DESCONFIANÇA.
+Dialogue: 0,0:00:42.38,0:00:42.56,Legenda,,0,0,0,,FOI RECEBIDA {\c&H0000E5FF&\fscx110\fscy110}COM{\r} DESCONFIANÇA.
+Dialogue: 0,0:00:42.56,0:00:43.66,Legenda,,0,0,0,,FOI RECEBIDA COM {\c&H0000E5FF&\fscx110\fscy110}DESCONFIANÇA.{\r}
+Dialogue: 0,0:00:43.66,0:00:43.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ATÉ{\r} QUE REPETIRAM O
+Dialogue: 0,0:00:43.90,0:00:44.04,Legenda,,0,0,0,,ATÉ {\c&H0000E5FF&\fscx110\fscy110}QUE{\r} REPETIRAM O
+Dialogue: 0,0:00:44.04,0:00:44.62,Legenda,,0,0,0,,ATÉ QUE {\c&H0000E5FF&\fscx110\fscy110}REPETIRAM{\r} O
+Dialogue: 0,0:00:44.62,0:00:44.72,Legenda,,0,0,0,,ATÉ QUE REPETIRAM {\c&H0000E5FF&\fscx110\fscy110}O{\r}
+Dialogue: 0,0:00:44.72,0:00:45.38,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}EXPERIMENTO{\r} NA FRENTE DA
+Dialogue: 0,0:00:45.38,0:00:45.48,Legenda,,0,0,0,,EXPERIMENTO {\c&H0000E5FF&\fscx110\fscy110}NA{\r} FRENTE DA
+Dialogue: 0,0:00:45.48,0:00:45.86,Legenda,,0,0,0,,EXPERIMENTO NA {\c&H0000E5FF&\fscx110\fscy110}FRENTE{\r} DA
+Dialogue: 0,0:00:45.86,0:00:46.12,Legenda,,0,0,0,,EXPERIMENTO NA FRENTE {\c&H0000E5FF&\fscx110\fscy110}DA{\r}
+Dialogue: 0,0:00:46.12,0:00:46.52,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ACADEMIA{\r} DE CIÊNCIAS.
+Dialogue: 0,0:00:46.52,0:00:46.72,Legenda,,0,0,0,,ACADEMIA {\c&H0000E5FF&\fscx110\fscy110}DE{\r} CIÊNCIAS.
+Dialogue: 0,0:00:46.72,0:00:47.48,Legenda,,0,0,0,,ACADEMIA DE {\c&H0000E5FF&\fscx110\fscy110}CIÊNCIAS.{\r}
+Dialogue: 0,0:00:47.62,0:00:47.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AÍ{\r} NINGUÉM MAIS DUVIDOU.
+Dialogue: 0,0:00:47.90,0:00:48.44,Legenda,,0,0,0,,AÍ {\c&H0000E5FF&\fscx110\fscy110}NINGUÉM{\r} MAIS DUVIDOU.
+Dialogue: 0,0:00:48.44,0:00:48.74,Legenda,,0,0,0,,AÍ NINGUÉM {\c&H0000E5FF&\fscx110\fscy110}MAIS{\r} DUVIDOU.
+Dialogue: 0,0:00:48.74,0:00:49.54,Legenda,,0,0,0,,AÍ NINGUÉM MAIS {\c&H0000E5FF&\fscx110\fscy110}DUVIDOU.{\r}
+Dialogue: 0,0:00:49.56,0:00:49.74,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}UMA{\r} SEMANA DEPOIS,
+Dialogue: 0,0:00:49.74,0:00:50.02,Legenda,,0,0,0,,UMA {\c&H0000E5FF&\fscx110\fscy110}SEMANA{\r} DEPOIS,
+Dialogue: 0,0:00:50.02,0:00:50.70,Legenda,,0,0,0,,UMA SEMANA {\c&H0000E5FF&\fscx110\fscy110}DEPOIS,{\r}
+Dialogue: 0,0:00:50.82,0:00:51.18,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OUTRO{\r} CIENTISTA FRANCÊS MOSTROU
+Dialogue: 0,0:00:51.18,0:00:51.72,Legenda,,0,0,0,,OUTRO {\c&H0000E5FF&\fscx110\fscy110}CIENTISTA{\r} FRANCÊS MOSTROU
+Dialogue: 0,0:00:51.72,0:00:52.20,Legenda,,0,0,0,,OUTRO CIENTISTA {\c&H0000E5FF&\fscx110\fscy110}FRANCÊS{\r} MOSTROU
+Dialogue: 0,0:00:52.20,0:00:52.58,Legenda,,0,0,0,,OUTRO CIENTISTA FRANCÊS {\c&H0000E5FF&\fscx110\fscy110}MOSTROU{\r}
+Dialogue: 0,0:00:52.58,0:00:52.84,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ALGO{\r} NOVO: DOIS FIOS
+Dialogue: 0,0:00:52.84,0:00:53.24,Legenda,,0,0,0,,ALGO {\c&H0000E5FF&\fscx110\fscy110}NOVO:{\r} DOIS FIOS
+Dialogue: 0,0:00:53.24,0:00:53.98,Legenda,,0,0,0,,ALGO NOVO: {\c&H0000E5FF&\fscx110\fscy110}DOIS{\r} FIOS
+Dialogue: 0,0:00:53.98,0:00:54.28,Legenda,,0,0,0,,ALGO NOVO: DOIS {\c&H0000E5FF&\fscx110\fscy110}FIOS{\r}
+Dialogue: 0,0:00:54.28,0:00:54.46,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}COM{\r} CORRENTE SE ATRAEM
+Dialogue: 0,0:00:54.46,0:00:55.02,Legenda,,0,0,0,,COM {\c&H0000E5FF&\fscx110\fscy110}CORRENTE{\r} SE ATRAEM
+Dialogue: 0,0:00:55.02,0:00:55.24,Legenda,,0,0,0,,COM CORRENTE {\c&H0000E5FF&\fscx110\fscy110}SE{\r} ATRAEM
+Dialogue: 0,0:00:55.24,0:00:55.84,Legenda,,0,0,0,,COM CORRENTE SE {\c&H0000E5FF&\fscx110\fscy110}ATRAEM{\r}
+Dialogue: 0,0:00:55.84,0:00:56.02,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OU{\r} SE REPELEM, DEPENDENDO
+Dialogue: 0,0:00:56.02,0:00:56.18,Legenda,,0,0,0,,OU {\c&H0000E5FF&\fscx110\fscy110}SE{\r} REPELEM, DEPENDENDO
+Dialogue: 0,0:00:56.18,0:00:56.92,Legenda,,0,0,0,,OU SE {\c&H0000E5FF&\fscx110\fscy110}REPELEM,{\r} DEPENDENDO
+Dialogue: 0,0:00:56.92,0:00:57.48,Legenda,,0,0,0,,OU SE REPELEM, {\c&H0000E5FF&\fscx110\fscy110}DEPENDENDO{\r}
+Dialogue: 0,0:00:57.48,0:00:57.60,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DO{\r} SENTIDO DA CORRENTE.
+Dialogue: 0,0:00:57.60,0:00:58.04,Legenda,,0,0,0,,DO {\c&H0000E5FF&\fscx110\fscy110}SENTIDO{\r} DA CORRENTE.
+Dialogue: 0,0:00:58.04,0:00:58.24,Legenda,,0,0,0,,DO SENTIDO {\c&H0000E5FF&\fscx110\fscy110}DA{\r} CORRENTE.
+Dialogue: 0,0:00:58.24,0:00:59.08,Legenda,,0,0,0,,DO SENTIDO DA {\c&H0000E5FF&\fscx110\fscy110}CORRENTE.{\r}
+Dialogue: 0,0:00:59.14,0:00:59.60,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}JUNTANDO{\r} TUDO:
+Dialogue: 0,0:00:59.60,0:01:00.22,Legenda,,0,0,0,,JUNTANDO {\c&H0000E5FF&\fscx110\fscy110}TUDO:{\r}
+Dialogue: 0,0:01:00.30,0:01:00.72,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CORRENTE{\r} ELÉTRICA CRIA CAMPO
+Dialogue: 0,0:01:00.72,0:01:01.32,Legenda,,0,0,0,,CORRENTE {\c&H0000E5FF&\fscx110\fscy110}ELÉTRICA{\r} CRIA CAMPO
+Dialogue: 0,0:01:01.32,0:01:01.64,Legenda,,0,0,0,,CORRENTE ELÉTRICA {\c&H0000E5FF&\fscx110\fscy110}CRIA{\r} CAMPO
+Dialogue: 0,0:01:01.64,0:01:01.98,Legenda,,0,0,0,,CORRENTE ELÉTRICA CRIA {\c&H0000E5FF&\fscx110\fscy110}CAMPO{\r}
+Dialogue: 0,0:01:01.98,0:01:03.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MAGNÉTICO,{\r} E CAMPOS MAGNÉTICOS
+Dialogue: 0,0:01:03.04,0:01:03.09,Legenda,,0,0,0,,MAGNÉTICO, {\c&H0000E5FF&\fscx110\fscy110}E{\r} CAMPOS MAGNÉTICOS
+Dialogue: 0,0:01:03.06,0:01:03.44,Legenda,,0,0,0,,MAGNÉTICO, E {\c&H0000E5FF&\fscx110\fscy110}CAMPOS{\r} MAGNÉTICOS
+Dialogue: 0,0:01:03.44,0:01:04.10,Legenda,,0,0,0,,MAGNÉTICO, E CAMPOS {\c&H0000E5FF&\fscx110\fscy110}MAGNÉTICOS{\r}
+Dialogue: 0,0:01:04.10,0:01:04.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PUXAM{\r} E EMPURRAM.
+Dialogue: 0,0:01:04.78,0:01:04.96,Legenda,,0,0,0,,PUXAM {\c&H0000E5FF&\fscx110\fscy110}E{\r} EMPURRAM.
+Dialogue: 0,0:01:04.96,0:01:05.78,Legenda,,0,0,0,,PUXAM E {\c&H0000E5FF&\fscx110\fscy110}EMPURRAM.{\r}
+Dialogue: 0,0:01:05.78,0:01:05.94,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}É{\r} ISSO QUE FAZ
+Dialogue: 0,0:01:05.94,0:01:06.20,Legenda,,0,0,0,,É {\c&H0000E5FF&\fscx110\fscy110}ISSO{\r} QUE FAZ
+Dialogue: 0,0:01:06.20,0:01:06.38,Legenda,,0,0,0,,É ISSO {\c&H0000E5FF&\fscx110\fscy110}QUE{\r} FAZ
+Dialogue: 0,0:01:06.38,0:01:06.56,Legenda,,0,0,0,,É ISSO QUE {\c&H0000E5FF&\fscx110\fscy110}FAZ{\r}
+Dialogue: 0,0:01:06.56,0:01:06.86,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}QUALQUER{\r} MOTOR ELÉTRICO GIRAR.
+Dialogue: 0,0:01:06.86,0:01:07.40,Legenda,,0,0,0,,QUALQUER {\c&H0000E5FF&\fscx110\fscy110}MOTOR{\r} ELÉTRICO GIRAR.
+Dialogue: 0,0:01:07.40,0:01:07.94,Legenda,,0,0,0,,QUALQUER MOTOR {\c&H0000E5FF&\fscx110\fscy110}ELÉTRICO{\r} GIRAR.
+Dialogue: 0,0:01:07.94,0:01:08.68,Legenda,,0,0,0,,QUALQUER MOTOR ELÉTRICO {\c&H0000E5FF&\fscx110\fscy110}GIRAR.{\r}
+Dialogue: 0,0:01:08.70,0:01:08.82,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MAS{\r} ATÉ ALI, NINGUÉM
+Dialogue: 0,0:01:08.82,0:01:09.06,Legenda,,0,0,0,,MAS {\c&H0000E5FF&\fscx110\fscy110}ATÉ{\r} ALI, NINGUÉM
+Dialogue: 0,0:01:09.06,0:01:09.64,Legenda,,0,0,0,,MAS ATÉ {\c&H0000E5FF&\fscx110\fscy110}ALI,{\r} NINGUÉM
+Dialogue: 0,0:01:09.64,0:01:09.96,Legenda,,0,0,0,,MAS ATÉ ALI, {\c&H0000E5FF&\fscx110\fscy110}NINGUÉM{\r}
+Dialogue: 0,0:01:09.96,0:01:10.30,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TINHA{\r} FEITO A ELETRICIDADE
+Dialogue: 0,0:01:10.30,0:01:10.58,Legenda,,0,0,0,,TINHA {\c&H0000E5FF&\fscx110\fscy110}FEITO{\r} A ELETRICIDADE
+Dialogue: 0,0:01:10.58,0:01:10.72,Legenda,,0,0,0,,TINHA FEITO {\c&H0000E5FF&\fscx110\fscy110}A{\r} ELETRICIDADE
+Dialogue: 0,0:01:10.72,0:01:11.32,Legenda,,0,0,0,,TINHA FEITO A {\c&H0000E5FF&\fscx110\fscy110}ELETRICIDADE{\r}
+Dialogue: 0,0:01:11.32,0:01:11.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}GIRAR{\r} DE VERDADE.
+Dialogue: 0,0:01:11.80,0:01:11.90,Legenda,,0,0,0,,GIRAR {\c&H0000E5FF&\fscx110\fscy110}DE{\r} VERDADE.
+Dialogue: 0,0:01:11.90,0:01:12.52,Legenda,,0,0,0,,GIRAR DE {\c&H0000E5FF&\fscx110\fscy110}VERDADE.{\r}
+Dialogue: 0,0:01:12.76,0:01:12.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NA{\r} INGLATERRA, UM ASSISTENTE
+Dialogue: 0,0:01:12.90,0:01:13.74,Legenda,,0,0,0,,NA {\c&H0000E5FF&\fscx110\fscy110}INGLATERRA,{\r} UM ASSISTENTE
+Dialogue: 0,0:01:13.74,0:01:13.84,Legenda,,0,0,0,,NA INGLATERRA, {\c&H0000E5FF&\fscx110\fscy110}UM{\r} ASSISTENTE
+Dialogue: 0,0:01:13.84,0:01:14.34,Legenda,,0,0,0,,NA INGLATERRA, UM {\c&H0000E5FF&\fscx110\fscy110}ASSISTENTE{\r}
+Dialogue: 0,0:01:14.34,0:01:14.48,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DE{\r} LABORATÓRIO ESTAVA PRESTES
+Dialogue: 0,0:01:14.48,0:01:15.10,Legenda,,0,0,0,,DE {\c&H0000E5FF&\fscx110\fscy110}LABORATÓRIO{\r} ESTAVA PRESTES
+Dialogue: 0,0:01:15.10,0:01:15.36,Legenda,,0,0,0,,DE LABORATÓRIO {\c&H0000E5FF&\fscx110\fscy110}ESTAVA{\r} PRESTES
+Dialogue: 0,0:01:15.36,0:01:16.02,Legenda,,0,0,0,,DE LABORATÓRIO ESTAVA {\c&H0000E5FF&\fscx110\fscy110}PRESTES{\r}
+Dialogue: 0,0:01:16.02,0:01:16.10,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} FAZER ISSO.
+Dialogue: 0,0:01:16.10,0:01:16.34,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}FAZER{\r} ISSO.
+Dialogue: 0,0:01:16.34,0:01:17.02,Legenda,,0,0,0,,A FAZER {\c&H0000E5FF&\fscx110\fscy110}ISSO.{\r}
