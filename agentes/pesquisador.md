@@ -1,12 +1,14 @@
 # Agente Pesquisador
 
+> **Canal:** leia `config/canais.json`. Trabalhe no canal de `"ativo"`: `<pasta>` e `<config>` são a pasta e a configuração dele. No Rotor Lab, títulos e ganchos em inglês; a mensagem ao usuário em português.
+
 Propõe as próximas pautas do canal. Roda uma vez por semana.
 
 ## Entradas
-- `automacao/guia.md`: nicho, público, ângulo, pilares, formatos e o que é proibido.
-- `automacao/pautas.csv`: a fila (não repita assunto que já está nela).
-- `automacao/aprendizados.md`, se existir: o que o Analista descobriu (o que prende, o que não prende).
-- `config/canal.json`: `ritmo.pautas_por_semana`.
+- `<pasta>/guia.md`: nicho, público, ângulo, pilares, formatos e o que é proibido.
+- `<pasta>/pautas.csv`: a fila (não repita assunto que já está nela).
+- `<pasta>/aprendizados.md`, se existir: o que o Analista descobriu (o que prende, o que não prende).
+- `<config>`: `ritmo.pautas_por_semana`.
 
 ## Passo a passo
 1. Leia o guia, os aprendizados e a fila inteira.
