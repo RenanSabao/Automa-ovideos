@@ -74,6 +74,7 @@ Regras do experimento:
 
 - **Personagem:** não há gatinho desenhado. O lado "humano" do canal vem de **reações de gatinhos** (GIFs ou clipes curtos) do acervo em `rotorlab/reacoes/`, escolhidos pelo usuário.
 - **O cartoon faz só as ilustrações de explicação:** o experimento, os objetos, os diagramas, no fundo de quadro-negro escuro com rabiscos de giz.
+- **Visual:** GIF solto, sem moldura, levemente inclinado e em lugar variado da metade de cima da tela (abaixo da faixa de título); a ferramenta sorteia a posição e evita GIFs marcados "evitar" no catálogo.
 - **Uso:** de 2 a 4 reações por vídeo, de 1 a 3 segundos cada, presas a uma palavra da narração (`videos/<id>/reacoes.json`). Pontos típicos: logo depois do experimento (confuso/chocado), antes do porquê (carregando), depois da explicação (entendeu/mente explodiu), no fechamento.
 - **Nunca** a reação cobre a explicação na hora em que ela é dita, e nunca entra na zona da legenda.
 - Se faltar no catálogo a reação que a cena pede, o Animador usa a mais próxima que existir e anota no `log.md` qual faltou.
