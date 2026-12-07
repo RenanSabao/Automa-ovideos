@@ -1,0 +1,9 @@
+[
+ {
+  "cena": 1,
+  "inicio": 0,
+  "fim": 62.0,
+  "narracao": "Put a compass next to a wire. Nothing happens. Now connect the wire to a battery... and the needle jumps! Flip the battery around, and it swings the other way. Disconnect it, and the needle goes right back to north. So what's going on? Electric current makes a magnetic field. It wraps around the wire in invisible circles. And the compass needle is a tiny magnet, so it turns to line up with them. Reverse the current, and the circles reverse too. That's why the needle flipped. Here's the crazy part. Back then, most scientists treated electricity and magnetism as two separate things. This simple test, shown in Denmark in 1820, proved they're connected. And that changed everything. Put a wire with current inside a magnet, and the wire gets pushed. Keep pushing, over and over, and you get spin. That's an electric motor. The one in an electric car, in your fan, in your phone's vibration. They all started with a compass needle that moved on its own. Next time: how do you turn that push into a real spinning machine?",
+  "visual": "R1 completo"
+ }
+]

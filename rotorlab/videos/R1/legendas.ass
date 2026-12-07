@@ -1,0 +1,194 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Legenda,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PUT{\r} A COMPASS NEXT
+Dialogue: 0,0:00:00.16,0:00:00.32,Legenda,,0,0,0,,PUT {\c&H0000E5FF&\fscx110\fscy110}A{\r} COMPASS NEXT
+Dialogue: 0,0:00:00.32,0:00:00.56,Legenda,,0,0,0,,PUT A {\c&H0000E5FF&\fscx110\fscy110}COMPASS{\r} NEXT
+Dialogue: 0,0:00:00.56,0:00:00.90,Legenda,,0,0,0,,PUT A COMPASS {\c&H0000E5FF&\fscx110\fscy110}NEXT{\r}
+Dialogue: 0,0:00:00.90,0:00:01.12,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TO{\r} A WIRE.
+Dialogue: 0,0:00:01.12,0:00:01.22,Legenda,,0,0,0,,TO {\c&H0000E5FF&\fscx110\fscy110}A{\r} WIRE.
+Dialogue: 0,0:00:01.22,0:00:01.84,Legenda,,0,0,0,,TO A {\c&H0000E5FF&\fscx110\fscy110}WIRE.{\r}
+Dialogue: 0,0:00:02.06,0:00:02.34,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NOTHING{\r} HAPPENS.
+Dialogue: 0,0:00:02.34,0:00:03.00,Legenda,,0,0,0,,NOTHING {\c&H0000E5FF&\fscx110\fscy110}HAPPENS.{\r}
+Dialogue: 0,0:00:03.30,0:00:03.60,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NOW{\r} CONNECT THE WIRE
+Dialogue: 0,0:00:03.60,0:00:03.90,Legenda,,0,0,0,,NOW {\c&H0000E5FF&\fscx110\fscy110}CONNECT{\r} THE WIRE
+Dialogue: 0,0:00:03.90,0:00:04.12,Legenda,,0,0,0,,NOW CONNECT {\c&H0000E5FF&\fscx110\fscy110}THE{\r} WIRE
+Dialogue: 0,0:00:04.12,0:00:04.34,Legenda,,0,0,0,,NOW CONNECT THE {\c&H0000E5FF&\fscx110\fscy110}WIRE{\r}
+Dialogue: 0,0:00:04.34,0:00:04.56,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TO{\r} A BATTERY...
+Dialogue: 0,0:00:04.56,0:00:04.70,Legenda,,0,0,0,,TO {\c&H0000E5FF&\fscx110\fscy110}A{\r} BATTERY...
+Dialogue: 0,0:00:04.70,0:00:05.38,Legenda,,0,0,0,,TO A {\c&H0000E5FF&\fscx110\fscy110}BATTERY...{\r}
+Dialogue: 0,0:00:05.56,0:00:05.68,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} THE NEEDLE JUMPS!
+Dialogue: 0,0:00:05.68,0:00:05.78,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}THE{\r} NEEDLE JUMPS!
+Dialogue: 0,0:00:05.78,0:00:05.96,Legenda,,0,0,0,,AND THE {\c&H0000E5FF&\fscx110\fscy110}NEEDLE{\r} JUMPS!
+Dialogue: 0,0:00:05.96,0:00:06.72,Legenda,,0,0,0,,AND THE NEEDLE {\c&H0000E5FF&\fscx110\fscy110}JUMPS!{\r}
+Dialogue: 0,0:00:07.02,0:00:07.18,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FLIP{\r} THE BATTERY AROUND,
+Dialogue: 0,0:00:07.18,0:00:07.34,Legenda,,0,0,0,,FLIP {\c&H0000E5FF&\fscx110\fscy110}THE{\r} BATTERY AROUND,
+Dialogue: 0,0:00:07.34,0:00:07.64,Legenda,,0,0,0,,FLIP THE {\c&H0000E5FF&\fscx110\fscy110}BATTERY{\r} AROUND,
+Dialogue: 0,0:00:07.64,0:00:08.08,Legenda,,0,0,0,,FLIP THE BATTERY {\c&H0000E5FF&\fscx110\fscy110}AROUND,{\r}
+Dialogue: 0,0:00:08.08,0:00:08.44,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} IT SWINGS THE
+Dialogue: 0,0:00:08.44,0:00:08.54,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}IT{\r} SWINGS THE
+Dialogue: 0,0:00:08.54,0:00:08.74,Legenda,,0,0,0,,AND IT {\c&H0000E5FF&\fscx110\fscy110}SWINGS{\r} THE
+Dialogue: 0,0:00:08.74,0:00:09.02,Legenda,,0,0,0,,AND IT SWINGS {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:00:09.02,0:00:09.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OTHER{\r} WAY.
+Dialogue: 0,0:00:09.16,0:00:09.74,Legenda,,0,0,0,,OTHER {\c&H0000E5FF&\fscx110\fscy110}WAY.{\r}
+Dialogue: 0,0:00:09.82,0:00:10.24,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DISCONNECT{\r} IT, AND THE
+Dialogue: 0,0:00:10.24,0:00:10.48,Legenda,,0,0,0,,DISCONNECT {\c&H0000E5FF&\fscx110\fscy110}IT,{\r} AND THE
+Dialogue: 0,0:00:10.48,0:00:10.84,Legenda,,0,0,0,,DISCONNECT IT, {\c&H0000E5FF&\fscx110\fscy110}AND{\r} THE
+Dialogue: 0,0:00:10.84,0:00:10.94,Legenda,,0,0,0,,DISCONNECT IT, AND {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:00:10.94,0:00:11.14,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NEEDLE{\r} GOES RIGHT BACK
+Dialogue: 0,0:00:11.14,0:00:11.40,Legenda,,0,0,0,,NEEDLE {\c&H0000E5FF&\fscx110\fscy110}GOES{\r} RIGHT BACK
+Dialogue: 0,0:00:11.40,0:00:11.72,Legenda,,0,0,0,,NEEDLE GOES {\c&H0000E5FF&\fscx110\fscy110}RIGHT{\r} BACK
+Dialogue: 0,0:00:11.72,0:00:11.96,Legenda,,0,0,0,,NEEDLE GOES RIGHT {\c&H0000E5FF&\fscx110\fscy110}BACK{\r}
+Dialogue: 0,0:00:11.96,0:00:12.14,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TO{\r} NORTH.
+Dialogue: 0,0:00:12.14,0:00:12.66,Legenda,,0,0,0,,TO {\c&H0000E5FF&\fscx110\fscy110}NORTH.{\r}
+Dialogue: 0,0:00:12.92,0:00:13.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO{\r} WHAT'S GOING ON?
+Dialogue: 0,0:00:13.16,0:00:13.52,Legenda,,0,0,0,,SO {\c&H0000E5FF&\fscx110\fscy110}WHAT'S{\r} GOING ON?
+Dialogue: 0,0:00:13.52,0:00:13.70,Legenda,,0,0,0,,SO WHAT'S {\c&H0000E5FF&\fscx110\fscy110}GOING{\r} ON?
+Dialogue: 0,0:00:13.70,0:00:14.28,Legenda,,0,0,0,,SO WHAT'S GOING {\c&H0000E5FF&\fscx110\fscy110}ON?{\r}
+Dialogue: 0,0:00:14.54,0:00:14.88,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ELECTRIC{\r} CURRENT MAKES A
+Dialogue: 0,0:00:14.88,0:00:15.30,Legenda,,0,0,0,,ELECTRIC {\c&H0000E5FF&\fscx110\fscy110}CURRENT{\r} MAKES A
+Dialogue: 0,0:00:15.30,0:00:15.58,Legenda,,0,0,0,,ELECTRIC CURRENT {\c&H0000E5FF&\fscx110\fscy110}MAKES{\r} A
+Dialogue: 0,0:00:15.58,0:00:15.74,Legenda,,0,0,0,,ELECTRIC CURRENT MAKES {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:15.74,0:00:16.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MAGNETIC{\r} FIELD.
+Dialogue: 0,0:00:16.04,0:00:16.82,Legenda,,0,0,0,,MAGNETIC {\c&H0000E5FF&\fscx110\fscy110}FIELD.{\r}
+Dialogue: 0,0:00:17.00,0:00:17.12,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IT{\r} WRAPS AROUND THE
+Dialogue: 0,0:00:17.12,0:00:17.42,Legenda,,0,0,0,,IT {\c&H0000E5FF&\fscx110\fscy110}WRAPS{\r} AROUND THE
+Dialogue: 0,0:00:17.42,0:00:17.70,Legenda,,0,0,0,,IT WRAPS {\c&H0000E5FF&\fscx110\fscy110}AROUND{\r} THE
+Dialogue: 0,0:00:17.70,0:00:17.86,Legenda,,0,0,0,,IT WRAPS AROUND {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:00:17.86,0:00:18.14,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WIRE{\r} IN INVISIBLE CIRCLES.
+Dialogue: 0,0:00:18.14,0:00:18.36,Legenda,,0,0,0,,WIRE {\c&H0000E5FF&\fscx110\fscy110}IN{\r} INVISIBLE CIRCLES.
+Dialogue: 0,0:00:18.36,0:00:18.74,Legenda,,0,0,0,,WIRE IN {\c&H0000E5FF&\fscx110\fscy110}INVISIBLE{\r} CIRCLES.
+Dialogue: 0,0:00:18.74,0:00:19.52,Legenda,,0,0,0,,WIRE IN INVISIBLE {\c&H0000E5FF&\fscx110\fscy110}CIRCLES.{\r}
+Dialogue: 0,0:00:19.76,0:00:19.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} THE COMPASS NEEDLE
+Dialogue: 0,0:00:19.90,0:00:19.98,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}THE{\r} COMPASS NEEDLE
+Dialogue: 0,0:00:19.98,0:00:20.24,Legenda,,0,0,0,,AND THE {\c&H0000E5FF&\fscx110\fscy110}COMPASS{\r} NEEDLE
+Dialogue: 0,0:00:20.24,0:00:20.56,Legenda,,0,0,0,,AND THE COMPASS {\c&H0000E5FF&\fscx110\fscy110}NEEDLE{\r}
+Dialogue: 0,0:00:20.56,0:00:20.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IS{\r} A TINY MAGNET,
+Dialogue: 0,0:00:20.80,0:00:20.94,Legenda,,0,0,0,,IS {\c&H0000E5FF&\fscx110\fscy110}A{\r} TINY MAGNET,
+Dialogue: 0,0:00:20.94,0:00:21.18,Legenda,,0,0,0,,IS A {\c&H0000E5FF&\fscx110\fscy110}TINY{\r} MAGNET,
+Dialogue: 0,0:00:21.18,0:00:21.78,Legenda,,0,0,0,,IS A TINY {\c&H0000E5FF&\fscx110\fscy110}MAGNET,{\r}
+Dialogue: 0,0:00:21.78,0:00:21.98,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO{\r} IT TURNS TO
+Dialogue: 0,0:00:21.98,0:00:22.16,Legenda,,0,0,0,,SO {\c&H0000E5FF&\fscx110\fscy110}IT{\r} TURNS TO
+Dialogue: 0,0:00:22.16,0:00:22.48,Legenda,,0,0,0,,SO IT {\c&H0000E5FF&\fscx110\fscy110}TURNS{\r} TO
+Dialogue: 0,0:00:22.48,0:00:22.66,Legenda,,0,0,0,,SO IT TURNS {\c&H0000E5FF&\fscx110\fscy110}TO{\r}
+Dialogue: 0,0:00:22.66,0:00:22.84,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LINE{\r} UP WITH THEM.
+Dialogue: 0,0:00:22.84,0:00:23.04,Legenda,,0,0,0,,LINE {\c&H0000E5FF&\fscx110\fscy110}UP{\r} WITH THEM.
+Dialogue: 0,0:00:23.04,0:00:23.18,Legenda,,0,0,0,,LINE UP {\c&H0000E5FF&\fscx110\fscy110}WITH{\r} THEM.
+Dialogue: 0,0:00:23.18,0:00:23.66,Legenda,,0,0,0,,LINE UP WITH {\c&H0000E5FF&\fscx110\fscy110}THEM.{\r}
+Dialogue: 0,0:00:23.74,0:00:24.10,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}REVERSE{\r} THE CURRENT, AND
+Dialogue: 0,0:00:24.10,0:00:24.22,Legenda,,0,0,0,,REVERSE {\c&H0000E5FF&\fscx110\fscy110}THE{\r} CURRENT, AND
+Dialogue: 0,0:00:24.22,0:00:24.52,Legenda,,0,0,0,,REVERSE THE {\c&H0000E5FF&\fscx110\fscy110}CURRENT,{\r} AND
+Dialogue: 0,0:00:24.52,0:00:24.84,Legenda,,0,0,0,,REVERSE THE CURRENT, {\c&H0000E5FF&\fscx110\fscy110}AND{\r}
+Dialogue: 0,0:00:24.84,0:00:24.96,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} CIRCLES REVERSE TOO.
+Dialogue: 0,0:00:24.96,0:00:25.26,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}CIRCLES{\r} REVERSE TOO.
+Dialogue: 0,0:00:25.26,0:00:25.56,Legenda,,0,0,0,,THE CIRCLES {\c&H0000E5FF&\fscx110\fscy110}REVERSE{\r} TOO.
+Dialogue: 0,0:00:25.56,0:00:26.26,Legenda,,0,0,0,,THE CIRCLES REVERSE {\c&H0000E5FF&\fscx110\fscy110}TOO.{\r}
+Dialogue: 0,0:00:26.40,0:00:26.70,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAT'S{\r} WHY THE NEEDLE
+Dialogue: 0,0:00:26.70,0:00:26.82,Legenda,,0,0,0,,THAT'S {\c&H0000E5FF&\fscx110\fscy110}WHY{\r} THE NEEDLE
+Dialogue: 0,0:00:26.82,0:00:26.94,Legenda,,0,0,0,,THAT'S WHY {\c&H0000E5FF&\fscx110\fscy110}THE{\r} NEEDLE
+Dialogue: 0,0:00:26.94,0:00:27.12,Legenda,,0,0,0,,THAT'S WHY THE {\c&H0000E5FF&\fscx110\fscy110}NEEDLE{\r}
+Dialogue: 0,0:00:27.12,0:00:27.72,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FLIPPED.{\r}
+Dialogue: 0,0:00:28.00,0:00:28.32,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HERE'S{\r} THE CRAZY PART.
+Dialogue: 0,0:00:28.32,0:00:28.44,Legenda,,0,0,0,,HERE'S {\c&H0000E5FF&\fscx110\fscy110}THE{\r} CRAZY PART.
+Dialogue: 0,0:00:28.44,0:00:28.88,Legenda,,0,0,0,,HERE'S THE {\c&H0000E5FF&\fscx110\fscy110}CRAZY{\r} PART.
+Dialogue: 0,0:00:28.88,0:00:29.18,Legenda,,0,0,0,,HERE'S THE CRAZY {\c&H0000E5FF&\fscx110\fscy110}PART.{\r}
+Dialogue: 0,0:00:29.18,0:00:29.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BACK{\r} THEN, MOST SCIENTISTS
+Dialogue: 0,0:00:29.80,0:00:30.38,Legenda,,0,0,0,,BACK {\c&H0000E5FF&\fscx110\fscy110}THEN,{\r} MOST SCIENTISTS
+Dialogue: 0,0:00:30.38,0:00:30.60,Legenda,,0,0,0,,BACK THEN, {\c&H0000E5FF&\fscx110\fscy110}MOST{\r} SCIENTISTS
+Dialogue: 0,0:00:30.60,0:00:31.06,Legenda,,0,0,0,,BACK THEN, MOST {\c&H0000E5FF&\fscx110\fscy110}SCIENTISTS{\r}
+Dialogue: 0,0:00:31.06,0:00:31.54,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TREATED{\r} ELECTRICITY AND MAGNETISM
+Dialogue: 0,0:00:31.54,0:00:32.04,Legenda,,0,0,0,,TREATED {\c&H0000E5FF&\fscx110\fscy110}ELECTRICITY{\r} AND MAGNETISM
+Dialogue: 0,0:00:32.04,0:00:32.42,Legenda,,0,0,0,,TREATED ELECTRICITY {\c&H0000E5FF&\fscx110\fscy110}AND{\r} MAGNETISM
+Dialogue: 0,0:00:32.42,0:00:33.00,Legenda,,0,0,0,,TREATED ELECTRICITY AND {\c&H0000E5FF&\fscx110\fscy110}MAGNETISM{\r}
+Dialogue: 0,0:00:33.00,0:00:33.22,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AS{\r} TWO SEPARATE THINGS.
+Dialogue: 0,0:00:33.22,0:00:33.52,Legenda,,0,0,0,,AS {\c&H0000E5FF&\fscx110\fscy110}TWO{\r} SEPARATE THINGS.
+Dialogue: 0,0:00:33.52,0:00:34.00,Legenda,,0,0,0,,AS TWO {\c&H0000E5FF&\fscx110\fscy110}SEPARATE{\r} THINGS.
+Dialogue: 0,0:00:34.00,0:00:34.74,Legenda,,0,0,0,,AS TWO SEPARATE {\c&H0000E5FF&\fscx110\fscy110}THINGS.{\r}
+Dialogue: 0,0:00:34.90,0:00:35.10,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THIS{\r} SIMPLE TEST, SHOWN
+Dialogue: 0,0:00:35.10,0:00:35.46,Legenda,,0,0,0,,THIS {\c&H0000E5FF&\fscx110\fscy110}SIMPLE{\r} TEST, SHOWN
+Dialogue: 0,0:00:35.46,0:00:36.02,Legenda,,0,0,0,,THIS SIMPLE {\c&H0000E5FF&\fscx110\fscy110}TEST,{\r} SHOWN
+Dialogue: 0,0:00:36.02,0:00:36.28,Legenda,,0,0,0,,THIS SIMPLE TEST, {\c&H0000E5FF&\fscx110\fscy110}SHOWN{\r}
+Dialogue: 0,0:00:36.28,0:00:36.44,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} DENMARK IN 1820,
+Dialogue: 0,0:00:36.44,0:00:36.74,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}DENMARK{\r} IN 1820,
+Dialogue: 0,0:00:36.74,0:00:36.98,Legenda,,0,0,0,,IN DENMARK {\c&H0000E5FF&\fscx110\fscy110}IN{\r} 1820,
+Dialogue: 0,0:00:36.98,0:00:38.06,Legenda,,0,0,0,,IN DENMARK IN {\c&H0000E5FF&\fscx110\fscy110}1820,{\r}
+Dialogue: 0,0:00:38.14,0:00:38.50,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PROVED{\r} THEY'RE CONNECTED.
+Dialogue: 0,0:00:38.50,0:00:38.80,Legenda,,0,0,0,,PROVED {\c&H0000E5FF&\fscx110\fscy110}THEY'RE{\r} CONNECTED.
+Dialogue: 0,0:00:38.80,0:00:39.50,Legenda,,0,0,0,,PROVED THEY'RE {\c&H0000E5FF&\fscx110\fscy110}CONNECTED.{\r}
+Dialogue: 0,0:00:39.64,0:00:39.82,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} THAT CHANGED EVERYTHING.
+Dialogue: 0,0:00:39.82,0:00:40.10,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}THAT{\r} CHANGED EVERYTHING.
+Dialogue: 0,0:00:40.10,0:00:40.60,Legenda,,0,0,0,,AND THAT {\c&H0000E5FF&\fscx110\fscy110}CHANGED{\r} EVERYTHING.
+Dialogue: 0,0:00:40.60,0:00:41.52,Legenda,,0,0,0,,AND THAT CHANGED {\c&H0000E5FF&\fscx110\fscy110}EVERYTHING.{\r}
+Dialogue: 0,0:00:41.78,0:00:41.94,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PUT{\r} A WIRE WITH
+Dialogue: 0,0:00:41.94,0:00:42.06,Legenda,,0,0,0,,PUT {\c&H0000E5FF&\fscx110\fscy110}A{\r} WIRE WITH
+Dialogue: 0,0:00:42.06,0:00:42.30,Legenda,,0,0,0,,PUT A {\c&H0000E5FF&\fscx110\fscy110}WIRE{\r} WITH
+Dialogue: 0,0:00:42.30,0:00:42.50,Legenda,,0,0,0,,PUT A WIRE {\c&H0000E5FF&\fscx110\fscy110}WITH{\r}
+Dialogue: 0,0:00:42.50,0:00:42.82,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CURRENT{\r} INSIDE A MAGNET,
+Dialogue: 0,0:00:42.82,0:00:43.24,Legenda,,0,0,0,,CURRENT {\c&H0000E5FF&\fscx110\fscy110}INSIDE{\r} A MAGNET,
+Dialogue: 0,0:00:43.24,0:00:43.36,Legenda,,0,0,0,,CURRENT INSIDE {\c&H0000E5FF&\fscx110\fscy110}A{\r} MAGNET,
+Dialogue: 0,0:00:43.36,0:00:43.74,Legenda,,0,0,0,,CURRENT INSIDE A {\c&H0000E5FF&\fscx110\fscy110}MAGNET,{\r}
+Dialogue: 0,0:00:43.74,0:00:44.10,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} THE WIRE GETS
+Dialogue: 0,0:00:44.10,0:00:44.20,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}THE{\r} WIRE GETS
+Dialogue: 0,0:00:44.20,0:00:44.44,Legenda,,0,0,0,,AND THE {\c&H0000E5FF&\fscx110\fscy110}WIRE{\r} GETS
+Dialogue: 0,0:00:44.44,0:00:44.66,Legenda,,0,0,0,,AND THE WIRE {\c&H0000E5FF&\fscx110\fscy110}GETS{\r}
+Dialogue: 0,0:00:44.66,0:00:45.32,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PUSHED.{\r}
+Dialogue: 0,0:00:45.48,0:00:45.72,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}KEEP{\r} PUSHING, OVER AND
+Dialogue: 0,0:00:45.72,0:00:46.06,Legenda,,0,0,0,,KEEP {\c&H0000E5FF&\fscx110\fscy110}PUSHING,{\r} OVER AND
+Dialogue: 0,0:00:46.06,0:00:46.64,Legenda,,0,0,0,,KEEP PUSHING, {\c&H0000E5FF&\fscx110\fscy110}OVER{\r} AND
+Dialogue: 0,0:00:46.64,0:00:46.86,Legenda,,0,0,0,,KEEP PUSHING, OVER {\c&H0000E5FF&\fscx110\fscy110}AND{\r}
+Dialogue: 0,0:00:46.86,0:00:47.12,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OVER,{\r} AND YOU GET
+Dialogue: 0,0:00:47.12,0:00:47.56,Legenda,,0,0,0,,OVER, {\c&H0000E5FF&\fscx110\fscy110}AND{\r} YOU GET
+Dialogue: 0,0:00:47.56,0:00:47.66,Legenda,,0,0,0,,OVER, AND {\c&H0000E5FF&\fscx110\fscy110}YOU{\r} GET
+Dialogue: 0,0:00:47.66,0:00:47.84,Legenda,,0,0,0,,OVER, AND YOU {\c&H0000E5FF&\fscx110\fscy110}GET{\r}
+Dialogue: 0,0:00:47.84,0:00:48.52,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SPIN.{\r}
+Dialogue: 0,0:00:48.74,0:00:49.12,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAT'S{\r} AN ELECTRIC MOTOR.
+Dialogue: 0,0:00:49.12,0:00:49.28,Legenda,,0,0,0,,THAT'S {\c&H0000E5FF&\fscx110\fscy110}AN{\r} ELECTRIC MOTOR.
+Dialogue: 0,0:00:49.28,0:00:49.60,Legenda,,0,0,0,,THAT'S AN {\c&H0000E5FF&\fscx110\fscy110}ELECTRIC{\r} MOTOR.
+Dialogue: 0,0:00:49.60,0:00:50.34,Legenda,,0,0,0,,THAT'S AN ELECTRIC {\c&H0000E5FF&\fscx110\fscy110}MOTOR.{\r}
+Dialogue: 0,0:00:50.46,0:00:50.62,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} ONE IN AN
+Dialogue: 0,0:00:50.62,0:00:50.82,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}ONE{\r} IN AN
+Dialogue: 0,0:00:50.82,0:00:51.02,Legenda,,0,0,0,,THE ONE {\c&H0000E5FF&\fscx110\fscy110}IN{\r} AN
+Dialogue: 0,0:00:51.02,0:00:51.10,Legenda,,0,0,0,,THE ONE IN {\c&H0000E5FF&\fscx110\fscy110}AN{\r}
+Dialogue: 0,0:00:51.10,0:00:51.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ELECTRIC{\r} CAR, IN YOUR
+Dialogue: 0,0:00:51.36,0:00:52.16,Legenda,,0,0,0,,ELECTRIC {\c&H0000E5FF&\fscx110\fscy110}CAR,{\r} IN YOUR
+Dialogue: 0,0:00:52.16,0:00:52.26,Legenda,,0,0,0,,ELECTRIC CAR, {\c&H0000E5FF&\fscx110\fscy110}IN{\r} YOUR
+Dialogue: 0,0:00:52.26,0:00:52.38,Legenda,,0,0,0,,ELECTRIC CAR, IN {\c&H0000E5FF&\fscx110\fscy110}YOUR{\r}
+Dialogue: 0,0:00:52.38,0:00:53.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FAN,{\r} IN YOUR PHONE'S
+Dialogue: 0,0:00:53.04,0:00:53.16,Legenda,,0,0,0,,FAN, {\c&H0000E5FF&\fscx110\fscy110}IN{\r} YOUR PHONE'S
+Dialogue: 0,0:00:53.16,0:00:53.28,Legenda,,0,0,0,,FAN, IN {\c&H0000E5FF&\fscx110\fscy110}YOUR{\r} PHONE'S
+Dialogue: 0,0:00:53.28,0:00:53.60,Legenda,,0,0,0,,FAN, IN YOUR {\c&H0000E5FF&\fscx110\fscy110}PHONE'S{\r}
+Dialogue: 0,0:00:53.60,0:00:54.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}VIBRATION.{\r}
+Dialogue: 0,0:00:54.38,0:00:54.60,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THEY{\r} ALL STARTED WITH
+Dialogue: 0,0:00:54.60,0:00:54.94,Legenda,,0,0,0,,THEY {\c&H0000E5FF&\fscx110\fscy110}ALL{\r} STARTED WITH
+Dialogue: 0,0:00:54.94,0:00:55.28,Legenda,,0,0,0,,THEY ALL {\c&H0000E5FF&\fscx110\fscy110}STARTED{\r} WITH
+Dialogue: 0,0:00:55.28,0:00:55.48,Legenda,,0,0,0,,THEY ALL STARTED {\c&H0000E5FF&\fscx110\fscy110}WITH{\r}
+Dialogue: 0,0:00:55.48,0:00:55.64,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} COMPASS NEEDLE THAT
+Dialogue: 0,0:00:55.64,0:00:55.88,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}COMPASS{\r} NEEDLE THAT
+Dialogue: 0,0:00:55.88,0:00:56.18,Legenda,,0,0,0,,A COMPASS {\c&H0000E5FF&\fscx110\fscy110}NEEDLE{\r} THAT
+Dialogue: 0,0:00:56.18,0:00:56.42,Legenda,,0,0,0,,A COMPASS NEEDLE {\c&H0000E5FF&\fscx110\fscy110}THAT{\r}
+Dialogue: 0,0:00:56.42,0:00:56.74,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MOVED{\r} ON ITS OWN.
+Dialogue: 0,0:00:56.74,0:00:56.94,Legenda,,0,0,0,,MOVED {\c&H0000E5FF&\fscx110\fscy110}ON{\r} ITS OWN.
+Dialogue: 0,0:00:56.94,0:00:57.08,Legenda,,0,0,0,,MOVED ON {\c&H0000E5FF&\fscx110\fscy110}ITS{\r} OWN.
+Dialogue: 0,0:00:57.08,0:00:57.36,Legenda,,0,0,0,,MOVED ON ITS {\c&H0000E5FF&\fscx110\fscy110}OWN.{\r}
+Dialogue: 0,0:00:57.36,0:00:58.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NEXT{\r} TIME:
+Dialogue: 0,0:00:58.06,0:00:58.64,Legenda,,0,0,0,,NEXT {\c&H0000E5FF&\fscx110\fscy110}TIME:{\r}
+Dialogue: 0,0:00:58.76,0:00:58.92,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HOW{\r} DO YOU TURN
+Dialogue: 0,0:00:58.92,0:00:59.02,Legenda,,0,0,0,,HOW {\c&H0000E5FF&\fscx110\fscy110}DO{\r} YOU TURN
+Dialogue: 0,0:00:59.02,0:00:59.10,Legenda,,0,0,0,,HOW DO {\c&H0000E5FF&\fscx110\fscy110}YOU{\r} TURN
+Dialogue: 0,0:00:59.10,0:00:59.32,Legenda,,0,0,0,,HOW DO YOU {\c&H0000E5FF&\fscx110\fscy110}TURN{\r}
+Dialogue: 0,0:00:59.32,0:00:59.50,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAT{\r} PUSH INTO A
+Dialogue: 0,0:00:59.50,0:00:59.86,Legenda,,0,0,0,,THAT {\c&H0000E5FF&\fscx110\fscy110}PUSH{\r} INTO A
+Dialogue: 0,0:00:59.86,0:01:00.24,Legenda,,0,0,0,,THAT PUSH {\c&H0000E5FF&\fscx110\fscy110}INTO{\r} A
+Dialogue: 0,0:01:00.24,0:01:00.46,Legenda,,0,0,0,,THAT PUSH INTO {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:01:00.46,0:01:00.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}REAL{\r} SPINNING MACHINE?
+Dialogue: 0,0:01:00.80,0:01:01.20,Legenda,,0,0,0,,REAL {\c&H0000E5FF&\fscx110\fscy110}SPINNING{\r} MACHINE?
+Dialogue: 0,0:01:01.20,0:01:01.96,Legenda,,0,0,0,,REAL SPINNING {\c&H0000E5FF&\fscx110\fscy110}MACHINE?{\r}
