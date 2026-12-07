@@ -8,3 +8,8 @@
   - Para retomar: deixar o computador ligado com o Chrome aberto e a extensão Claude in Chrome conectada. A próxima execução retoma pelo status `vídeo pronto`.
   - Os .mp4 não vão para o repositório. Se a sessão nova não tiver `saida/M1_final.mp4`, basta refilmar as cenas (`cenas2d/` e `midia/narracao.mp3` estão no repositório, sem novo gasto de voz) e montar de novo.
   - Horário previsto: o próximo livre de `config/canal.json` (H1 e H2 ocupam 07/12 12:00 e 19:00; o próximo é 08/12/2026 12:00, a conferir no Studio).
+
+## 07/12/2026 (execução agendada do Produtor)
+- **Publicador: TRAVOU de novo.** O Claude in Chrome respondeu "Browser extension is not connected": o Chrome do computador do usuário não foi alcançado (computador dormindo/desligado, Chrome fechado ou extensão desconectada/deslogada). Nada foi enviado ao YouTube; status continua `vídeo pronto`.
+- Não foi produzido outro vídeo nesta execução (limite de 1 por execução; a M1 é a pauta da vez).
+- Para retomar: deixar o computador ligado, Chrome aberto e a extensão Claude in Chrome logada na mesma conta/organização do claude.ai. Horário previsto continua sendo o próximo livre (08/12/2026 12:00, a conferir no Studio).
