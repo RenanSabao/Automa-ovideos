@@ -13,3 +13,8 @@
 - **Publicador: TRAVOU de novo.** O Claude in Chrome respondeu "Browser extension is not connected": o Chrome do computador do usuário não foi alcançado (computador dormindo/desligado, Chrome fechado ou extensão desconectada/deslogada). Nada foi enviado ao YouTube; status continua `vídeo pronto`.
 - Não foi produzido outro vídeo nesta execução (limite de 1 por execução; a M1 é a pauta da vez).
 - Para retomar: deixar o computador ligado, Chrome aberto e a extensão Claude in Chrome logada na mesma conta/organização do claude.ai. Horário previsto continua sendo o próximo livre (08/12/2026 12:00, a conferir no Studio).
+
+## 07/12/2026 (retomada manual, com o usuário)
+- Causa do travamento: o usuário usava o Brave; com o Google Chrome aberto e a extensão Claude in Chrome logada, a conexão funcionou.
+- Cenas refilmadas e vídeo remontado a partir do repositório (sem novo gasto de voz); versão de upload de 3,4 MB.
+- **Publicador:** enviado e programado para 08/12/2026 12:00 (GMT-03:00). Link: https://youtube.com/shorts/1JyGWBJUimk. Status `agendado`.
