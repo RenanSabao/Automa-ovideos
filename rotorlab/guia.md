@@ -70,6 +70,14 @@ Regras do experimento:
 - **Reaproveitamento:** com a estrutura "experimento primeiro", os vídeos do Sabão (H1, H2) não podem ser só redublados; a ordem das cenas muda. Reaproveitar personagens, peças e cenários (`lib.js`, `pecas.js`, cenas2d) e refazer a montagem.
 - **Voz:** Todd (ElevenLabs, americano, jovem, didático), em `config/rotorlab.json`.
 
+## Reações (decisão de 07/12/2026)
+
+- **Personagem:** não há gatinho desenhado. O lado "humano" do canal vem de **reações de gatinhos** (GIFs ou clipes curtos) do acervo em `rotorlab/reacoes/`, escolhidos pelo usuário.
+- **O cartoon faz só as ilustrações de explicação:** o experimento, os objetos, os diagramas, no fundo de quadro-negro escuro com rabiscos de giz.
+- **Uso:** de 2 a 4 reações por vídeo, de 1 a 3 segundos cada, presas a uma palavra da narração (`videos/<id>/reacoes.json`). Pontos típicos: logo depois do experimento (confuso/chocado), antes do porquê (carregando), depois da explicação (entendeu/mente explodiu), no fechamento.
+- **Nunca** a reação cobre a explicação na hora em que ela é dita, e nunca entra na zona da legenda.
+- Se faltar no catálogo a reação que a cena pede, o Animador usa a mais próxima que existir e anota no `log.md` qual faltou.
+
 ## Menos é mais
 
 - Sem nomes de pessoas na narração (nomes vão na descrição, "People in this video: …"). Países sim, cidades não (salvo quando a cidade é o assunto). Datas só com ano.
@@ -77,4 +85,4 @@ Regras do experimento:
 
 ## Precisão e proibido
 
-Mesmas regras do Sabão: todo número com fonte (link + data) no arquivo do vídeo; datas conferidas em duas fontes; previsão nunca como fato; nada de título alarmista; nada de realismo sintético sem marcar; nada de trecho de vídeo de outro canal; nada de conselho financeiro ("buy this stock", "this EV is a good investment"); nada de tomar lado em política (crédito fiscal, tarifas): explicar o efeito com dados, sem opinião.
+Mesmas regras do Sabão: todo número com fonte (link + data) no arquivo do vídeo; datas conferidas em duas fontes; previsão nunca como fato; nada de título alarmista; nada de realismo sintético sem marcar; nada de trecho de vídeo de outro canal, exceto as reações curtas do acervo (com fonte anotada); nada de conselho financeiro ("buy this stock", "this EV is a good investment"); nada de tomar lado em política (crédito fiscal, tarifas): explicar o efeito com dados, sem opinião.

@@ -15,3 +15,6 @@ estilos/*.png
 
 # vídeos não vão para o repositório (ficam no YouTube); a narração fica
 *.mp4
+
+# reações curtas dos canais vão para o repositório
+!*/reacoes/*.mp4

@@ -95,9 +95,14 @@ def main():
         estilo = ("FontName=DejaVu Sans,Bold=1,FontSize=14,PrimaryColour=&H00FFFFFF,"
                   "OutlineColour=&H00000000,Outline=3,Shadow=0,Alignment=2,MarginV=60")
         filtro_legenda = f"subtitles='{(pasta / 'legendas.srt').resolve()}':force_style='{estilo}'"
+    # reações (GIFs) presas a palavras da narração, por baixo da legenda
+    import reacoes as R
+    lista_r = R.carregar(pasta)
+    cadeia = R.filtro(lista_r, primeiro_indice=2)
+    grafo = f"{cadeia};[vr]{filtro_legenda}[vf]" if cadeia else f"[0:v]{filtro_legenda}[vf]"
     subprocess.run(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "lista.txt"),
-         *audio, "-vf", filtro_legenda,
+         *audio, *R.entradas_ffmpeg(lista_r), "-filter_complex", grafo, "-map", "[vf]", "-map", "1:a",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-c:a", "aac", "-shortest",
          str(saida / "rascunho.mp4")],
         check=True,
