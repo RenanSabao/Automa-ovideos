@@ -46,11 +46,29 @@ Durações iguais às do Sabão (história/inside: 60–85 s, cerca de 160–220
 
 ## Roteiro e voz
 
+### Estrutura "experimento primeiro" (decisão de 07/12/2026)
+
+O vídeo começa pelo que se **vê acontecer**, não pela história. A história entra no fim, em uma frase. Ordem:
+
+1. **O experimento (0–5 s):** uma ação concreta que o espectador consegue imaginar ou repetir: "Put a compass next to a wire…". Imperativo ou "if you…".
+2. **O que acontece, com variações (5–25 s):** o resultado e o que muda quando se mexe em uma coisa de cada vez (inverter a pilha, aumentar a corrente, afastar o fio). É aqui que o vídeo ensina.
+3. **O porquê (25–45 s):** o mecanismo, com uma analogia. Termo técnico explicado em uma frase.
+4. **Quem e quando, em uma frase:** "This was first seen in Denmark in 1820." (país e ano, sem nome).
+5. **Onde isso está hoje:** o motor do carro, o ventilador, o robô.
+6. **Fechamento:** uma frase + gancho para o próximo vídeo ou pergunta.
+
+Regras do experimento:
+- **Fisicamente correto e específico.** Dizer exatamente o que varia e por quê (ex.: o desvio da bússola depende da **corrente** e da distância, e o sentido depende do sentido da corrente; não do "tamanho da bateria").
+- **Seguro.** Só experimentos de baixa tensão (pilhas comuns, por poucos segundos). Se o experimento original era perigoso (mercúrio, alta tensão, bateria de lítio, rede elétrica), mostrar no cartoon e dizer "don't try this at home", nunca ensinar a repetir.
+- Vale para todos os formatos: até "News explained" e "Myth or fact" abrem com uma cena concreta ("A robot just clocked in at a car plant…").
+
+### Tom e voz
+
 - Gancho nos 3 primeiros segundos, nunca "Hey guys". Frases curtas, tom curioso e confiante, inglês natural (contrações: "it's", "doesn't").
 - Ganchos internos a cada 10–15 s ("But there was a catch…").
 - Fechamento com uma frase + gancho para o próximo ou pergunta para comentários.
-- **Voz:** narrador nativo americano da ElevenLabs (ver `config/rotorlab.json`).
-- **Reaproveitamento:** histórias já animadas no Sabão (H1, H2…) podem ganhar versão em inglês; as cenas são refeitas apenas onde houver texto em português na tela.
+- **Reaproveitamento:** com a estrutura "experimento primeiro", os vídeos do Sabão (H1, H2) não podem ser só redublados; a ordem das cenas muda. Reaproveitar personagens, peças e cenários (`lib.js`, `pecas.js`, cenas2d) e refazer a montagem.
+- **Voz:** Todd (ElevenLabs, americano, jovem, didático), em `config/rotorlab.json`.
 
 ## Menos é mais
 
