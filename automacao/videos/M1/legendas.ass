@@ -1,0 +1,132 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Legenda,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.35,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DE{\r} CADA DEZ CARROS
+Dialogue: 0,0:00:00.35,0:00:00.71,Legenda,,0,0,0,,DE {\c&H0000E5FF&\fscx110\fscy110}CADA{\r} DEZ CARROS
+Dialogue: 0,0:00:00.71,0:00:01.06,Legenda,,0,0,0,,DE CADA {\c&H0000E5FF&\fscx110\fscy110}DEZ{\r} CARROS
+Dialogue: 0,0:00:01.06,0:00:01.42,Legenda,,0,0,0,,DE CADA DEZ {\c&H0000E5FF&\fscx110\fscy110}CARROS{\r}
+Dialogue: 0,0:00:01.42,0:00:01.77,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ELÉTRICOS{\r} VENDIDOS NO BRASIL,
+Dialogue: 0,0:00:01.77,0:00:02.12,Legenda,,0,0,0,,ELÉTRICOS {\c&H0000E5FF&\fscx110\fscy110}VENDIDOS{\r} NO BRASIL,
+Dialogue: 0,0:00:02.12,0:00:02.48,Legenda,,0,0,0,,ELÉTRICOS VENDIDOS {\c&H0000E5FF&\fscx110\fscy110}NO{\r} BRASIL,
+Dialogue: 0,0:00:02.48,0:00:02.83,Legenda,,0,0,0,,ELÉTRICOS VENDIDOS NO {\c&H0000E5FF&\fscx110\fscy110}BRASIL,{\r}
+Dialogue: 0,0:00:02.83,0:00:03.18,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}QUANTOS{\r} SÃO DE MARCAS
+Dialogue: 0,0:00:03.18,0:00:03.54,Legenda,,0,0,0,,QUANTOS {\c&H0000E5FF&\fscx110\fscy110}SÃO{\r} DE MARCAS
+Dialogue: 0,0:00:03.54,0:00:03.89,Legenda,,0,0,0,,QUANTOS SÃO {\c&H0000E5FF&\fscx110\fscy110}DE{\r} MARCAS
+Dialogue: 0,0:00:03.89,0:00:04.25,Legenda,,0,0,0,,QUANTOS SÃO DE {\c&H0000E5FF&\fscx110\fscy110}MARCAS{\r}
+Dialogue: 0,0:00:04.25,0:00:04.60,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CHINESAS?{\r}
+Dialogue: 0,0:00:04.60,0:00:04.96,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MAIS{\r} DE NOVE. FOI
+Dialogue: 0,0:00:04.96,0:00:05.31,Legenda,,0,0,0,,MAIS {\c&H0000E5FF&\fscx110\fscy110}DE{\r} NOVE. FOI
+Dialogue: 0,0:00:05.31,0:00:05.66,Legenda,,0,0,0,,MAIS DE {\c&H0000E5FF&\fscx110\fscy110}NOVE.{\r} FOI
+Dialogue: 0,0:00:05.66,0:00:06.02,Legenda,,0,0,0,,MAIS DE NOVE. {\c&H0000E5FF&\fscx110\fscy110}FOI{\r}
+Dialogue: 0,0:00:06.02,0:00:06.38,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ASSIM{\r} NOS ÚLTIMOS MESES
+Dialogue: 0,0:00:06.38,0:00:06.73,Legenda,,0,0,0,,ASSIM {\c&H0000E5FF&\fscx110\fscy110}NOS{\r} ÚLTIMOS MESES
+Dialogue: 0,0:00:06.73,0:00:07.08,Legenda,,0,0,0,,ASSIM NOS {\c&H0000E5FF&\fscx110\fscy110}ÚLTIMOS{\r} MESES
+Dialogue: 0,0:00:07.08,0:00:07.44,Legenda,,0,0,0,,ASSIM NOS ÚLTIMOS {\c&H0000E5FF&\fscx110\fscy110}MESES{\r}
+Dialogue: 0,0:00:07.44,0:00:07.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DE{\r} 2026. E SÓ
+Dialogue: 0,0:00:07.80,0:00:08.15,Legenda,,0,0,0,,DE {\c&H0000E5FF&\fscx110\fscy110}2026.{\r} E SÓ
+Dialogue: 0,0:00:08.15,0:00:08.50,Legenda,,0,0,0,,DE 2026. {\c&H0000E5FF&\fscx110\fscy110}E{\r} SÓ
+Dialogue: 0,0:00:08.50,0:00:08.86,Legenda,,0,0,0,,DE 2026. E {\c&H0000E5FF&\fscx110\fscy110}SÓ{\r}
+Dialogue: 0,0:00:08.86,0:00:09.22,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}UMA{\r} MARCA, A BYD,
+Dialogue: 0,0:00:09.22,0:00:09.57,Legenda,,0,0,0,,UMA {\c&H0000E5FF&\fscx110\fscy110}MARCA,{\r} A BYD,
+Dialogue: 0,0:00:09.57,0:00:09.93,Legenda,,0,0,0,,UMA MARCA, {\c&H0000E5FF&\fscx110\fscy110}A{\r} BYD,
+Dialogue: 0,0:00:09.92,0:00:10.28,Legenda,,0,0,0,,UMA MARCA, A {\c&H0000E5FF&\fscx110\fscy110}BYD,{\r}
+Dialogue: 0,0:00:10.28,0:00:10.64,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}VENDEU{\r} MAIS DA METADE.
+Dialogue: 0,0:00:10.64,0:00:10.99,Legenda,,0,0,0,,VENDEU {\c&H0000E5FF&\fscx110\fscy110}MAIS{\r} DA METADE.
+Dialogue: 0,0:00:10.99,0:00:11.34,Legenda,,0,0,0,,VENDEU MAIS {\c&H0000E5FF&\fscx110\fscy110}DA{\r} METADE.
+Dialogue: 0,0:00:11.34,0:00:11.70,Legenda,,0,0,0,,VENDEU MAIS DA {\c&H0000E5FF&\fscx110\fscy110}METADE.{\r}
+Dialogue: 0,0:00:11.70,0:00:12.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MAS{\r} POR QUE A
+Dialogue: 0,0:00:12.06,0:00:12.41,Legenda,,0,0,0,,MAS {\c&H0000E5FF&\fscx110\fscy110}POR{\r} QUE A
+Dialogue: 0,0:00:12.41,0:00:12.77,Legenda,,0,0,0,,MAS POR {\c&H0000E5FF&\fscx110\fscy110}QUE{\r} A
+Dialogue: 0,0:00:12.77,0:00:13.12,Legenda,,0,0,0,,MAS POR QUE {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:13.12,0:00:13.48,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CHINA?{\r} PRIMEIRO MOTIVO: A
+Dialogue: 0,0:00:13.48,0:00:13.83,Legenda,,0,0,0,,CHINA? {\c&H0000E5FF&\fscx110\fscy110}PRIMEIRO{\r} MOTIVO: A
+Dialogue: 0,0:00:13.83,0:00:14.19,Legenda,,0,0,0,,CHINA? PRIMEIRO {\c&H0000E5FF&\fscx110\fscy110}MOTIVO:{\r} A
+Dialogue: 0,0:00:14.19,0:00:14.54,Legenda,,0,0,0,,CHINA? PRIMEIRO MOTIVO: {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:14.54,0:00:14.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BATERIA.{\r}
+Dialogue: 0,0:00:14.90,0:00:15.26,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ELA{\r} É O CORAÇÃO
+Dialogue: 0,0:00:15.26,0:00:15.61,Legenda,,0,0,0,,ELA {\c&H0000E5FF&\fscx110\fscy110}É{\r} O CORAÇÃO
+Dialogue: 0,0:00:15.61,0:00:15.97,Legenda,,0,0,0,,ELA É {\c&H0000E5FF&\fscx110\fscy110}O{\r} CORAÇÃO
+Dialogue: 0,0:00:15.97,0:00:16.32,Legenda,,0,0,0,,ELA É O {\c&H0000E5FF&\fscx110\fscy110}CORAÇÃO{\r}
+Dialogue: 0,0:00:16.32,0:00:16.68,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DO{\r} CARRO ELÉTRICO. E
+Dialogue: 0,0:00:16.68,0:00:17.04,Legenda,,0,0,0,,DO {\c&H0000E5FF&\fscx110\fscy110}CARRO{\r} ELÉTRICO. E
+Dialogue: 0,0:00:17.04,0:00:17.39,Legenda,,0,0,0,,DO CARRO {\c&H0000E5FF&\fscx110\fscy110}ELÉTRICO.{\r} E
+Dialogue: 0,0:00:17.39,0:00:17.75,Legenda,,0,0,0,,DO CARRO ELÉTRICO. {\c&H0000E5FF&\fscx110\fscy110}E{\r}
+Dialogue: 0,0:00:17.75,0:00:18.10,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} CHINA FABRICA A
+Dialogue: 0,0:00:18.10,0:00:18.46,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}CHINA{\r} FABRICA A
+Dialogue: 0,0:00:18.46,0:00:18.82,Legenda,,0,0,0,,A CHINA {\c&H0000E5FF&\fscx110\fscy110}FABRICA{\r} A
+Dialogue: 0,0:00:18.82,0:00:19.17,Legenda,,0,0,0,,A CHINA FABRICA {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:19.17,0:00:19.53,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MAIOR{\r} PARTE DAS BATERIAS
+Dialogue: 0,0:00:19.53,0:00:19.88,Legenda,,0,0,0,,MAIOR {\c&H0000E5FF&\fscx110\fscy110}PARTE{\r} DAS BATERIAS
+Dialogue: 0,0:00:19.88,0:00:20.24,Legenda,,0,0,0,,MAIOR PARTE {\c&H0000E5FF&\fscx110\fscy110}DAS{\r} BATERIAS
+Dialogue: 0,0:00:20.24,0:00:20.60,Legenda,,0,0,0,,MAIOR PARTE DAS {\c&H0000E5FF&\fscx110\fscy110}BATERIAS{\r}
+Dialogue: 0,0:00:20.60,0:00:20.95,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DO{\r} MUNDO. QUEM PRODUZ
+Dialogue: 0,0:00:20.95,0:00:21.31,Legenda,,0,0,0,,DO {\c&H0000E5FF&\fscx110\fscy110}MUNDO.{\r} QUEM PRODUZ
+Dialogue: 0,0:00:21.31,0:00:21.66,Legenda,,0,0,0,,DO MUNDO. {\c&H0000E5FF&\fscx110\fscy110}QUEM{\r} PRODUZ
+Dialogue: 0,0:00:21.66,0:00:22.02,Legenda,,0,0,0,,DO MUNDO. QUEM {\c&H0000E5FF&\fscx110\fscy110}PRODUZ{\r}
+Dialogue: 0,0:00:22.02,0:00:22.38,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}EM{\r} ESCALA, PRODUZ MAIS
+Dialogue: 0,0:00:22.38,0:00:22.73,Legenda,,0,0,0,,EM {\c&H0000E5FF&\fscx110\fscy110}ESCALA,{\r} PRODUZ MAIS
+Dialogue: 0,0:00:22.73,0:00:23.09,Legenda,,0,0,0,,EM ESCALA, {\c&H0000E5FF&\fscx110\fscy110}PRODUZ{\r} MAIS
+Dialogue: 0,0:00:23.09,0:00:23.44,Legenda,,0,0,0,,EM ESCALA, PRODUZ {\c&H0000E5FF&\fscx110\fscy110}MAIS{\r}
+Dialogue: 0,0:00:23.44,0:00:23.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BARATO.{\r}
+Dialogue: 0,0:00:23.80,0:00:24.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SEGUNDO{\r} MOTIVO: O IMPOSTO.
+Dialogue: 0,0:00:24.16,0:00:24.51,Legenda,,0,0,0,,SEGUNDO {\c&H0000E5FF&\fscx110\fscy110}MOTIVO:{\r} O IMPOSTO.
+Dialogue: 0,0:00:24.51,0:00:24.87,Legenda,,0,0,0,,SEGUNDO MOTIVO: {\c&H0000E5FF&\fscx110\fscy110}O{\r} IMPOSTO.
+Dialogue: 0,0:00:24.87,0:00:25.23,Legenda,,0,0,0,,SEGUNDO MOTIVO: O {\c&H0000E5FF&\fscx110\fscy110}IMPOSTO.{\r}
+Dialogue: 0,0:00:25.23,0:00:25.58,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}EM{\r} 2026, O CARRO
+Dialogue: 0,0:00:25.58,0:00:25.94,Legenda,,0,0,0,,EM {\c&H0000E5FF&\fscx110\fscy110}2026,{\r} O CARRO
+Dialogue: 0,0:00:25.94,0:00:26.30,Legenda,,0,0,0,,EM 2026, {\c&H0000E5FF&\fscx110\fscy110}O{\r} CARRO
+Dialogue: 0,0:00:26.30,0:00:26.65,Legenda,,0,0,0,,EM 2026, O {\c&H0000E5FF&\fscx110\fscy110}CARRO{\r}
+Dialogue: 0,0:00:26.65,0:00:27.01,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ELÉTRICO{\r} IMPORTADO PRONTO PASSOU
+Dialogue: 0,0:00:27.01,0:00:27.37,Legenda,,0,0,0,,ELÉTRICO {\c&H0000E5FF&\fscx110\fscy110}IMPORTADO{\r} PRONTO PASSOU
+Dialogue: 0,0:00:27.37,0:00:27.72,Legenda,,0,0,0,,ELÉTRICO IMPORTADO {\c&H0000E5FF&\fscx110\fscy110}PRONTO{\r} PASSOU
+Dialogue: 0,0:00:27.72,0:00:28.08,Legenda,,0,0,0,,ELÉTRICO IMPORTADO PRONTO {\c&H0000E5FF&\fscx110\fscy110}PASSOU{\r}
+Dialogue: 0,0:00:28.08,0:00:28.43,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} PAGAR TRINTA E
+Dialogue: 0,0:00:28.43,0:00:28.79,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}PAGAR{\r} TRINTA E
+Dialogue: 0,0:00:28.79,0:00:29.15,Legenda,,0,0,0,,A PAGAR {\c&H0000E5FF&\fscx110\fscy110}TRINTA{\r} E
+Dialogue: 0,0:00:29.15,0:00:29.50,Legenda,,0,0,0,,A PAGAR TRINTA {\c&H0000E5FF&\fscx110\fscy110}E{\r}
+Dialogue: 0,0:00:29.50,0:00:29.86,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CINCO{\r} POR CENTO DE
+Dialogue: 0,0:00:29.86,0:00:30.22,Legenda,,0,0,0,,CINCO {\c&H0000E5FF&\fscx110\fscy110}POR{\r} CENTO DE
+Dialogue: 0,0:00:30.22,0:00:30.57,Legenda,,0,0,0,,CINCO POR {\c&H0000E5FF&\fscx110\fscy110}CENTO{\r} DE
+Dialogue: 0,0:00:30.57,0:00:30.93,Legenda,,0,0,0,,CINCO POR CENTO {\c&H0000E5FF&\fscx110\fscy110}DE{\r}
+Dialogue: 0,0:00:30.93,0:00:31.29,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IMPOSTO{\r} DE IMPORTAÇÃO.
+Dialogue: 0,0:00:31.29,0:00:31.64,Legenda,,0,0,0,,IMPOSTO {\c&H0000E5FF&\fscx110\fscy110}DE{\r} IMPORTAÇÃO.
+Dialogue: 0,0:00:31.64,0:00:32.00,Legenda,,0,0,0,,IMPOSTO DE {\c&H0000E5FF&\fscx110\fscy110}IMPORTAÇÃO.{\r}
+Dialogue: 0,0:00:32.00,0:00:32.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}POR{\r} ISSO AS CHINESAS
+Dialogue: 0,0:00:32.36,0:00:32.72,Legenda,,0,0,0,,POR {\c&H0000E5FF&\fscx110\fscy110}ISSO{\r} AS CHINESAS
+Dialogue: 0,0:00:32.72,0:00:33.08,Legenda,,0,0,0,,POR ISSO {\c&H0000E5FF&\fscx110\fscy110}AS{\r} CHINESAS
+Dialogue: 0,0:00:33.08,0:00:33.44,Legenda,,0,0,0,,POR ISSO AS {\c&H0000E5FF&\fscx110\fscy110}CHINESAS{\r}
+Dialogue: 0,0:00:33.44,0:00:33.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}COMEÇARAM{\r} A MONTAR CARROS
+Dialogue: 0,0:00:33.80,0:00:34.16,Legenda,,0,0,0,,COMEÇARAM {\c&H0000E5FF&\fscx110\fscy110}A{\r} MONTAR CARROS
+Dialogue: 0,0:00:34.16,0:00:34.52,Legenda,,0,0,0,,COMEÇARAM A {\c&H0000E5FF&\fscx110\fscy110}MONTAR{\r} CARROS
+Dialogue: 0,0:00:34.52,0:00:34.88,Legenda,,0,0,0,,COMEÇARAM A MONTAR {\c&H0000E5FF&\fscx110\fscy110}CARROS{\r}
+Dialogue: 0,0:00:34.88,0:00:35.24,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AQUI.{\r} A BYD JÁ
+Dialogue: 0,0:00:35.24,0:00:35.60,Legenda,,0,0,0,,AQUI. {\c&H0000E5FF&\fscx110\fscy110}A{\r} BYD JÁ
+Dialogue: 0,0:00:35.60,0:00:35.96,Legenda,,0,0,0,,AQUI. A {\c&H0000E5FF&\fscx110\fscy110}BYD{\r} JÁ
+Dialogue: 0,0:00:35.96,0:00:36.32,Legenda,,0,0,0,,AQUI. A BYD {\c&H0000E5FF&\fscx110\fscy110}JÁ{\r}
+Dialogue: 0,0:00:36.32,0:00:36.68,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MONTA{\r} NA BAHIA.
+Dialogue: 0,0:00:36.68,0:00:37.04,Legenda,,0,0,0,,MONTA {\c&H0000E5FF&\fscx110\fscy110}NA{\r} BAHIA.
+Dialogue: 0,0:00:37.04,0:00:37.40,Legenda,,0,0,0,,MONTA NA {\c&H0000E5FF&\fscx110\fscy110}BAHIA.{\r}
+Dialogue: 0,0:00:37.40,0:00:37.76,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MAS{\r} COMO UMA EMPRESA
+Dialogue: 0,0:00:37.76,0:00:38.12,Legenda,,0,0,0,,MAS {\c&H0000E5FF&\fscx110\fscy110}COMO{\r} UMA EMPRESA
+Dialogue: 0,0:00:38.12,0:00:38.48,Legenda,,0,0,0,,MAS COMO {\c&H0000E5FF&\fscx110\fscy110}UMA{\r} EMPRESA
+Dialogue: 0,0:00:38.48,0:00:38.84,Legenda,,0,0,0,,MAS COMO UMA {\c&H0000E5FF&\fscx110\fscy110}EMPRESA{\r}
+Dialogue: 0,0:00:38.84,0:00:39.20,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CHINESA{\r} VIROU A MAIOR
+Dialogue: 0,0:00:39.20,0:00:39.56,Legenda,,0,0,0,,CHINESA {\c&H0000E5FF&\fscx110\fscy110}VIROU{\r} A MAIOR
+Dialogue: 0,0:00:39.56,0:00:39.92,Legenda,,0,0,0,,CHINESA VIROU {\c&H0000E5FF&\fscx110\fscy110}A{\r} MAIOR
+Dialogue: 0,0:00:39.92,0:00:40.28,Legenda,,0,0,0,,CHINESA VIROU A {\c&H0000E5FF&\fscx110\fscy110}MAIOR{\r}
+Dialogue: 0,0:00:40.28,0:00:40.64,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}VENDEDORA{\r} DE ELÉTRICOS DO
+Dialogue: 0,0:00:40.64,0:00:41.00,Legenda,,0,0,0,,VENDEDORA {\c&H0000E5FF&\fscx110\fscy110}DE{\r} ELÉTRICOS DO
+Dialogue: 0,0:00:41.00,0:00:41.36,Legenda,,0,0,0,,VENDEDORA DE {\c&H0000E5FF&\fscx110\fscy110}ELÉTRICOS{\r} DO
+Dialogue: 0,0:00:41.36,0:00:41.72,Legenda,,0,0,0,,VENDEDORA DE ELÉTRICOS {\c&H0000E5FF&\fscx110\fscy110}DO{\r}
+Dialogue: 0,0:00:41.72,0:00:42.08,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BRASIL?{\r} PARTE 2.
+Dialogue: 0,0:00:42.08,0:00:42.44,Legenda,,0,0,0,,BRASIL? {\c&H0000E5FF&\fscx110\fscy110}PARTE{\r} 2.
+Dialogue: 0,0:00:42.44,0:00:42.80,Legenda,,0,0,0,,BRASIL? PARTE {\c&H0000E5FF&\fscx110\fscy110}2.{\r}
