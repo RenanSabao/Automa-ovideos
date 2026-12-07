@@ -12,7 +12,8 @@ Usado por montar_video.py. Cada vídeo pode ter um <pasta>/reacoes.json:
   o Animador escolhe uma com "arquivo" em vez de "reacao".
 - "palavra" (+ "ocorrencia") ou "inicio" em segundos: quando a reação entra.
 - "duracao": segundos na tela (padrão 2,0; máximo 3,0).
-- "pos": "centro" (padrão, y≈450) ou "topo" (y≈300). Nunca na zona da legenda.
+- "pos": "centro" (padrão, y≈450) ou "topo" (y≈250). Nunca na zona da legenda.
+- "largura": largura em px (padrão 560). Não esconda o que está sendo explicado.
 """
 import csv
 import json
@@ -21,9 +22,9 @@ import unicodedata
 from pathlib import Path
 
 W = 1080
-LARG = 760          # largura da reação na tela
+LARG = 560          # largura padrão da reação na tela ("largura" no json muda)
 BORDA = 14          # moldura branca
-POS_Y = {"centro": 450, "topo": 300}
+POS_Y = {"centro": 450, "topo": 250}
 MAX_DUR = 3.0
 
 
@@ -75,7 +76,7 @@ def carregar(pasta: Path):
             raise FileNotFoundError(arq)
         ini = float(r["inicio"]) if "inicio" in r else tempo_da_palavra(pasta, r["palavra"], int(r.get("ocorrencia", 1)))
         dur = min(float(r.get("duracao", 2.0)), MAX_DUR)
-        saida.append({"arquivo": arq, "inicio": ini, "duracao": dur, "y": POS_Y.get(r.get("pos", "centro"), 450)})
+        saida.append({"arquivo": arq, "inicio": ini, "duracao": dur, "y": POS_Y.get(r.get("pos", "centro"), 450), "largura": int(r.get("largura", LARG))})
     return saida
 
 
@@ -99,7 +100,7 @@ def filtro(reacoes, primeiro_indice: int, entrada="[0:v]", saida="[vr]"):
         k = primeiro_indice + j
         a, b = r["inicio"], r["inicio"] + r["duracao"]
         partes.append(
-            f"[{k}:v]fps=30,scale={LARG - 2 * BORDA}:-2,pad=iw+{2 * BORDA}:ih+{2 * BORDA}:{BORDA}:{BORDA}:white,"
+            f"[{k}:v]fps=30,scale={r['largura'] - 2 * BORDA}:-2,pad=iw+{2 * BORDA}:ih+{2 * BORDA}:{BORDA}:{BORDA}:white,"
             f"format=yuva420p,setpts=PTS-STARTPTS+{a}/TB[r{j}]"
         )
         prox = saida if j == len(reacoes) - 1 else f"[v{j}]"
