@@ -1,0 +1,17 @@
+{
+ "ativo": "rotorlab",
+ "canais": {
+  "rotorlab": {
+   "nome": "Rotor Lab",
+   "pasta": "rotorlab",
+   "config": "config/rotorlab.json",
+   "status": "ativo"
+  },
+  "automacao": {
+   "nome": "Sabão",
+   "pasta": "automacao",
+   "config": "config/canal.json",
+   "status": "pausado (07/12/2026: assunto novo a definir)"
+  }
+ }
+}

@@ -1,6 +1,8 @@
-# Canal de shorts automatizado
+# Canais de shorts automatizados
 
-Canal de shorts sobre motores elétricos, carros elétricos e automação industrial, produzido por agentes de IA.
+Canais de shorts produzidos por agentes de IA. Canal ativo e lista de canais em `config/canais.json`:
+- **Rotor Lab** (`rotorlab/`, inglês, @RotorLab-min): motores, carros elétricos e automação. **Ativo.**
+- **Sabão** (`automacao/`, português, @WebSabão): pausado; vai ganhar assunto novo.
 
 ## Como funciona
 
