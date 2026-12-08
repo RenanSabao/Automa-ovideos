@@ -1,0 +1,10 @@
+{
+ "flow_id": "emQHUUc3xvQOh9yc5ZuW",
+ "generation_id": "aXUb1dQkfhVKxDjt5K0b",
+ "voice_id": "g14YnDYCsy3k7XLlcKlO",
+ "model_id": "eleven_v4",
+ "duration_secs": 70.24,
+ "credits": 1110,
+ "words": null,
+ "nota": "conector sem words; transcrito com faster-whisper (en)"
+}
