@@ -1,0 +1,19 @@
+Take a battery, a small magnet, and a bent copper wire. No gears. No engine.
+
+Stand the battery on the magnet, touch the wire to the top and to the magnet... and the wire starts spinning!
+
+Flip the magnet over, and it spins the other way. Lift the wire off, and it stops.
+
+Remember last time? Current makes a magnetic field. Here, the current runs down the wire, right through the magnet's own field.
+
+And a current inside a magnetic field gets pushed. Not toward the magnet, not away, but sideways, at a right angle to both.
+
+So the wire gets shoved sideways, then sideways again, always chasing its own push. That's a circle.
+
+Quick warning: this shorts the battery, so the wire gets hot fast. Run it for just a few seconds.
+
+The first version, in England in 1821, was wilder: a wire dangling in a bowl of liquid mercury, circling a magnet. Don't try that one at home.
+
+It was the first time electricity made something move nonstop. Every electric motor today, from your blender to an electric pickup, uses this same sideways push.
+
+But this one is way too weak to do real work. So how do you make it strong?
