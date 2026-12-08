@@ -1,0 +1,6 @@
+[
+ {"reacao": "chocado", "palavra": "spinning", "duracao": 1.2, "x": 30, "y": 270, "largura": 300},
+ {"reacao": "carregando", "palavra": "remember", "duracao": 1.2},
+ {"reacao": "entendeu", "palavra": "warning", "duracao": 1.2},
+ {"reacao": "mente_explodiu", "palavra": "nonstop", "duracao": 1.3, "x": 750, "y": 300, "largura": 300}
+]

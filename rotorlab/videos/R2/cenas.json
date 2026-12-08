@@ -1,72 +1,9 @@
 [
-  {
-    "cena": 1,
-    "inicio": 0.0,
-    "fim": 5.4,
-    "narracao": "Take a battery, a small magnet, and a bent copper wire. No gears. No engine.",
-    "visual": "Quadro-negro: pilha AA, ímã redondo, fio de cobre dobrado aparecem um a um. Legenda: **NO ENGINE**"
-  },
-  {
-    "cena": 2,
-    "inicio": 5.4,
-    "fim": 12.9,
-    "narracao": "Stand the battery on the magnet, touch the wire to the top and to the magnet... and the wire starts spinning!",
-    "visual": "Pilha em pé sobre o ímã; o fio encosta no topo e no ímã; o fio começa a girar em volta da pilha. **SPINNING**"
-  },
-  {
-    "cena": 3,
-    "inicio": 12.9,
-    "fim": 19.0,
-    "narracao": "Flip the magnet over, and it spins the other way. Lift the wire off, and it stops.",
-    "visual": "Ímã vira (N/S trocam de lado); seta de giro inverte. Fio levantado: giro para."
-  },
-  {
-    "cena": 4,
-    "inicio": 19.0,
-    "fim": 26.5,
-    "narracao": "Remember last time? Current makes a magnetic field. Here, the current runs down the wire, right through the magnet's own field.",
-    "visual": "Setas amarelas de corrente descendo pelo fio; linhas de campo do ímã em giz azul. **CURRENT + FIELD**"
-  },
-  {
-    "cena": 5,
-    "inicio": 26.5,
-    "fim": 34.7,
-    "narracao": "And a current inside a magnetic field gets pushed. Not toward the magnet, not away, but sideways, at a right angle to both.",
-    "visual": "Diagrama: seta de corrente, seta de campo, e uma seta vermelha \"PUSH\" perpendicular às duas. **SIDEWAYS**"
-  },
-  {
-    "cena": 6,
-    "inicio": 34.7,
-    "fim": 40.8,
-    "narracao": "So the wire gets shoved sideways, then sideways again, always chasing its own push. That's a circle.",
-    "visual": "Vista de cima: o fio empurrado em pequenos passos que formam um círculo."
-  },
-  {
-    "cena": 7,
-    "inicio": 40.8,
-    "fim": 47.6,
-    "narracao": "Quick warning: this shorts the battery, so the wire gets hot fast. Run it for just a few seconds.",
-    "visual": "Placa de giz \"HOT!\" e cronômetro de 3 s. **FEW SECONDS**"
-  },
-  {
-    "cena": 8,
-    "inicio": 47.6,
-    "fim": 57.2,
-    "narracao": "The first version, in England in 1821, was wilder: a wire dangling in a bowl of liquid mercury, circling a magnet. Don't try that one at home.",
-    "visual": "Ilustração da tigela com mercúrio, ímã em pé e fio pendurado girando; selo \"DON'T TRY THIS\". **1821**"
-  },
-  {
-    "cena": 9,
-    "inicio": 57.2,
-    "fim": 66.5,
-    "narracao": "It was the first time electricity made something move nonstop. Every electric motor today, from your blender to an electric pickup, uses this same sideways push.",
-    "visual": "Fio girando vira rotor de motor; ícones de liquidificador e picape elétrica."
-  },
-  {
-    "cena": 10,
-    "inicio": 66.5,
-    "fim": 72.9,
-    "narracao": "But this one is way too weak to do real work. So how do you make it strong?",
-    "visual": "O fio girando diminui na tela; ponto de interrogação de giz."
-  }
+ {
+  "cena": 1,
+  "inicio": 0,
+  "fim": 70.87,
+  "narracao": "Take a battery, a small magnet, and a bent copper wire. No gears. No engine. Stand the battery on the magnet, touch the wire to the top and to the magnet... and the wire starts spinning! Flip the magnet over, and it spins the other way. Lift the wire off, and it stops. Remember last time? Current makes a magnetic field. Here, the current runs down the wire, right through the magnet's own field. And a current inside a magnetic field gets pushed. Not toward the magnet, not away, but sideways, at a right angle to both. So the wire gets shoved sideways, then sideways again, always chasing its own push. That's a circle. Quick warning: this shorts the battery, so the wire gets hot fast. Run it for just a few seconds. The first version, in England in 1821, was wilder: a wire dangling in a bowl of liquid mercury, circling a magnet. Don't try that one at home. It was the first time electricity made something move nonstop. Every electric motor today, from your blender to an electric pickup, uses this same sideways push. But this one is way too weak to do real work. So how do you make it strong?",
+  "visual": "cena única, ver roteiro.md"
+ }
 ]
