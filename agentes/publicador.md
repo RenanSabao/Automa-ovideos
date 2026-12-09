@@ -11,7 +11,8 @@ Sobe o vídeo pronto no YouTube e agenda a publicação. Usa o Claude in Chrome 
 
 ## Passo a passo
 1. **Preparar o arquivo:** `bash ferramentas/versao_upload.sh <pasta>/videos/<id>/saida/<id>_final.mp4 /home/claude/<id>_upload.mp4`. A extensão do Chrome envia arquivos de até 3,8 MB por envio; a versão fica com cerca de 3,4 MB sem perda visível (cartoon comprime bem). O arquivo precisa ficar na pasta onde a sessão começou (normalmente `/home/claude`).
-2. **Abrir o YouTube Studio do canal** numa aba nova, pelo `upload_url` de `<config>` (o endereço já leva ao canal certo, mesmo com vários canais na conta). Confira o nome do canal no canto da tela. Se pedir login, peça ao usuário para entrar e espere.
+2. **Abrir o YouTube Studio do canal** numa aba nova, pelo `upload_url` de `<config>` (o endereço já leva ao canal certo, mesmo com vários canais na conta). Confira o nome do canal no canto da tela.
+   - **Várias contas Google no Chrome:** o Chrome do usuário tem mais de uma conta logada. O `authuser` no endereço escolhe a conta (Rotor Lab: conta "Web Sabão", `authuser=2`). Se aparecer "Ops, você não tem permissão", abra `https://accounts.google.com/SignOutOptions` só para ler a lista de contas, troque o número do `authuser` (0, 1, 2…) até abrir o canal certo, corrija `<config>` e registre no log. Não clique em "Sair" nem mude a conta padrão. Se pedir login, peça ao usuário para entrar e espere.
 3. **Criar → Enviar vídeos**. Ache o campo de arquivo (`input type=file`) com `find`/`read_page` e envie `/home/claude/<id>_upload.mp4` com a ferramenta `file_upload` do Claude in Chrome. Não clique no botão de seleção de arquivo (abre uma janela que não dá para controlar).
 4. **Detalhes:**
    - Título: o título principal do roteiro (até 100 caracteres).

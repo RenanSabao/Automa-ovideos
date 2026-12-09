@@ -4,7 +4,7 @@
  "nome": "Rotor Lab",
  "handle": "@RotorLab-min",
  "idioma": "en-US",
- "youtube_studio_url": "https://studio.youtube.com/channel/UCvJh21g7axgxABJoUbU-3Cg",
+ "youtube_studio_url": "https://studio.youtube.com/channel/UCvJh21g7axgxABJoUbU-3Cg?authuser=2",
  "voz": {
   "fornecedor": "elevenlabs_conector",
   "nome": "Todd - Clear, Engaging and Educational",
@@ -38,5 +38,6 @@
   "pautas_por_semana": 7,
   "minimo_pautas_aprovadas_na_fila": 3
  },
- "upload_url": "https://studio.youtube.com/channel/UCvJh21g7axgxABJoUbU-3Cg/videos/upload?d=ud"
+ "upload_url": "https://studio.youtube.com/channel/UCvJh21g7axgxABJoUbU-3Cg/videos/upload?d=ud&authuser=2",
+ "conta_google": "\"Web Sabão\" (3ª conta logada no Chrome do usuário: authuser=2)"
 }
