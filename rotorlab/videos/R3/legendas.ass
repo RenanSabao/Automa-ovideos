@@ -1,0 +1,145 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Legenda,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TAKE{\r} A FACTORY LINE
+Dialogue: 0,0:00:00.36,0:00:00.71,Legenda,,0,0,0,,TAKE {\c&H0000E5FF&\fscx110\fscy110}A{\r} FACTORY LINE
+Dialogue: 0,0:00:00.71,0:00:01.07,Legenda,,0,0,0,,TAKE A {\c&H0000E5FF&\fscx110\fscy110}FACTORY{\r} LINE
+Dialogue: 0,0:00:01.07,0:00:01.42,Legenda,,0,0,0,,TAKE A FACTORY {\c&H0000E5FF&\fscx110\fscy110}LINE{\r}
+Dialogue: 0,0:00:01.42,0:00:01.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAT{\r} BUILT LUXURY ELECTRIC
+Dialogue: 0,0:00:01.78,0:00:02.14,Legenda,,0,0,0,,THAT {\c&H0000E5FF&\fscx110\fscy110}BUILT{\r} LUXURY ELECTRIC
+Dialogue: 0,0:00:02.14,0:00:02.49,Legenda,,0,0,0,,THAT BUILT {\c&H0000E5FF&\fscx110\fscy110}LUXURY{\r} ELECTRIC
+Dialogue: 0,0:00:02.49,0:00:02.85,Legenda,,0,0,0,,THAT BUILT LUXURY {\c&H0000E5FF&\fscx110\fscy110}ELECTRIC{\r}
+Dialogue: 0,0:00:02.85,0:00:03.21,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CARS.{\r} RIP IT OUT.
+Dialogue: 0,0:00:03.21,0:00:03.56,Legenda,,0,0,0,,CARS. {\c&H0000E5FF&\fscx110\fscy110}RIP{\r} IT OUT.
+Dialogue: 0,0:00:03.56,0:00:03.92,Legenda,,0,0,0,,CARS. RIP {\c&H0000E5FF&\fscx110\fscy110}IT{\r} OUT.
+Dialogue: 0,0:00:03.92,0:00:04.28,Legenda,,0,0,0,,CARS. RIP IT {\c&H0000E5FF&\fscx110\fscy110}OUT.{\r}
+Dialogue: 0,0:00:04.28,0:00:04.63,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NOW{\r} BUILD ROBOTS THERE.
+Dialogue: 0,0:00:04.63,0:00:04.99,Legenda,,0,0,0,,NOW {\c&H0000E5FF&\fscx110\fscy110}BUILD{\r} ROBOTS THERE.
+Dialogue: 0,0:00:04.99,0:00:05.34,Legenda,,0,0,0,,NOW BUILD {\c&H0000E5FF&\fscx110\fscy110}ROBOTS{\r} THERE.
+Dialogue: 0,0:00:05.34,0:00:05.70,Legenda,,0,0,0,,NOW BUILD ROBOTS {\c&H0000E5FF&\fscx110\fscy110}THERE.{\r}
+Dialogue: 0,0:00:05.70,0:00:06.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAT'S{\r} WHAT TESLA DID
+Dialogue: 0,0:00:06.06,0:00:06.42,Legenda,,0,0,0,,THAT'S {\c&H0000E5FF&\fscx110\fscy110}WHAT{\r} TESLA DID
+Dialogue: 0,0:00:06.42,0:00:06.78,Legenda,,0,0,0,,THAT'S WHAT {\c&H0000E5FF&\fscx110\fscy110}TESLA{\r} DID
+Dialogue: 0,0:00:06.78,0:00:07.14,Legenda,,0,0,0,,THAT'S WHAT TESLA {\c&H0000E5FF&\fscx110\fscy110}DID{\r}
+Dialogue: 0,0:00:07.14,0:00:07.50,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} CALIFORNIA THIS YEAR.
+Dialogue: 0,0:00:07.50,0:00:07.85,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}CALIFORNIA{\r} THIS YEAR.
+Dialogue: 0,0:00:07.85,0:00:08.21,Legenda,,0,0,0,,IN CALIFORNIA {\c&H0000E5FF&\fscx110\fscy110}THIS{\r} YEAR.
+Dialogue: 0,0:00:08.21,0:00:08.57,Legenda,,0,0,0,,IN CALIFORNIA THIS {\c&H0000E5FF&\fscx110\fscy110}YEAR.{\r}
+Dialogue: 0,0:00:08.57,0:00:08.93,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OUT{\r} WENT THE MODEL
+Dialogue: 0,0:00:08.93,0:00:09.29,Legenda,,0,0,0,,OUT {\c&H0000E5FF&\fscx110\fscy110}WENT{\r} THE MODEL
+Dialogue: 0,0:00:09.29,0:00:09.65,Legenda,,0,0,0,,OUT WENT {\c&H0000E5FF&\fscx110\fscy110}THE{\r} MODEL
+Dialogue: 0,0:00:09.65,0:00:10.01,Legenda,,0,0,0,,OUT WENT THE {\c&H0000E5FF&\fscx110\fscy110}MODEL{\r}
+Dialogue: 0,0:00:10.01,0:00:10.37,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}S{\r} AND MODEL X.
+Dialogue: 0,0:00:10.37,0:00:10.73,Legenda,,0,0,0,,S {\c&H0000E5FF&\fscx110\fscy110}AND{\r} MODEL X.
+Dialogue: 0,0:00:10.73,0:00:11.09,Legenda,,0,0,0,,S AND {\c&H0000E5FF&\fscx110\fscy110}MODEL{\r} X.
+Dialogue: 0,0:00:11.09,0:00:11.45,Legenda,,0,0,0,,S AND MODEL {\c&H0000E5FF&\fscx110\fscy110}X.{\r}
+Dialogue: 0,0:00:11.45,0:00:11.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} CAME OPTIMUS, A
+Dialogue: 0,0:00:11.80,0:00:12.16,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}CAME{\r} OPTIMUS, A
+Dialogue: 0,0:00:12.16,0:00:12.52,Legenda,,0,0,0,,IN CAME {\c&H0000E5FF&\fscx110\fscy110}OPTIMUS,{\r} A
+Dialogue: 0,0:00:12.52,0:00:12.88,Legenda,,0,0,0,,IN CAME OPTIMUS, {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:12.88,0:00:13.24,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HUMANOID{\r} ROBOT.
+Dialogue: 0,0:00:13.24,0:00:13.60,Legenda,,0,0,0,,HUMANOID {\c&H0000E5FF&\fscx110\fscy110}ROBOT.{\r}
+Dialogue: 0,0:00:13.60,0:00:13.96,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BUT{\r} WHY NOT REUSE
+Dialogue: 0,0:00:13.96,0:00:14.32,Legenda,,0,0,0,,BUT {\c&H0000E5FF&\fscx110\fscy110}WHY{\r} NOT REUSE
+Dialogue: 0,0:00:14.32,0:00:14.67,Legenda,,0,0,0,,BUT WHY {\c&H0000E5FF&\fscx110\fscy110}NOT{\r} REUSE
+Dialogue: 0,0:00:14.67,0:00:15.03,Legenda,,0,0,0,,BUT WHY NOT {\c&H0000E5FF&\fscx110\fscy110}REUSE{\r}
+Dialogue: 0,0:00:15.03,0:00:15.39,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} CAR LINE? A
+Dialogue: 0,0:00:15.39,0:00:15.75,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}CAR{\r} LINE? A
+Dialogue: 0,0:00:15.75,0:00:16.11,Legenda,,0,0,0,,THE CAR {\c&H0000E5FF&\fscx110\fscy110}LINE?{\r} A
+Dialogue: 0,0:00:16.11,0:00:16.46,Legenda,,0,0,0,,THE CAR LINE? {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:16.46,0:00:16.82,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CAR{\r} LINE MOVES ONE
+Dialogue: 0,0:00:16.82,0:00:17.18,Legenda,,0,0,0,,CAR {\c&H0000E5FF&\fscx110\fscy110}LINE{\r} MOVES ONE
+Dialogue: 0,0:00:17.18,0:00:17.54,Legenda,,0,0,0,,CAR LINE {\c&H0000E5FF&\fscx110\fscy110}MOVES{\r} ONE
+Dialogue: 0,0:00:17.54,0:00:17.90,Legenda,,0,0,0,,CAR LINE MOVES {\c&H0000E5FF&\fscx110\fscy110}ONE{\r}
+Dialogue: 0,0:00:17.90,0:00:18.25,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BIG{\r} BODY PAST GIANT
+Dialogue: 0,0:00:18.25,0:00:18.61,Legenda,,0,0,0,,BIG {\c&H0000E5FF&\fscx110\fscy110}BODY{\r} PAST GIANT
+Dialogue: 0,0:00:18.61,0:00:18.97,Legenda,,0,0,0,,BIG BODY {\c&H0000E5FF&\fscx110\fscy110}PAST{\r} GIANT
+Dialogue: 0,0:00:18.97,0:00:19.33,Legenda,,0,0,0,,BIG BODY PAST {\c&H0000E5FF&\fscx110\fscy110}GIANT{\r}
+Dialogue: 0,0:00:19.33,0:00:19.69,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MACHINES.{\r} A HUMANOID IS
+Dialogue: 0,0:00:19.69,0:00:20.05,Legenda,,0,0,0,,MACHINES. {\c&H0000E5FF&\fscx110\fscy110}A{\r} HUMANOID IS
+Dialogue: 0,0:00:20.05,0:00:20.40,Legenda,,0,0,0,,MACHINES. A {\c&H0000E5FF&\fscx110\fscy110}HUMANOID{\r} IS
+Dialogue: 0,0:00:20.40,0:00:20.76,Legenda,,0,0,0,,MACHINES. A HUMANOID {\c&H0000E5FF&\fscx110\fscy110}IS{\r}
+Dialogue: 0,0:00:20.76,0:00:21.12,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} OPPOSITE: SMALL MOTORS
+Dialogue: 0,0:00:21.12,0:00:21.48,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}OPPOSITE:{\r} SMALL MOTORS
+Dialogue: 0,0:00:21.48,0:00:21.84,Legenda,,0,0,0,,THE OPPOSITE: {\c&H0000E5FF&\fscx110\fscy110}SMALL{\r} MOTORS
+Dialogue: 0,0:00:21.84,0:00:22.19,Legenda,,0,0,0,,THE OPPOSITE: SMALL {\c&H0000E5FF&\fscx110\fscy110}MOTORS{\r}
+Dialogue: 0,0:00:22.19,0:00:22.55,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} EVERY JOINT, AND
+Dialogue: 0,0:00:22.55,0:00:22.91,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}EVERY{\r} JOINT, AND
+Dialogue: 0,0:00:22.91,0:00:23.27,Legenda,,0,0,0,,IN EVERY {\c&H0000E5FF&\fscx110\fscy110}JOINT,{\r} AND
+Dialogue: 0,0:00:23.27,0:00:23.63,Legenda,,0,0,0,,IN EVERY JOINT, {\c&H0000E5FF&\fscx110\fscy110}AND{\r}
+Dialogue: 0,0:00:23.63,0:00:23.98,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}VERY{\r} TRICKY HANDS.
+Dialogue: 0,0:00:23.98,0:00:24.34,Legenda,,0,0,0,,VERY {\c&H0000E5FF&\fscx110\fscy110}TRICKY{\r} HANDS.
+Dialogue: 0,0:00:24.34,0:00:24.70,Legenda,,0,0,0,,VERY TRICKY {\c&H0000E5FF&\fscx110\fscy110}HANDS.{\r}
+Dialogue: 0,0:00:24.70,0:00:25.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TESLA{\r} TALKS ABOUT TEN
+Dialogue: 0,0:00:25.06,0:00:25.42,Legenda,,0,0,0,,TESLA {\c&H0000E5FF&\fscx110\fscy110}TALKS{\r} ABOUT TEN
+Dialogue: 0,0:00:25.42,0:00:25.78,Legenda,,0,0,0,,TESLA TALKS {\c&H0000E5FF&\fscx110\fscy110}ABOUT{\r} TEN
+Dialogue: 0,0:00:25.78,0:00:26.14,Legenda,,0,0,0,,TESLA TALKS ABOUT {\c&H0000E5FF&\fscx110\fscy110}TEN{\r}
+Dialogue: 0,0:00:26.14,0:00:26.49,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THOUSAND{\r} UNIQUE PARTS. AND
+Dialogue: 0,0:00:26.49,0:00:26.85,Legenda,,0,0,0,,THOUSAND {\c&H0000E5FF&\fscx110\fscy110}UNIQUE{\r} PARTS. AND
+Dialogue: 0,0:00:26.85,0:00:27.21,Legenda,,0,0,0,,THOUSAND UNIQUE {\c&H0000E5FF&\fscx110\fscy110}PARTS.{\r} AND
+Dialogue: 0,0:00:27.21,0:00:27.57,Legenda,,0,0,0,,THOUSAND UNIQUE PARTS. {\c&H0000E5FF&\fscx110\fscy110}AND{\r}
+Dialogue: 0,0:00:27.57,0:00:27.93,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IF{\r} JUST ONE RUNS
+Dialogue: 0,0:00:27.93,0:00:28.29,Legenda,,0,0,0,,IF {\c&H0000E5FF&\fscx110\fscy110}JUST{\r} ONE RUNS
+Dialogue: 0,0:00:28.29,0:00:28.65,Legenda,,0,0,0,,IF JUST {\c&H0000E5FF&\fscx110\fscy110}ONE{\r} RUNS
+Dialogue: 0,0:00:28.65,0:00:29.01,Legenda,,0,0,0,,IF JUST ONE {\c&H0000E5FF&\fscx110\fscy110}RUNS{\r}
+Dialogue: 0,0:00:29.01,0:00:29.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LATE,{\r} THE WHOLE LINE
+Dialogue: 0,0:00:29.36,0:00:29.72,Legenda,,0,0,0,,LATE, {\c&H0000E5FF&\fscx110\fscy110}THE{\r} WHOLE LINE
+Dialogue: 0,0:00:29.72,0:00:30.08,Legenda,,0,0,0,,LATE, THE {\c&H0000E5FF&\fscx110\fscy110}WHOLE{\r} LINE
+Dialogue: 0,0:00:30.08,0:00:30.44,Legenda,,0,0,0,,LATE, THE WHOLE {\c&H0000E5FF&\fscx110\fscy110}LINE{\r}
+Dialogue: 0,0:00:30.44,0:00:30.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WAITS.{\r}
+Dialogue: 0,0:00:30.80,0:00:31.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO{\r} PRODUCTION HAS STARTED,
+Dialogue: 0,0:00:31.16,0:00:31.52,Legenda,,0,0,0,,SO {\c&H0000E5FF&\fscx110\fscy110}PRODUCTION{\r} HAS STARTED,
+Dialogue: 0,0:00:31.52,0:00:31.88,Legenda,,0,0,0,,SO PRODUCTION {\c&H0000E5FF&\fscx110\fscy110}HAS{\r} STARTED,
+Dialogue: 0,0:00:31.88,0:00:32.24,Legenda,,0,0,0,,SO PRODUCTION HAS {\c&H0000E5FF&\fscx110\fscy110}STARTED,{\r}
+Dialogue: 0,0:00:32.24,0:00:32.60,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BUT{\r} SLOWLY. THE GOAL
+Dialogue: 0,0:00:32.60,0:00:32.95,Legenda,,0,0,0,,BUT {\c&H0000E5FF&\fscx110\fscy110}SLOWLY.{\r} THE GOAL
+Dialogue: 0,0:00:32.95,0:00:33.31,Legenda,,0,0,0,,BUT SLOWLY. {\c&H0000E5FF&\fscx110\fscy110}THE{\r} GOAL
+Dialogue: 0,0:00:33.31,0:00:33.67,Legenda,,0,0,0,,BUT SLOWLY. THE {\c&H0000E5FF&\fscx110\fscy110}GOAL{\r}
+Dialogue: 0,0:00:33.67,0:00:34.03,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IS{\r} TWENTY THOUSAND ROBOTS
+Dialogue: 0,0:00:34.03,0:00:34.39,Legenda,,0,0,0,,IS {\c&H0000E5FF&\fscx110\fscy110}TWENTY{\r} THOUSAND ROBOTS
+Dialogue: 0,0:00:34.39,0:00:34.75,Legenda,,0,0,0,,IS TWENTY {\c&H0000E5FF&\fscx110\fscy110}THOUSAND{\r} ROBOTS
+Dialogue: 0,0:00:34.75,0:00:35.11,Legenda,,0,0,0,,IS TWENTY THOUSAND {\c&H0000E5FF&\fscx110\fscy110}ROBOTS{\r}
+Dialogue: 0,0:00:35.11,0:00:35.47,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} WEEK. TESLA SAYS
+Dialogue: 0,0:00:35.47,0:00:35.83,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}WEEK.{\r} TESLA SAYS
+Dialogue: 0,0:00:35.83,0:00:36.19,Legenda,,0,0,0,,A WEEK. {\c&H0000E5FF&\fscx110\fscy110}TESLA{\r} SAYS
+Dialogue: 0,0:00:36.19,0:00:36.55,Legenda,,0,0,0,,A WEEK. TESLA {\c&H0000E5FF&\fscx110\fscy110}SAYS{\r}
+Dialogue: 0,0:00:36.55,0:00:36.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAT'LL{\r} TAKE AT LEAST
+Dialogue: 0,0:00:36.90,0:00:37.26,Legenda,,0,0,0,,THAT'LL {\c&H0000E5FF&\fscx110\fscy110}TAKE{\r} AT LEAST
+Dialogue: 0,0:00:37.26,0:00:37.62,Legenda,,0,0,0,,THAT'LL TAKE {\c&H0000E5FF&\fscx110\fscy110}AT{\r} LEAST
+Dialogue: 0,0:00:37.62,0:00:37.98,Legenda,,0,0,0,,THAT'LL TAKE AT {\c&H0000E5FF&\fscx110\fscy110}LEAST{\r}
+Dialogue: 0,0:00:37.98,0:00:38.34,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} YEAR.
+Dialogue: 0,0:00:38.34,0:00:38.70,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}YEAR.{\r}
+Dialogue: 0,0:00:38.70,0:00:39.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} THE FIRST ROBOTS
+Dialogue: 0,0:00:39.06,0:00:39.42,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}THE{\r} FIRST ROBOTS
+Dialogue: 0,0:00:39.42,0:00:39.77,Legenda,,0,0,0,,AND THE {\c&H0000E5FF&\fscx110\fscy110}FIRST{\r} ROBOTS
+Dialogue: 0,0:00:39.77,0:00:40.13,Legenda,,0,0,0,,AND THE FIRST {\c&H0000E5FF&\fscx110\fscy110}ROBOTS{\r}
+Dialogue: 0,0:00:40.13,0:00:40.49,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AREN'T{\r} REPLACING WORKERS YET.
+Dialogue: 0,0:00:40.49,0:00:40.85,Legenda,,0,0,0,,AREN'T {\c&H0000E5FF&\fscx110\fscy110}REPLACING{\r} WORKERS YET.
+Dialogue: 0,0:00:40.85,0:00:41.21,Legenda,,0,0,0,,AREN'T REPLACING {\c&H0000E5FF&\fscx110\fscy110}WORKERS{\r} YET.
+Dialogue: 0,0:00:41.21,0:00:41.56,Legenda,,0,0,0,,AREN'T REPLACING WORKERS {\c&H0000E5FF&\fscx110\fscy110}YET.{\r}
+Dialogue: 0,0:00:41.56,0:00:41.92,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THEY{\r} GO TO ROBOT
+Dialogue: 0,0:00:41.92,0:00:42.28,Legenda,,0,0,0,,THEY {\c&H0000E5FF&\fscx110\fscy110}GO{\r} TO ROBOT
+Dialogue: 0,0:00:42.28,0:00:42.64,Legenda,,0,0,0,,THEY GO {\c&H0000E5FF&\fscx110\fscy110}TO{\r} ROBOT
+Dialogue: 0,0:00:42.64,0:00:42.99,Legenda,,0,0,0,,THEY GO TO {\c&H0000E5FF&\fscx110\fscy110}ROBOT{\r}
+Dialogue: 0,0:00:42.99,0:00:43.35,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SCHOOL,{\r} PRACTICING TASKS TO
+Dialogue: 0,0:00:43.35,0:00:43.71,Legenda,,0,0,0,,SCHOOL, {\c&H0000E5FF&\fscx110\fscy110}PRACTICING{\r} TASKS TO
+Dialogue: 0,0:00:43.71,0:00:44.07,Legenda,,0,0,0,,SCHOOL, PRACTICING {\c&H0000E5FF&\fscx110\fscy110}TASKS{\r} TO
+Dialogue: 0,0:00:44.07,0:00:44.43,Legenda,,0,0,0,,SCHOOL, PRACTICING TASKS {\c&H0000E5FF&\fscx110\fscy110}TO{\r}
+Dialogue: 0,0:00:44.43,0:00:44.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TRAIN{\r} THEIR AI.
+Dialogue: 0,0:00:44.78,0:00:45.14,Legenda,,0,0,0,,TRAIN {\c&H0000E5FF&\fscx110\fscy110}THEIR{\r} AI.
+Dialogue: 0,0:00:45.14,0:00:45.50,Legenda,,0,0,0,,TRAIN THEIR {\c&H0000E5FF&\fscx110\fscy110}AI.{\r}
+Dialogue: 0,0:00:45.50,0:00:45.85,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WOULD{\r} YOU WORK NEXT
+Dialogue: 0,0:00:45.85,0:00:46.20,Legenda,,0,0,0,,WOULD {\c&H0000E5FF&\fscx110\fscy110}YOU{\r} WORK NEXT
+Dialogue: 0,0:00:46.20,0:00:46.55,Legenda,,0,0,0,,WOULD YOU {\c&H0000E5FF&\fscx110\fscy110}WORK{\r} NEXT
+Dialogue: 0,0:00:46.55,0:00:46.90,Legenda,,0,0,0,,WOULD YOU WORK {\c&H0000E5FF&\fscx110\fscy110}NEXT{\r}
+Dialogue: 0,0:00:46.90,0:00:47.25,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TO{\r} ONE?
+Dialogue: 0,0:00:47.25,0:00:47.60,Legenda,,0,0,0,,TO {\c&H0000E5FF&\fscx110\fscy110}ONE?{\r}
