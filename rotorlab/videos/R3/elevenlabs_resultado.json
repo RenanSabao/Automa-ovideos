@@ -1,0 +1,9 @@
+{
+ "flow_id": "kIMnFfVpmF6xjxV4ycvw",
+ "generation_id": "1uY3Fh2L5tCuO63ExSCR",
+ "voice_id": "g14YnDYCsy3k7XLlcKlO",
+ "model_id": "eleven_v4",
+ "duration_secs": 47.6,
+ "credits": 365,
+ "nota": "acelerada 1,06x com ffmpeg para caber em 45 s; tempos por faster-whisper (en)"
+}
