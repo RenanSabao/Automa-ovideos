@@ -1,0 +1,6 @@
+[
+ {"reacao": "desconfiado", "arquivo": "desconfiado_02.gif", "palavra": "humanoid", "duracao": 1.6, "x": 690, "y": 280, "largura": 300},
+ {"reacao": "mente_explodiu", "arquivo": "mente_explodiu_01.gif", "palavra": "cars", "duracao": 1.3, "x": 60, "y": 270, "largura": 320},
+ {"reacao": "carregando", "arquivo": "carregando_01.gif", "palavra": "why", "duracao": 1.2, "x": 330, "y": 300, "largura": 380},
+ {"reacao": "entendeu", "arquivo": "entendeu_01.gif", "palavra": "pilots", "duracao": 1.3, "x": 60, "y": 270, "largura": 300}
+]

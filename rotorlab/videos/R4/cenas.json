@@ -1,65 +1,9 @@
 [
-  {
-    "cena": 1,
-    "inicio": 0.0,
-    "fim": 6.8,
-    "narracao": "A robot that looks like you just clocked in at a car plant. Ten-hour shift, five days a week.",
-    "visual": "Relógio de ponto; robô humanoide genérico de giz bate o cartão. **10-HOUR SHIFT**"
-  },
-  {
-    "cena": 2,
-    "inicio": 6.8,
-    "fim": 10.4,
-    "narracao": "So, are humanoid robots already working in factories? Half true.",
-    "visual": "Carimbo MYTH / FACT gira e para em HALF TRUE. **HALF TRUE**"
-  },
-  {
-    "cena": 3,
-    "inicio": 10.4,
-    "fim": 20.4,
-    "narracao": "In South Carolina, BMW put one on a real assembly line. Its job: grab sheet metal parts and drop them into a fixture, where welding robots take over.",
-    "visual": "Placa SOUTH CAROLINA; robô pega chapa de uma caixa e encaixa no gabarito; braços de solda soltam faíscas. **ONE JOB**"
-  },
-  {
-    "cena": 4,
-    "inicio": 20.4,
-    "fim": 26.8,
-    "narracao": "For most of a year, it loaded more than ninety thousand parts, for more than thirty thousand cars.",
-    "visual": "Contadores sobem: 90,000+ PARTS e 30,000+ CARS."
-  },
-  {
-    "cena": 5,
-    "inicio": 26.8,
-    "fim": 32.9,
-    "narracao": "But here's the catch. That's one narrow task. And BMW says it's still slower than human workers.",
-    "visual": "Lupa sobre o robô; corrida robô x trabalhador, robô atrás. **STILL SLOWER**"
-  },
-  {
-    "cena": 6,
-    "inicio": 32.9,
-    "fim": 40.0,
-    "narracao": "This year, BMW started a pilot in Germany too, with a humanoid that rolls on wheels, helping with battery production.",
-    "visual": "Placa GERMANY 2026; robô sobre rodas leva peças até uma bateria."
-  },
-  {
-    "cena": 7,
-    "inicio": 40.0,
-    "fim": 51.8,
-    "narracao": "Why so careful? A robot arm is built for one job. A humanoid has to balance, see and grip, all at once. And experts say simpler machines can often do it for less.",
-    "visual": "Braço fixo x humanoide com ícones BALANCE / SEE / GRIP piscando; cifrão menor ao lado da máquina simples."
-  },
-  {
-    "cena": 8,
-    "inicio": 51.8,
-    "fim": 55.7,
-    "narracao": "So: real robots, real shifts. But pilots, not fleets. Not yet.",
-    "visual": "Um robô sozinho; fileira de robôs apagada e riscada. **PILOTS, NOT FLEETS**"
-  },
-  {
-    "cena": 9,
-    "inicio": 55.7,
-    "fim": 59.3,
-    "narracao": "Which factory job would you hand to a robot first?",
-    "visual": "Robô acena; ponto de interrogação."
-  }
+ {
+  "cena": 1,
+  "inicio": 0,
+  "fim": 58.64,
+  "narracao": "A robot that looks like you just clocked in at a car plant. Ten-hour shift, five days a week. So, are humanoid robots already working in factories? Half true. In South Carolina, BMW put one on a real assembly line. Its job: grab sheet metal parts and drop them into a fixture, where welding robots take over. For most of a year, it loaded more than ninety thousand parts, for more than thirty thousand cars. But here's the catch. That's one narrow task. And BMW says it's still slower than human workers. This year, BMW started a pilot in Germany too, with a humanoid that rolls on wheels, helping with battery production. Why so careful? A robot arm is built for one job. A humanoid has to balance, see and grip, all at once. And experts say simpler machines can often do it for less. So: real robots, real shifts. But pilots, not fleets. Not yet. Which factory job would you hand to a robot first?",
+  "visual": "cena única, ver roteiro.md"
+ }
 ]
