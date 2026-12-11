@@ -1,0 +1,178 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Legenda,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} ROBOT THAT LOOKS
+Dialogue: 0,0:00:00.36,0:00:00.72,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}ROBOT{\r} THAT LOOKS
+Dialogue: 0,0:00:00.72,0:00:01.07,Legenda,,0,0,0,,A ROBOT {\c&H0000E5FF&\fscx110\fscy110}THAT{\r} LOOKS
+Dialogue: 0,0:00:01.07,0:00:01.43,Legenda,,0,0,0,,A ROBOT THAT {\c&H0000E5FF&\fscx110\fscy110}LOOKS{\r}
+Dialogue: 0,0:00:01.43,0:00:01.79,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LIKE{\r} YOU JUST CLOCKED
+Dialogue: 0,0:00:01.79,0:00:02.15,Legenda,,0,0,0,,LIKE {\c&H0000E5FF&\fscx110\fscy110}YOU{\r} JUST CLOCKED
+Dialogue: 0,0:00:02.15,0:00:02.51,Legenda,,0,0,0,,LIKE YOU {\c&H0000E5FF&\fscx110\fscy110}JUST{\r} CLOCKED
+Dialogue: 0,0:00:02.51,0:00:02.86,Legenda,,0,0,0,,LIKE YOU JUST {\c&H0000E5FF&\fscx110\fscy110}CLOCKED{\r}
+Dialogue: 0,0:00:02.86,0:00:03.22,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} AT A CAR
+Dialogue: 0,0:00:03.22,0:00:03.58,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}AT{\r} A CAR
+Dialogue: 0,0:00:03.58,0:00:03.94,Legenda,,0,0,0,,IN AT {\c&H0000E5FF&\fscx110\fscy110}A{\r} CAR
+Dialogue: 0,0:00:03.94,0:00:04.29,Legenda,,0,0,0,,IN AT A {\c&H0000E5FF&\fscx110\fscy110}CAR{\r}
+Dialogue: 0,0:00:04.29,0:00:04.65,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PLANT.{\r} TEN-HOUR SHIFT, FIVE
+Dialogue: 0,0:00:04.65,0:00:05.01,Legenda,,0,0,0,,PLANT. {\c&H0000E5FF&\fscx110\fscy110}TEN-HOUR{\r} SHIFT, FIVE
+Dialogue: 0,0:00:05.01,0:00:05.37,Legenda,,0,0,0,,PLANT. TEN-HOUR {\c&H0000E5FF&\fscx110\fscy110}SHIFT,{\r} FIVE
+Dialogue: 0,0:00:05.37,0:00:05.73,Legenda,,0,0,0,,PLANT. TEN-HOUR SHIFT, {\c&H0000E5FF&\fscx110\fscy110}FIVE{\r}
+Dialogue: 0,0:00:05.73,0:00:06.08,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DAYS{\r} A WEEK.
+Dialogue: 0,0:00:06.08,0:00:06.44,Legenda,,0,0,0,,DAYS {\c&H0000E5FF&\fscx110\fscy110}A{\r} WEEK.
+Dialogue: 0,0:00:06.44,0:00:06.80,Legenda,,0,0,0,,DAYS A {\c&H0000E5FF&\fscx110\fscy110}WEEK.{\r}
+Dialogue: 0,0:00:06.80,0:00:07.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO,{\r} ARE HUMANOID ROBOTS
+Dialogue: 0,0:00:07.16,0:00:07.52,Legenda,,0,0,0,,SO, {\c&H0000E5FF&\fscx110\fscy110}ARE{\r} HUMANOID ROBOTS
+Dialogue: 0,0:00:07.52,0:00:07.88,Legenda,,0,0,0,,SO, ARE {\c&H0000E5FF&\fscx110\fscy110}HUMANOID{\r} ROBOTS
+Dialogue: 0,0:00:07.88,0:00:08.24,Legenda,,0,0,0,,SO, ARE HUMANOID {\c&H0000E5FF&\fscx110\fscy110}ROBOTS{\r}
+Dialogue: 0,0:00:08.24,0:00:08.60,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ALREADY{\r} WORKING IN FACTORIES?
+Dialogue: 0,0:00:08.60,0:00:08.96,Legenda,,0,0,0,,ALREADY {\c&H0000E5FF&\fscx110\fscy110}WORKING{\r} IN FACTORIES?
+Dialogue: 0,0:00:08.96,0:00:09.32,Legenda,,0,0,0,,ALREADY WORKING {\c&H0000E5FF&\fscx110\fscy110}IN{\r} FACTORIES?
+Dialogue: 0,0:00:09.32,0:00:09.68,Legenda,,0,0,0,,ALREADY WORKING IN {\c&H0000E5FF&\fscx110\fscy110}FACTORIES?{\r}
+Dialogue: 0,0:00:09.68,0:00:10.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HALF{\r} TRUE.
+Dialogue: 0,0:00:10.04,0:00:10.40,Legenda,,0,0,0,,HALF {\c&H0000E5FF&\fscx110\fscy110}TRUE.{\r}
+Dialogue: 0,0:00:10.40,0:00:10.76,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} SOUTH CAROLINA, BMW
+Dialogue: 0,0:00:10.76,0:00:11.11,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}SOUTH{\r} CAROLINA, BMW
+Dialogue: 0,0:00:11.11,0:00:11.47,Legenda,,0,0,0,,IN SOUTH {\c&H0000E5FF&\fscx110\fscy110}CAROLINA,{\r} BMW
+Dialogue: 0,0:00:11.47,0:00:11.83,Legenda,,0,0,0,,IN SOUTH CAROLINA, {\c&H0000E5FF&\fscx110\fscy110}BMW{\r}
+Dialogue: 0,0:00:11.83,0:00:12.19,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PUT{\r} ONE ON A
+Dialogue: 0,0:00:12.19,0:00:12.54,Legenda,,0,0,0,,PUT {\c&H0000E5FF&\fscx110\fscy110}ONE{\r} ON A
+Dialogue: 0,0:00:12.54,0:00:12.90,Legenda,,0,0,0,,PUT ONE {\c&H0000E5FF&\fscx110\fscy110}ON{\r} A
+Dialogue: 0,0:00:12.90,0:00:13.26,Legenda,,0,0,0,,PUT ONE ON {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:13.26,0:00:13.61,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}REAL{\r} ASSEMBLY LINE. ITS
+Dialogue: 0,0:00:13.61,0:00:13.97,Legenda,,0,0,0,,REAL {\c&H0000E5FF&\fscx110\fscy110}ASSEMBLY{\r} LINE. ITS
+Dialogue: 0,0:00:13.97,0:00:14.33,Legenda,,0,0,0,,REAL ASSEMBLY {\c&H0000E5FF&\fscx110\fscy110}LINE.{\r} ITS
+Dialogue: 0,0:00:14.33,0:00:14.69,Legenda,,0,0,0,,REAL ASSEMBLY LINE. {\c&H0000E5FF&\fscx110\fscy110}ITS{\r}
+Dialogue: 0,0:00:14.69,0:00:15.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}JOB:{\r} GRAB SHEET METAL
+Dialogue: 0,0:00:15.04,0:00:15.40,Legenda,,0,0,0,,JOB: {\c&H0000E5FF&\fscx110\fscy110}GRAB{\r} SHEET METAL
+Dialogue: 0,0:00:15.40,0:00:15.76,Legenda,,0,0,0,,JOB: GRAB {\c&H0000E5FF&\fscx110\fscy110}SHEET{\r} METAL
+Dialogue: 0,0:00:15.76,0:00:16.11,Legenda,,0,0,0,,JOB: GRAB SHEET {\c&H0000E5FF&\fscx110\fscy110}METAL{\r}
+Dialogue: 0,0:00:16.11,0:00:16.47,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PARTS{\r} AND DROP THEM
+Dialogue: 0,0:00:16.47,0:00:16.83,Legenda,,0,0,0,,PARTS {\c&H0000E5FF&\fscx110\fscy110}AND{\r} DROP THEM
+Dialogue: 0,0:00:16.83,0:00:17.19,Legenda,,0,0,0,,PARTS AND {\c&H0000E5FF&\fscx110\fscy110}DROP{\r} THEM
+Dialogue: 0,0:00:17.19,0:00:17.54,Legenda,,0,0,0,,PARTS AND DROP {\c&H0000E5FF&\fscx110\fscy110}THEM{\r}
+Dialogue: 0,0:00:17.54,0:00:17.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}INTO{\r} A FIXTURE, WHERE
+Dialogue: 0,0:00:17.90,0:00:18.26,Legenda,,0,0,0,,INTO {\c&H0000E5FF&\fscx110\fscy110}A{\r} FIXTURE, WHERE
+Dialogue: 0,0:00:18.26,0:00:18.61,Legenda,,0,0,0,,INTO A {\c&H0000E5FF&\fscx110\fscy110}FIXTURE,{\r} WHERE
+Dialogue: 0,0:00:18.61,0:00:18.97,Legenda,,0,0,0,,INTO A FIXTURE, {\c&H0000E5FF&\fscx110\fscy110}WHERE{\r}
+Dialogue: 0,0:00:18.97,0:00:19.33,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WELDING{\r} ROBOTS TAKE OVER.
+Dialogue: 0,0:00:19.33,0:00:19.69,Legenda,,0,0,0,,WELDING {\c&H0000E5FF&\fscx110\fscy110}ROBOTS{\r} TAKE OVER.
+Dialogue: 0,0:00:19.69,0:00:20.04,Legenda,,0,0,0,,WELDING ROBOTS {\c&H0000E5FF&\fscx110\fscy110}TAKE{\r} OVER.
+Dialogue: 0,0:00:20.04,0:00:20.40,Legenda,,0,0,0,,WELDING ROBOTS TAKE {\c&H0000E5FF&\fscx110\fscy110}OVER.{\r}
+Dialogue: 0,0:00:20.40,0:00:20.76,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FOR{\r} MOST OF A
+Dialogue: 0,0:00:20.76,0:00:21.11,Legenda,,0,0,0,,FOR {\c&H0000E5FF&\fscx110\fscy110}MOST{\r} OF A
+Dialogue: 0,0:00:21.11,0:00:21.47,Legenda,,0,0,0,,FOR MOST {\c&H0000E5FF&\fscx110\fscy110}OF{\r} A
+Dialogue: 0,0:00:21.47,0:00:21.82,Legenda,,0,0,0,,FOR MOST OF {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:21.82,0:00:22.18,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}YEAR,{\r} IT LOADED MORE
+Dialogue: 0,0:00:22.18,0:00:22.53,Legenda,,0,0,0,,YEAR, {\c&H0000E5FF&\fscx110\fscy110}IT{\r} LOADED MORE
+Dialogue: 0,0:00:22.53,0:00:22.89,Legenda,,0,0,0,,YEAR, IT {\c&H0000E5FF&\fscx110\fscy110}LOADED{\r} MORE
+Dialogue: 0,0:00:22.89,0:00:23.24,Legenda,,0,0,0,,YEAR, IT LOADED {\c&H0000E5FF&\fscx110\fscy110}MORE{\r}
+Dialogue: 0,0:00:23.24,0:00:23.60,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAN{\r} NINETY THOUSAND PARTS,
+Dialogue: 0,0:00:23.60,0:00:23.96,Legenda,,0,0,0,,THAN {\c&H0000E5FF&\fscx110\fscy110}NINETY{\r} THOUSAND PARTS,
+Dialogue: 0,0:00:23.96,0:00:24.31,Legenda,,0,0,0,,THAN NINETY {\c&H0000E5FF&\fscx110\fscy110}THOUSAND{\r} PARTS,
+Dialogue: 0,0:00:24.31,0:00:24.67,Legenda,,0,0,0,,THAN NINETY THOUSAND {\c&H0000E5FF&\fscx110\fscy110}PARTS,{\r}
+Dialogue: 0,0:00:24.67,0:00:25.02,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FOR{\r} MORE THAN THIRTY
+Dialogue: 0,0:00:25.02,0:00:25.38,Legenda,,0,0,0,,FOR {\c&H0000E5FF&\fscx110\fscy110}MORE{\r} THAN THIRTY
+Dialogue: 0,0:00:25.38,0:00:25.73,Legenda,,0,0,0,,FOR MORE {\c&H0000E5FF&\fscx110\fscy110}THAN{\r} THIRTY
+Dialogue: 0,0:00:25.73,0:00:26.09,Legenda,,0,0,0,,FOR MORE THAN {\c&H0000E5FF&\fscx110\fscy110}THIRTY{\r}
+Dialogue: 0,0:00:26.09,0:00:26.44,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THOUSAND{\r} CARS.
+Dialogue: 0,0:00:26.44,0:00:26.80,Legenda,,0,0,0,,THOUSAND {\c&H0000E5FF&\fscx110\fscy110}CARS.{\r}
+Dialogue: 0,0:00:26.80,0:00:27.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BUT{\r} HERE'S THE CATCH.
+Dialogue: 0,0:00:27.16,0:00:27.52,Legenda,,0,0,0,,BUT {\c&H0000E5FF&\fscx110\fscy110}HERE'S{\r} THE CATCH.
+Dialogue: 0,0:00:27.52,0:00:27.88,Legenda,,0,0,0,,BUT HERE'S {\c&H0000E5FF&\fscx110\fscy110}THE{\r} CATCH.
+Dialogue: 0,0:00:27.88,0:00:28.24,Legenda,,0,0,0,,BUT HERE'S THE {\c&H0000E5FF&\fscx110\fscy110}CATCH.{\r}
+Dialogue: 0,0:00:28.24,0:00:28.59,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAT'S{\r} ONE NARROW TASK.
+Dialogue: 0,0:00:28.59,0:00:28.95,Legenda,,0,0,0,,THAT'S {\c&H0000E5FF&\fscx110\fscy110}ONE{\r} NARROW TASK.
+Dialogue: 0,0:00:28.95,0:00:29.31,Legenda,,0,0,0,,THAT'S ONE {\c&H0000E5FF&\fscx110\fscy110}NARROW{\r} TASK.
+Dialogue: 0,0:00:29.31,0:00:29.67,Legenda,,0,0,0,,THAT'S ONE NARROW {\c&H0000E5FF&\fscx110\fscy110}TASK.{\r}
+Dialogue: 0,0:00:29.67,0:00:30.03,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} BMW SAYS IT'S
+Dialogue: 0,0:00:30.03,0:00:30.39,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}BMW{\r} SAYS IT'S
+Dialogue: 0,0:00:30.39,0:00:30.75,Legenda,,0,0,0,,AND BMW {\c&H0000E5FF&\fscx110\fscy110}SAYS{\r} IT'S
+Dialogue: 0,0:00:30.75,0:00:31.11,Legenda,,0,0,0,,AND BMW SAYS {\c&H0000E5FF&\fscx110\fscy110}IT'S{\r}
+Dialogue: 0,0:00:31.11,0:00:31.46,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}STILL{\r} SLOWER THAN HUMAN
+Dialogue: 0,0:00:31.46,0:00:31.82,Legenda,,0,0,0,,STILL {\c&H0000E5FF&\fscx110\fscy110}SLOWER{\r} THAN HUMAN
+Dialogue: 0,0:00:31.82,0:00:32.18,Legenda,,0,0,0,,STILL SLOWER {\c&H0000E5FF&\fscx110\fscy110}THAN{\r} HUMAN
+Dialogue: 0,0:00:32.18,0:00:32.54,Legenda,,0,0,0,,STILL SLOWER THAN {\c&H0000E5FF&\fscx110\fscy110}HUMAN{\r}
+Dialogue: 0,0:00:32.54,0:00:32.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WORKERS.{\r}
+Dialogue: 0,0:00:32.90,0:00:33.25,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THIS{\r} YEAR, BMW STARTED
+Dialogue: 0,0:00:33.25,0:00:33.61,Legenda,,0,0,0,,THIS {\c&H0000E5FF&\fscx110\fscy110}YEAR,{\r} BMW STARTED
+Dialogue: 0,0:00:33.61,0:00:33.96,Legenda,,0,0,0,,THIS YEAR, {\c&H0000E5FF&\fscx110\fscy110}BMW{\r} STARTED
+Dialogue: 0,0:00:33.96,0:00:34.32,Legenda,,0,0,0,,THIS YEAR, BMW {\c&H0000E5FF&\fscx110\fscy110}STARTED{\r}
+Dialogue: 0,0:00:34.32,0:00:34.67,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} PILOT IN GERMANY
+Dialogue: 0,0:00:34.67,0:00:35.03,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}PILOT{\r} IN GERMANY
+Dialogue: 0,0:00:35.03,0:00:35.38,Legenda,,0,0,0,,A PILOT {\c&H0000E5FF&\fscx110\fscy110}IN{\r} GERMANY
+Dialogue: 0,0:00:35.38,0:00:35.74,Legenda,,0,0,0,,A PILOT IN {\c&H0000E5FF&\fscx110\fscy110}GERMANY{\r}
+Dialogue: 0,0:00:35.74,0:00:36.10,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TOO,{\r} WITH A HUMANOID
+Dialogue: 0,0:00:36.10,0:00:36.45,Legenda,,0,0,0,,TOO, {\c&H0000E5FF&\fscx110\fscy110}WITH{\r} A HUMANOID
+Dialogue: 0,0:00:36.45,0:00:36.80,Legenda,,0,0,0,,TOO, WITH {\c&H0000E5FF&\fscx110\fscy110}A{\r} HUMANOID
+Dialogue: 0,0:00:36.80,0:00:37.16,Legenda,,0,0,0,,TOO, WITH A {\c&H0000E5FF&\fscx110\fscy110}HUMANOID{\r}
+Dialogue: 0,0:00:37.16,0:00:37.51,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAT{\r} ROLLS ON WHEELS,
+Dialogue: 0,0:00:37.52,0:00:37.87,Legenda,,0,0,0,,THAT {\c&H0000E5FF&\fscx110\fscy110}ROLLS{\r} ON WHEELS,
+Dialogue: 0,0:00:37.87,0:00:38.22,Legenda,,0,0,0,,THAT ROLLS {\c&H0000E5FF&\fscx110\fscy110}ON{\r} WHEELS,
+Dialogue: 0,0:00:38.22,0:00:38.58,Legenda,,0,0,0,,THAT ROLLS ON {\c&H0000E5FF&\fscx110\fscy110}WHEELS,{\r}
+Dialogue: 0,0:00:38.58,0:00:38.93,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HELPING{\r} WITH BATTERY PRODUCTION.
+Dialogue: 0,0:00:38.94,0:00:39.29,Legenda,,0,0,0,,HELPING {\c&H0000E5FF&\fscx110\fscy110}WITH{\r} BATTERY PRODUCTION.
+Dialogue: 0,0:00:39.29,0:00:39.64,Legenda,,0,0,0,,HELPING WITH {\c&H0000E5FF&\fscx110\fscy110}BATTERY{\r} PRODUCTION.
+Dialogue: 0,0:00:39.65,0:00:40.00,Legenda,,0,0,0,,HELPING WITH BATTERY {\c&H0000E5FF&\fscx110\fscy110}PRODUCTION.{\r}
+Dialogue: 0,0:00:40.00,0:00:40.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WHY{\r} SO CAREFUL? A
+Dialogue: 0,0:00:40.36,0:00:40.72,Legenda,,0,0,0,,WHY {\c&H0000E5FF&\fscx110\fscy110}SO{\r} CAREFUL? A
+Dialogue: 0,0:00:40.72,0:00:41.07,Legenda,,0,0,0,,WHY SO {\c&H0000E5FF&\fscx110\fscy110}CAREFUL?{\r} A
+Dialogue: 0,0:00:41.07,0:00:41.43,Legenda,,0,0,0,,WHY SO CAREFUL? {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:41.43,0:00:41.79,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ROBOT{\r} ARM IS BUILT
+Dialogue: 0,0:00:41.79,0:00:42.15,Legenda,,0,0,0,,ROBOT {\c&H0000E5FF&\fscx110\fscy110}ARM{\r} IS BUILT
+Dialogue: 0,0:00:42.15,0:00:42.50,Legenda,,0,0,0,,ROBOT ARM {\c&H0000E5FF&\fscx110\fscy110}IS{\r} BUILT
+Dialogue: 0,0:00:42.50,0:00:42.86,Legenda,,0,0,0,,ROBOT ARM IS {\c&H0000E5FF&\fscx110\fscy110}BUILT{\r}
+Dialogue: 0,0:00:42.86,0:00:43.22,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FOR{\r} ONE JOB. A
+Dialogue: 0,0:00:43.22,0:00:43.58,Legenda,,0,0,0,,FOR {\c&H0000E5FF&\fscx110\fscy110}ONE{\r} JOB. A
+Dialogue: 0,0:00:43.58,0:00:43.93,Legenda,,0,0,0,,FOR ONE {\c&H0000E5FF&\fscx110\fscy110}JOB.{\r} A
+Dialogue: 0,0:00:43.93,0:00:44.29,Legenda,,0,0,0,,FOR ONE JOB. {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:44.29,0:00:44.65,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HUMANOID{\r} HAS TO BALANCE,
+Dialogue: 0,0:00:44.65,0:00:45.01,Legenda,,0,0,0,,HUMANOID {\c&H0000E5FF&\fscx110\fscy110}HAS{\r} TO BALANCE,
+Dialogue: 0,0:00:45.01,0:00:45.36,Legenda,,0,0,0,,HUMANOID HAS {\c&H0000E5FF&\fscx110\fscy110}TO{\r} BALANCE,
+Dialogue: 0,0:00:45.36,0:00:45.72,Legenda,,0,0,0,,HUMANOID HAS TO {\c&H0000E5FF&\fscx110\fscy110}BALANCE,{\r}
+Dialogue: 0,0:00:45.72,0:00:46.08,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SEE{\r} AND GRIP, ALL
+Dialogue: 0,0:00:46.08,0:00:46.44,Legenda,,0,0,0,,SEE {\c&H0000E5FF&\fscx110\fscy110}AND{\r} GRIP, ALL
+Dialogue: 0,0:00:46.44,0:00:46.79,Legenda,,0,0,0,,SEE AND {\c&H0000E5FF&\fscx110\fscy110}GRIP,{\r} ALL
+Dialogue: 0,0:00:46.79,0:00:47.15,Legenda,,0,0,0,,SEE AND GRIP, {\c&H0000E5FF&\fscx110\fscy110}ALL{\r}
+Dialogue: 0,0:00:47.15,0:00:47.51,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AT{\r} ONCE. AND EXPERTS
+Dialogue: 0,0:00:47.51,0:00:47.87,Legenda,,0,0,0,,AT {\c&H0000E5FF&\fscx110\fscy110}ONCE.{\r} AND EXPERTS
+Dialogue: 0,0:00:47.87,0:00:48.22,Legenda,,0,0,0,,AT ONCE. {\c&H0000E5FF&\fscx110\fscy110}AND{\r} EXPERTS
+Dialogue: 0,0:00:48.22,0:00:48.58,Legenda,,0,0,0,,AT ONCE. AND {\c&H0000E5FF&\fscx110\fscy110}EXPERTS{\r}
+Dialogue: 0,0:00:48.58,0:00:48.94,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SAY{\r} SIMPLER MACHINES CAN
+Dialogue: 0,0:00:48.94,0:00:49.30,Legenda,,0,0,0,,SAY {\c&H0000E5FF&\fscx110\fscy110}SIMPLER{\r} MACHINES CAN
+Dialogue: 0,0:00:49.30,0:00:49.65,Legenda,,0,0,0,,SAY SIMPLER {\c&H0000E5FF&\fscx110\fscy110}MACHINES{\r} CAN
+Dialogue: 0,0:00:49.65,0:00:50.01,Legenda,,0,0,0,,SAY SIMPLER MACHINES {\c&H0000E5FF&\fscx110\fscy110}CAN{\r}
+Dialogue: 0,0:00:50.01,0:00:50.37,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OFTEN{\r} DO IT FOR
+Dialogue: 0,0:00:50.37,0:00:50.73,Legenda,,0,0,0,,OFTEN {\c&H0000E5FF&\fscx110\fscy110}DO{\r} IT FOR
+Dialogue: 0,0:00:50.73,0:00:51.08,Legenda,,0,0,0,,OFTEN DO {\c&H0000E5FF&\fscx110\fscy110}IT{\r} FOR
+Dialogue: 0,0:00:51.08,0:00:51.44,Legenda,,0,0,0,,OFTEN DO IT {\c&H0000E5FF&\fscx110\fscy110}FOR{\r}
+Dialogue: 0,0:00:51.44,0:00:51.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LESS.{\r}
+Dialogue: 0,0:00:51.80,0:00:52.15,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO:{\r} REAL ROBOTS, REAL
+Dialogue: 0,0:00:52.15,0:00:52.51,Legenda,,0,0,0,,SO: {\c&H0000E5FF&\fscx110\fscy110}REAL{\r} ROBOTS, REAL
+Dialogue: 0,0:00:52.51,0:00:52.86,Legenda,,0,0,0,,SO: REAL {\c&H0000E5FF&\fscx110\fscy110}ROBOTS,{\r} REAL
+Dialogue: 0,0:00:52.86,0:00:53.22,Legenda,,0,0,0,,SO: REAL ROBOTS, {\c&H0000E5FF&\fscx110\fscy110}REAL{\r}
+Dialogue: 0,0:00:53.22,0:00:53.57,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SHIFTS.{\r} BUT PILOTS, NOT
+Dialogue: 0,0:00:53.57,0:00:53.93,Legenda,,0,0,0,,SHIFTS. {\c&H0000E5FF&\fscx110\fscy110}BUT{\r} PILOTS, NOT
+Dialogue: 0,0:00:53.93,0:00:54.28,Legenda,,0,0,0,,SHIFTS. BUT {\c&H0000E5FF&\fscx110\fscy110}PILOTS,{\r} NOT
+Dialogue: 0,0:00:54.28,0:00:54.64,Legenda,,0,0,0,,SHIFTS. BUT PILOTS, {\c&H0000E5FF&\fscx110\fscy110}NOT{\r}
+Dialogue: 0,0:00:54.64,0:00:54.99,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FLEETS.{\r} NOT YET.
+Dialogue: 0,0:00:54.99,0:00:55.35,Legenda,,0,0,0,,FLEETS. {\c&H0000E5FF&\fscx110\fscy110}NOT{\r} YET.
+Dialogue: 0,0:00:55.35,0:00:55.70,Legenda,,0,0,0,,FLEETS. NOT {\c&H0000E5FF&\fscx110\fscy110}YET.{\r}
+Dialogue: 0,0:00:55.70,0:00:56.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WHICH{\r} FACTORY JOB WOULD
+Dialogue: 0,0:00:56.06,0:00:56.42,Legenda,,0,0,0,,WHICH {\c&H0000E5FF&\fscx110\fscy110}FACTORY{\r} JOB WOULD
+Dialogue: 0,0:00:56.42,0:00:56.78,Legenda,,0,0,0,,WHICH FACTORY {\c&H0000E5FF&\fscx110\fscy110}JOB{\r} WOULD
+Dialogue: 0,0:00:56.78,0:00:57.14,Legenda,,0,0,0,,WHICH FACTORY JOB {\c&H0000E5FF&\fscx110\fscy110}WOULD{\r}
+Dialogue: 0,0:00:57.14,0:00:57.50,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}YOU{\r} HAND TO A
+Dialogue: 0,0:00:57.50,0:00:57.86,Legenda,,0,0,0,,YOU {\c&H0000E5FF&\fscx110\fscy110}HAND{\r} TO A
+Dialogue: 0,0:00:57.86,0:00:58.22,Legenda,,0,0,0,,YOU HAND {\c&H0000E5FF&\fscx110\fscy110}TO{\r} A
+Dialogue: 0,0:00:58.22,0:00:58.58,Legenda,,0,0,0,,YOU HAND TO {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:58.58,0:00:58.94,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ROBOT{\r} FIRST?
+Dialogue: 0,0:00:58.94,0:00:59.30,Legenda,,0,0,0,,ROBOT {\c&H0000E5FF&\fscx110\fscy110}FIRST?{\r}

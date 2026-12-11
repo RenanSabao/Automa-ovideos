@@ -1,0 +1,179 @@
+1
+00:00:00,000 --> 00:00:01,432
+A robot that looks
+
+2
+00:00:01,432 --> 00:00:02,863
+like you just clocked
+
+3
+00:00:02,863 --> 00:00:04,295
+in at a car
+
+4
+00:00:04,295 --> 00:00:05,726
+plant. Ten-hour shift, five
+
+5
+00:00:05,726 --> 00:00:06,800
+days a week.
+
+6
+00:00:06,800 --> 00:00:08,240
+So, are humanoid robots
+
+7
+00:00:08,240 --> 00:00:09,680
+already working in factories?
+
+8
+00:00:09,680 --> 00:00:10,400
+Half true.
+
+9
+00:00:10,400 --> 00:00:11,829
+In South Carolina, BMW
+
+10
+00:00:11,829 --> 00:00:13,257
+put one on a
+
+11
+00:00:13,257 --> 00:00:14,686
+real assembly line. Its
+
+12
+00:00:14,686 --> 00:00:16,114
+job: grab sheet metal
+
+13
+00:00:16,114 --> 00:00:17,543
+parts and drop them
+
+14
+00:00:17,543 --> 00:00:18,971
+into a fixture, where
+
+15
+00:00:18,971 --> 00:00:20,400
+welding robots take over.
+
+16
+00:00:20,400 --> 00:00:21,822
+For most of a
+
+17
+00:00:21,822 --> 00:00:23,244
+year, it loaded more
+
+18
+00:00:23,244 --> 00:00:24,667
+than ninety thousand parts,
+
+19
+00:00:24,667 --> 00:00:26,089
+for more than thirty
+
+20
+00:00:26,089 --> 00:00:26,800
+thousand cars.
+
+21
+00:00:26,800 --> 00:00:28,235
+But here's the catch.
+
+22
+00:00:28,235 --> 00:00:29,671
+That's one narrow task.
+
+23
+00:00:29,671 --> 00:00:31,106
+And BMW says it's
+
+24
+00:00:31,106 --> 00:00:32,541
+still slower than human
+
+25
+00:00:32,541 --> 00:00:32,900
+workers.
+
+26
+00:00:32,900 --> 00:00:34,320
+This year, BMW started
+
+27
+00:00:34,320 --> 00:00:35,740
+a pilot in Germany
+
+28
+00:00:35,740 --> 00:00:37,160
+too, with a humanoid
+
+29
+00:00:37,160 --> 00:00:38,580
+that rolls on wheels,
+
+30
+00:00:38,580 --> 00:00:40,000
+helping with battery production.
+
+31
+00:00:40,000 --> 00:00:41,430
+Why so careful? A
+
+32
+00:00:41,430 --> 00:00:42,861
+robot arm is built
+
+33
+00:00:42,861 --> 00:00:44,291
+for one job. A
+
+34
+00:00:44,291 --> 00:00:45,721
+humanoid has to balance,
+
+35
+00:00:45,721 --> 00:00:47,152
+see and grip, all
+
+36
+00:00:47,152 --> 00:00:48,582
+at once. And experts
+
+37
+00:00:48,582 --> 00:00:50,012
+say simpler machines can
+
+38
+00:00:50,012 --> 00:00:51,442
+often do it for
+
+39
+00:00:51,442 --> 00:00:51,800
+less.
+
+40
+00:00:51,800 --> 00:00:53,218
+So: real robots, real
+
+41
+00:00:53,218 --> 00:00:54,636
+shifts. But pilots, not
+
+42
+00:00:54,636 --> 00:00:55,700
+fleets. Not yet.
+
+43
+00:00:55,700 --> 00:00:57,140
+Which factory job would
+
+44
+00:00:57,140 --> 00:00:58,580
+you hand to a
+
+45
+00:00:58,580 --> 00:00:59,300
+robot first?

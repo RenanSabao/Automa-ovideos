@@ -1,0 +1,17 @@
+A robot that looks like you just clocked in at a car plant. Ten-hour shift, five days a week.
+
+So, are humanoid robots already working in factories? Half true.
+
+In South Carolina, BMW put one on a real assembly line. Its job: grab sheet metal parts and drop them into a fixture, where welding robots take over.
+
+For most of a year, it loaded more than ninety thousand parts, for more than thirty thousand cars.
+
+But here's the catch. That's one narrow task. And BMW says it's still slower than human workers.
+
+This year, BMW started a pilot in Germany too, with a humanoid that rolls on wheels, helping with battery production.
+
+Why so careful? A robot arm is built for one job. A humanoid has to balance, see and grip, all at once. And experts say simpler machines can often do it for less.
+
+So: real robots, real shifts. But pilots, not fleets. Not yet.
+
+Which factory job would you hand to a robot first?
