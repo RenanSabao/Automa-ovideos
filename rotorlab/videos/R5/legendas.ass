@@ -1,0 +1,129 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Legenda,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WALK{\r} ONTO A NEW-CAR
+Dialogue: 0,0:00:00.36,0:00:00.71,Legenda,,0,0,0,,WALK {\c&H0000E5FF&\fscx110\fscy110}ONTO{\r} A NEW-CAR
+Dialogue: 0,0:00:00.71,0:00:01.07,Legenda,,0,0,0,,WALK ONTO {\c&H0000E5FF&\fscx110\fscy110}A{\r} NEW-CAR
+Dialogue: 0,0:00:01.07,0:00:01.42,Legenda,,0,0,0,,WALK ONTO A {\c&H0000E5FF&\fscx110\fscy110}NEW-CAR{\r}
+Dialogue: 0,0:00:01.42,0:00:01.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LOT{\r} IN AMERICA AND
+Dialogue: 0,0:00:01.78,0:00:02.13,Legenda,,0,0,0,,LOT {\c&H0000E5FF&\fscx110\fscy110}IN{\r} AMERICA AND
+Dialogue: 0,0:00:02.13,0:00:02.49,Legenda,,0,0,0,,LOT IN {\c&H0000E5FF&\fscx110\fscy110}AMERICA{\r} AND
+Dialogue: 0,0:00:02.49,0:00:02.84,Legenda,,0,0,0,,LOT IN AMERICA {\c&H0000E5FF&\fscx110\fscy110}AND{\r}
+Dialogue: 0,0:00:02.84,0:00:03.20,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PICK{\r} A HUNDRED CARS.
+Dialogue: 0,0:00:03.20,0:00:03.56,Legenda,,0,0,0,,PICK {\c&H0000E5FF&\fscx110\fscy110}A{\r} HUNDRED CARS.
+Dialogue: 0,0:00:03.56,0:00:03.91,Legenda,,0,0,0,,PICK A {\c&H0000E5FF&\fscx110\fscy110}HUNDRED{\r} CARS.
+Dialogue: 0,0:00:03.91,0:00:04.27,Legenda,,0,0,0,,PICK A HUNDRED {\c&H0000E5FF&\fscx110\fscy110}CARS.{\r}
+Dialogue: 0,0:00:04.27,0:00:04.62,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ONLY{\r} ABOUT SIX ARE
+Dialogue: 0,0:00:04.62,0:00:04.98,Legenda,,0,0,0,,ONLY {\c&H0000E5FF&\fscx110\fscy110}ABOUT{\r} SIX ARE
+Dialogue: 0,0:00:04.98,0:00:05.33,Legenda,,0,0,0,,ONLY ABOUT {\c&H0000E5FF&\fscx110\fscy110}SIX{\r} ARE
+Dialogue: 0,0:00:05.33,0:00:05.69,Legenda,,0,0,0,,ONLY ABOUT SIX {\c&H0000E5FF&\fscx110\fscy110}ARE{\r}
+Dialogue: 0,0:00:05.69,0:00:06.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FULLY{\r} ELECTRIC.
+Dialogue: 0,0:00:06.04,0:00:06.40,Legenda,,0,0,0,,FULLY {\c&H0000E5FF&\fscx110\fscy110}ELECTRIC.{\r}
+Dialogue: 0,0:00:06.40,0:00:06.75,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} YEAR EARLIER, IT
+Dialogue: 0,0:00:06.75,0:00:07.11,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}YEAR{\r} EARLIER, IT
+Dialogue: 0,0:00:07.11,0:00:07.46,Legenda,,0,0,0,,A YEAR {\c&H0000E5FF&\fscx110\fscy110}EARLIER,{\r} IT
+Dialogue: 0,0:00:07.46,0:00:07.82,Legenda,,0,0,0,,A YEAR EARLIER, {\c&H0000E5FF&\fscx110\fscy110}IT{\r}
+Dialogue: 0,0:00:07.82,0:00:08.17,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WAS{\r} MORE THAN TEN.
+Dialogue: 0,0:00:08.17,0:00:08.53,Legenda,,0,0,0,,WAS {\c&H0000E5FF&\fscx110\fscy110}MORE{\r} THAN TEN.
+Dialogue: 0,0:00:08.53,0:00:08.88,Legenda,,0,0,0,,WAS MORE {\c&H0000E5FF&\fscx110\fscy110}THAN{\r} TEN.
+Dialogue: 0,0:00:08.88,0:00:09.24,Legenda,,0,0,0,,WAS MORE THAN {\c&H0000E5FF&\fscx110\fscy110}TEN.{\r}
+Dialogue: 0,0:00:09.24,0:00:09.59,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO{\r} WHAT HAPPENED?
+Dialogue: 0,0:00:09.59,0:00:09.95,Legenda,,0,0,0,,SO {\c&H0000E5FF&\fscx110\fscy110}WHAT{\r} HAPPENED?
+Dialogue: 0,0:00:09.95,0:00:10.30,Legenda,,0,0,0,,SO WHAT {\c&H0000E5FF&\fscx110\fscy110}HAPPENED?{\r}
+Dialogue: 0,0:00:10.30,0:00:10.66,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} 2025, THE FEDERAL
+Dialogue: 0,0:00:10.66,0:00:11.01,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}2025,{\r} THE FEDERAL
+Dialogue: 0,0:00:11.01,0:00:11.36,Legenda,,0,0,0,,IN 2025, {\c&H0000E5FF&\fscx110\fscy110}THE{\r} FEDERAL
+Dialogue: 0,0:00:11.36,0:00:11.72,Legenda,,0,0,0,,IN 2025, THE {\c&H0000E5FF&\fscx110\fscy110}FEDERAL{\r}
+Dialogue: 0,0:00:11.72,0:00:12.08,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TAX{\r} CREDIT OF UP
+Dialogue: 0,0:00:12.08,0:00:12.43,Legenda,,0,0,0,,TAX {\c&H0000E5FF&\fscx110\fscy110}CREDIT{\r} OF UP
+Dialogue: 0,0:00:12.43,0:00:12.78,Legenda,,0,0,0,,TAX CREDIT {\c&H0000E5FF&\fscx110\fscy110}OF{\r} UP
+Dialogue: 0,0:00:12.78,0:00:13.14,Legenda,,0,0,0,,TAX CREDIT OF {\c&H0000E5FF&\fscx110\fscy110}UP{\r}
+Dialogue: 0,0:00:13.14,0:00:13.50,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TO{\r} SEVENTY-FIVE HUNDRED DOLLARS
+Dialogue: 0,0:00:13.50,0:00:13.85,Legenda,,0,0,0,,TO {\c&H0000E5FF&\fscx110\fscy110}SEVENTY-FIVE{\r} HUNDRED DOLLARS
+Dialogue: 0,0:00:13.85,0:00:14.20,Legenda,,0,0,0,,TO SEVENTY-FIVE {\c&H0000E5FF&\fscx110\fscy110}HUNDRED{\r} DOLLARS
+Dialogue: 0,0:00:14.20,0:00:14.56,Legenda,,0,0,0,,TO SEVENTY-FIVE HUNDRED {\c&H0000E5FF&\fscx110\fscy110}DOLLARS{\r}
+Dialogue: 0,0:00:14.56,0:00:14.92,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ENDED.{\r} BUYERS RUSHED IN
+Dialogue: 0,0:00:14.92,0:00:15.27,Legenda,,0,0,0,,ENDED. {\c&H0000E5FF&\fscx110\fscy110}BUYERS{\r} RUSHED IN
+Dialogue: 0,0:00:15.27,0:00:15.62,Legenda,,0,0,0,,ENDED. BUYERS {\c&H0000E5FF&\fscx110\fscy110}RUSHED{\r} IN
+Dialogue: 0,0:00:15.62,0:00:15.98,Legenda,,0,0,0,,ENDED. BUYERS RUSHED {\c&H0000E5FF&\fscx110\fscy110}IN{\r}
+Dialogue: 0,0:00:15.98,0:00:16.33,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FIRST,{\r} THEN SALES DROPPED.
+Dialogue: 0,0:00:16.33,0:00:16.69,Legenda,,0,0,0,,FIRST, {\c&H0000E5FF&\fscx110\fscy110}THEN{\r} SALES DROPPED.
+Dialogue: 0,0:00:16.69,0:00:17.04,Legenda,,0,0,0,,FIRST, THEN {\c&H0000E5FF&\fscx110\fscy110}SALES{\r} DROPPED.
+Dialogue: 0,0:00:17.04,0:00:17.40,Legenda,,0,0,0,,FIRST, THEN SALES {\c&H0000E5FF&\fscx110\fscy110}DROPPED.{\r}
+Dialogue: 0,0:00:17.40,0:00:17.76,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NOW{\r} THEY'VE LEVELED OFF
+Dialogue: 0,0:00:17.76,0:00:18.11,Legenda,,0,0,0,,NOW {\c&H0000E5FF&\fscx110\fscy110}THEY'VE{\r} LEVELED OFF
+Dialogue: 0,0:00:18.11,0:00:18.47,Legenda,,0,0,0,,NOW THEY'VE {\c&H0000E5FF&\fscx110\fscy110}LEVELED{\r} OFF
+Dialogue: 0,0:00:18.47,0:00:18.83,Legenda,,0,0,0,,NOW THEY'VE LEVELED {\c&H0000E5FF&\fscx110\fscy110}OFF{\r}
+Dialogue: 0,0:00:18.83,0:00:19.19,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AROUND{\r} SIX PERCENT.
+Dialogue: 0,0:00:19.19,0:00:19.54,Legenda,,0,0,0,,AROUND {\c&H0000E5FF&\fscx110\fscy110}SIX{\r} PERCENT.
+Dialogue: 0,0:00:19.54,0:00:19.90,Legenda,,0,0,0,,AROUND SIX {\c&H0000E5FF&\fscx110\fscy110}PERCENT.{\r}
+Dialogue: 0,0:00:19.90,0:00:20.26,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BUT{\r} HERE'S THE TWIST.
+Dialogue: 0,0:00:20.26,0:00:20.62,Legenda,,0,0,0,,BUT {\c&H0000E5FF&\fscx110\fscy110}HERE'S{\r} THE TWIST.
+Dialogue: 0,0:00:20.62,0:00:20.97,Legenda,,0,0,0,,BUT HERE'S {\c&H0000E5FF&\fscx110\fscy110}THE{\r} TWIST.
+Dialogue: 0,0:00:20.97,0:00:21.33,Legenda,,0,0,0,,BUT HERE'S THE {\c&H0000E5FF&\fscx110\fscy110}TWIST.{\r}
+Dialogue: 0,0:00:21.33,0:00:21.69,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} ELECTRIC MOTOR DIDN'T
+Dialogue: 0,0:00:21.69,0:00:22.05,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}ELECTRIC{\r} MOTOR DIDN'T
+Dialogue: 0,0:00:22.05,0:00:22.41,Legenda,,0,0,0,,THE ELECTRIC {\c&H0000E5FF&\fscx110\fscy110}MOTOR{\r} DIDN'T
+Dialogue: 0,0:00:22.41,0:00:22.76,Legenda,,0,0,0,,THE ELECTRIC MOTOR {\c&H0000E5FF&\fscx110\fscy110}DIDN'T{\r}
+Dialogue: 0,0:00:22.76,0:00:23.12,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LOSE.{\r} HYBRIDS HIT A
+Dialogue: 0,0:00:23.12,0:00:23.48,Legenda,,0,0,0,,LOSE. {\c&H0000E5FF&\fscx110\fscy110}HYBRIDS{\r} HIT A
+Dialogue: 0,0:00:23.48,0:00:23.84,Legenda,,0,0,0,,LOSE. HYBRIDS {\c&H0000E5FF&\fscx110\fscy110}HIT{\r} A
+Dialogue: 0,0:00:23.84,0:00:24.19,Legenda,,0,0,0,,LOSE. HYBRIDS HIT {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:24.19,0:00:24.55,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}RECORD:{\r} ABOUT ONE IN
+Dialogue: 0,0:00:24.55,0:00:24.91,Legenda,,0,0,0,,RECORD: {\c&H0000E5FF&\fscx110\fscy110}ABOUT{\r} ONE IN
+Dialogue: 0,0:00:24.91,0:00:25.27,Legenda,,0,0,0,,RECORD: ABOUT {\c&H0000E5FF&\fscx110\fscy110}ONE{\r} IN
+Dialogue: 0,0:00:25.27,0:00:25.63,Legenda,,0,0,0,,RECORD: ABOUT ONE {\c&H0000E5FF&\fscx110\fscy110}IN{\r}
+Dialogue: 0,0:00:25.63,0:00:25.98,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SIX{\r} NEW CARS.
+Dialogue: 0,0:00:25.98,0:00:26.34,Legenda,,0,0,0,,SIX {\c&H0000E5FF&\fscx110\fscy110}NEW{\r} CARS.
+Dialogue: 0,0:00:26.34,0:00:26.70,Legenda,,0,0,0,,SIX NEW {\c&H0000E5FF&\fscx110\fscy110}CARS.{\r}
+Dialogue: 0,0:00:26.70,0:00:27.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} HYBRID PAIRS A
+Dialogue: 0,0:00:27.06,0:00:27.42,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}HYBRID{\r} PAIRS A
+Dialogue: 0,0:00:27.42,0:00:27.78,Legenda,,0,0,0,,A HYBRID {\c&H0000E5FF&\fscx110\fscy110}PAIRS{\r} A
+Dialogue: 0,0:00:27.78,0:00:28.14,Legenda,,0,0,0,,A HYBRID PAIRS {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:28.14,0:00:28.49,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}GAS{\r} ENGINE WITH AN
+Dialogue: 0,0:00:28.49,0:00:28.85,Legenda,,0,0,0,,GAS {\c&H0000E5FF&\fscx110\fscy110}ENGINE{\r} WITH AN
+Dialogue: 0,0:00:28.85,0:00:29.21,Legenda,,0,0,0,,GAS ENGINE {\c&H0000E5FF&\fscx110\fscy110}WITH{\r} AN
+Dialogue: 0,0:00:29.21,0:00:29.57,Legenda,,0,0,0,,GAS ENGINE WITH {\c&H0000E5FF&\fscx110\fscy110}AN{\r}
+Dialogue: 0,0:00:29.57,0:00:29.93,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ELECTRIC{\r} MOTOR AND A
+Dialogue: 0,0:00:29.93,0:00:30.29,Legenda,,0,0,0,,ELECTRIC {\c&H0000E5FF&\fscx110\fscy110}MOTOR{\r} AND A
+Dialogue: 0,0:00:30.29,0:00:30.65,Legenda,,0,0,0,,ELECTRIC MOTOR {\c&H0000E5FF&\fscx110\fscy110}AND{\r} A
+Dialogue: 0,0:00:30.65,0:00:31.01,Legenda,,0,0,0,,ELECTRIC MOTOR AND {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:31.01,0:00:31.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SMALL{\r} BATTERY. NO PLUG
+Dialogue: 0,0:00:31.36,0:00:31.72,Legenda,,0,0,0,,SMALL {\c&H0000E5FF&\fscx110\fscy110}BATTERY.{\r} NO PLUG
+Dialogue: 0,0:00:31.72,0:00:32.08,Legenda,,0,0,0,,SMALL BATTERY. {\c&H0000E5FF&\fscx110\fscy110}NO{\r} PLUG
+Dialogue: 0,0:00:32.08,0:00:32.44,Legenda,,0,0,0,,SMALL BATTERY. NO {\c&H0000E5FF&\fscx110\fscy110}PLUG{\r}
+Dialogue: 0,0:00:32.44,0:00:32.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NEEDED.{\r}
+Dialogue: 0,0:00:32.80,0:00:33.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}COUNT{\r} EVERY NEW CAR
+Dialogue: 0,0:00:33.16,0:00:33.51,Legenda,,0,0,0,,COUNT {\c&H0000E5FF&\fscx110\fscy110}EVERY{\r} NEW CAR
+Dialogue: 0,0:00:33.51,0:00:33.87,Legenda,,0,0,0,,COUNT EVERY {\c&H0000E5FF&\fscx110\fscy110}NEW{\r} CAR
+Dialogue: 0,0:00:33.87,0:00:34.23,Legenda,,0,0,0,,COUNT EVERY NEW {\c&H0000E5FF&\fscx110\fscy110}CAR{\r}
+Dialogue: 0,0:00:34.23,0:00:34.59,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WITH{\r} AN ELECTRIC MOTOR,
+Dialogue: 0,0:00:34.59,0:00:34.94,Legenda,,0,0,0,,WITH {\c&H0000E5FF&\fscx110\fscy110}AN{\r} ELECTRIC MOTOR,
+Dialogue: 0,0:00:34.94,0:00:35.30,Legenda,,0,0,0,,WITH AN {\c&H0000E5FF&\fscx110\fscy110}ELECTRIC{\r} MOTOR,
+Dialogue: 0,0:00:35.30,0:00:35.66,Legenda,,0,0,0,,WITH AN ELECTRIC {\c&H0000E5FF&\fscx110\fscy110}MOTOR,{\r}
+Dialogue: 0,0:00:35.66,0:00:36.01,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} IT'S NEARLY ONE
+Dialogue: 0,0:00:36.01,0:00:36.37,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}IT'S{\r} NEARLY ONE
+Dialogue: 0,0:00:36.37,0:00:36.73,Legenda,,0,0,0,,AND IT'S {\c&H0000E5FF&\fscx110\fscy110}NEARLY{\r} ONE
+Dialogue: 0,0:00:36.73,0:00:37.09,Legenda,,0,0,0,,AND IT'S NEARLY {\c&H0000E5FF&\fscx110\fscy110}ONE{\r}
+Dialogue: 0,0:00:37.09,0:00:37.44,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} FOUR.
+Dialogue: 0,0:00:37.44,0:00:37.80,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}FOUR.{\r}
+Dialogue: 0,0:00:37.80,0:00:38.15,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO,{\r} WOULD YOUR NEXT
+Dialogue: 0,0:00:38.15,0:00:38.51,Legenda,,0,0,0,,SO, {\c&H0000E5FF&\fscx110\fscy110}WOULD{\r} YOUR NEXT
+Dialogue: 0,0:00:38.51,0:00:38.86,Legenda,,0,0,0,,SO, WOULD {\c&H0000E5FF&\fscx110\fscy110}YOUR{\r} NEXT
+Dialogue: 0,0:00:38.86,0:00:39.22,Legenda,,0,0,0,,SO, WOULD YOUR {\c&H0000E5FF&\fscx110\fscy110}NEXT{\r}
+Dialogue: 0,0:00:39.22,0:00:39.57,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CAR{\r} BE GAS, HYBRID,
+Dialogue: 0,0:00:39.57,0:00:39.93,Legenda,,0,0,0,,CAR {\c&H0000E5FF&\fscx110\fscy110}BE{\r} GAS, HYBRID,
+Dialogue: 0,0:00:39.93,0:00:40.28,Legenda,,0,0,0,,CAR BE {\c&H0000E5FF&\fscx110\fscy110}GAS,{\r} HYBRID,
+Dialogue: 0,0:00:40.28,0:00:40.64,Legenda,,0,0,0,,CAR BE GAS, {\c&H0000E5FF&\fscx110\fscy110}HYBRID,{\r}
+Dialogue: 0,0:00:40.64,0:00:40.99,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OR{\r} FULLY ELECTRIC?
+Dialogue: 0,0:00:40.99,0:00:41.35,Legenda,,0,0,0,,OR {\c&H0000E5FF&\fscx110\fscy110}FULLY{\r} ELECTRIC?
+Dialogue: 0,0:00:41.35,0:00:41.70,Legenda,,0,0,0,,OR FULLY {\c&H0000E5FF&\fscx110\fscy110}ELECTRIC?{\r}
