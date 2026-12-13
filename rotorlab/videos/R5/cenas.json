@@ -1,58 +1,9 @@
 [
-  {
-    "cena": 1,
-    "inicio": 0.0,
-    "fim": 6.4,
-    "narracao": "Walk onto a new-car lot in America and pick a hundred cars. Only about six are fully electric.",
-    "visual": "Grade de 100 carrinhos de giz num pátio; 6 acendem em verde com raio. **6 IN 100**"
-  },
-  {
-    "cena": 2,
-    "inicio": 6.4,
-    "fim": 10.3,
-    "narracao": "A year earlier, it was more than ten. So what happened?",
-    "visual": "Grade volta: 10 verdes; seta voltando no tempo \"2025\". **10+**"
-  },
-  {
-    "cena": 3,
-    "inicio": 10.3,
-    "fim": 17.4,
-    "narracao": "In 2025, the federal tax credit of up to seventy-five hundred dollars ended. Buyers rushed in first, then sales dropped.",
-    "visual": "Etiqueta $7,500 se rasga; multidão de setas entra numa loja, depois gráfico de barras cai. **CREDIT ENDED**"
-  },
-  {
-    "cena": 4,
-    "inicio": 17.4,
-    "fim": 19.9,
-    "narracao": "Now they've leveled off around six percent.",
-    "visual": "Linha do gráfico fica plana em 6%. **~6%**"
-  },
-  {
-    "cena": 5,
-    "inicio": 19.9,
-    "fim": 26.7,
-    "narracao": "But here's the twist. The electric motor didn't lose. Hybrids hit a record: about one in six new cars.",
-    "visual": "Grade se pinta: 16 carros em azul (híbridos). **1 IN 6 HYBRID**"
-  },
-  {
-    "cena": 6,
-    "inicio": 26.7,
-    "fim": 32.8,
-    "narracao": "A hybrid pairs a gas engine with an electric motor and a small battery. No plug needed.",
-    "visual": "Corte do carro: motor a gasolina + motor elétrico + bateria pequena; tomada riscada. **NO PLUG**"
-  },
-  {
-    "cena": 7,
-    "inicio": 32.8,
-    "fim": 37.8,
-    "narracao": "Count every new car with an electric motor, and it's nearly one in four.",
-    "visual": "Verdes + azuis + roxos (plug-in) somam ~1 em 4 na grade. **NEARLY 1 IN 4**"
-  },
-  {
-    "cena": 8,
-    "inicio": 37.8,
-    "fim": 41.7,
-    "narracao": "So, would your next car be gas, hybrid, or fully electric?",
-    "visual": "Três ícones: bomba, híbrido, raio; ponto de interrogação."
-  }
+ {
+  "cena": 1,
+  "inicio": 0,
+  "fim": 42.68,
+  "narracao": "Walk onto a new-car lot in America and pick a hundred cars. Only about six are fully electric. A year earlier, it was more than ten. So what happened? In 2025, the federal tax credit of up to seventy-five hundred dollars ended. Buyers rushed in first, then sales dropped. Now they've leveled off around six percent. But here's the twist. The electric motor didn't lose. Hybrids hit a record: about one in six new cars. A hybrid pairs a gas engine with an electric motor and a small battery. No plug needed. Count every new car with an electric motor, and it's nearly one in four. So, would your next car be gas, hybrid, or fully electric?",
+  "visual": "cena única, ver roteiro.md"
+ }
 ]
