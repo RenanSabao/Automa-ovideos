@@ -1,0 +1,58 @@
+[
+  {
+    "cena": 1,
+    "inicio": 0.0,
+    "fim": 9.6,
+    "narracao": "Park a hybrid next to an electric car. Both have an electric motor. Many can even creep through a parking lot without burning a drop of gas.",
+    "visual": "Dois carros de giz lado a lado (rótulos HYBRID / EV); ambos andam devagar com raio no motor; bomba de gasolina com \"0\". **BOTH HAVE A MOTOR**"
+  },
+  {
+    "cena": 2,
+    "inicio": 9.6,
+    "fim": 11.0,
+    "narracao": "So what's actually different?",
+    "visual": "Interrogação entre os dois carros."
+  },
+  {
+    "cena": 3,
+    "inicio": 11.0,
+    "fim": 18.5,
+    "narracao": "Look for the plug. The hybrid doesn't have one. Its battery is tiny, about one kilowatt-hour. Think of a water bottle.",
+    "visual": "Tomada riscada no híbrido; corte mostra bateria pequena; garrafinha d'água. **NO PLUG · ~1 kWh**"
+  },
+  {
+    "cena": 4,
+    "inicio": 18.5,
+    "fim": 27.1,
+    "narracao": "The electric car's battery is about sixty to a hundred kilowatt-hours. That's a bathtub. And there's no engine and no gas tank at all.",
+    "visual": "Bateria enorme cobrindo o piso do EV; banheira cheia; motor a gasolina e tanque riscados. **60–100 kWh**"
+  },
+  {
+    "cena": 5,
+    "inicio": 27.1,
+    "fim": 40.0,
+    "narracao": "So where does the hybrid get its energy? Gasoline. The engine does most of the work, and the motor helps at low speeds and when you speed up, where a gas engine wastes the most fuel.",
+    "visual": "Bomba de gasolina → motor a combustão grande; motor elétrico pequeno empurrando junto; velocímetro baixo e seta de aceleração. **GAS DOES THE WORK**"
+  },
+  {
+    "cena": 6,
+    "inicio": 40.0,
+    "fim": 48.2,
+    "narracao": "Here's the trick they share. Hit the brakes, and the motor works as a generator, turning speed back into electricity. That's regenerative braking.",
+    "visual": "Pé no freio; setas de energia voltando das rodas para a bateria nos dois carros. **REGENERATIVE BRAKING**"
+  },
+  {
+    "cena": 7,
+    "inicio": 48.2,
+    "fim": 57.8,
+    "narracao": "And a plug-in hybrid? It's in the middle: a bigger battery you charge at home, usually good for twenty to forty miles, then the engine takes over.",
+    "visual": "Terceiro carro entre os dois, com tomada e bateria média; trecho de estrada \"20–40 mi\" e depois chama do motor. **PLUG-IN HYBRID**"
+  },
+  {
+    "cena": 8,
+    "inicio": 57.8,
+    "fim": 61.4,
+    "narracao": "Same motor, different energy. Which one would fit your driveway?",
+    "visual": "Os três carros numa garagem; interrogação."
+  }
+]
