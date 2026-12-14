@@ -3,3 +3,6 @@
 ## 14/12/2026 (Produtor agendado)
 - Roteiro "X vs Y" (híbrido vs 100% elétrico), ~173 palavras, revisado: sem nomes de pessoas, sem "qual é o melhor", sem conselho de compra. Revisor trocou "swimming pool" por "bathtub" (proporção garrafa/banheira mais perto dos 50–100× reais). Autonomia de EV (150–400 mi) removida para caber no tempo.
 - Narração Todd/eleven_v4: 56,6 s, 486,5 créditos (faixa 45–75 s). Resultado **sem words**: mp3 baixado e transcrito com `transcrever.py ... en`.
+- Animação em cena única (7 fases: dois carros com motor, híbrido sem tomada com bateria ~1 kWh e garrafinha, EV com bateria 60–100 kWh e banheira + motor/tanque riscados, gasolina faz o trabalho e motor ajuda em baixa velocidade, frenagem regenerativa nos dois, plug-in no meio com barra 20–40 milhas, fechamento com os três) + 4 reações (confuso, mente explodiu, carregando, entendeu).
+- "hundred" saiu como "100" na transcrição: reação "mente explodiu" presa por tempo (20,75 s). `extras.js` enxugado (só `seda` e `cueW`) porque o do R5 redeclarava `vis`.
+- Vídeo pronto: saida/R6_final.mp4 (1080x1920, 56,6 s). Não vai pro git; refazer com `filmar_cena.py` + `legendas_alinhadas.py` + `montar_video.py`.
