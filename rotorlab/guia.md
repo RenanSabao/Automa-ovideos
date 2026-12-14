@@ -21,13 +21,14 @@
 2. **Factories of the future:** robôs humanoides, braços robóticos, "lights-out factories", reshoring com automação. Sem alarmismo sobre empregos.
 3. **EVs in America:** mercado depois do fim do crédito federal, híbrido vs elétrico, recarga, mitos.
 
-## Assuntos em alta nos EUA (pesquisa de 07/12/2026)
+## Assuntos em alta nos EUA (pesquisa de 14/12/2026)
 
-- **Vendas de elétricos depois do fim do crédito de US$ 7.500 (set/2025):** caíram e estabilizaram em ~5–6% das vendas de carros novos; híbridos crescendo forte.
-- **Robôs humanoides nas fábricas:** Tesla começou a produção inicial do Optimus em out/2026 na antiga linha do Model S/X; pilotos reais na BMW (Carolina do Sul) e na Alemanha, em tarefas simples.
-- **Baterias de estado sólido:** semissólidas já em carros na China; nenhum elétrico 100% estado sólido à venda; montadoras testando em 2026–2027.
-- **Robotáxis:** Waymo em serviço em várias cidades americanas.
-- **Reshoring e automação:** fábricas voltando aos EUA dependem de automação; "dark factories" de verdade ainda são raras no país.
+- **Vendas de elétricos:** ~106 mil EVs nos EUA em nov/2026, +27% sobre nov/2025 (BEV +42%, plug-in híbridos −19%), mas a comparação é com o tombo logo depois do fim do crédito de US$ 7.500 (set/2025). No acumulado jan–nov/2026, 100% elétricos são 6,3% das vendas (8,0% em 2025) e híbridos 15,8% (Electrek 09/12/2026; NADA via Beinsure 04/12/2026). No mundo, nov/2026 foi o melhor mês do ano (2,26 milhões).
+- **Robotáxis:** em 08/12/2026 a Waymo ampliou em ~240 milhas quadradas (+61%) as áreas de Miami, Orlando, Tampa, Dallas e Houston; ~15 metrópoles no total (medição de terceiros: Robotaxi Tracker). Contas para adolescentes ampliadas (fonte fraca, confirmar).
+- **Inverno:** autonomia de elétrico no frio e bomba de calor são dúvidas típicas de dezembro.
+- **Robôs humanoides nas fábricas:** Optimus em produção inicial desde out/2026; pilotos em tarefas simples (BMW na Carolina do Sul e na Alemanha; Schaeffler previa começar na Alemanha entre dez/2026 e jun/2027).
+- **Baterias de estado sólido:** produção piloto de células 100% estado sólido na China desde out/2026; montadoras miram 2027–2028; nada 100% estado sólido à venda nos EUA (GoAuto 01/12/2026).
+- **Reshoring e automação:** fábricas voltando aos EUA dependem de automação; "dark factories" ainda raras no país.
 
 O Pesquisador atualiza esta seção toda semana.
 
