@@ -1,0 +1,17 @@
+Cut open the battery cell of an electric car. Don't try this at home. Inside, you'll find thin layers, all soaked in liquid.
+
+That liquid is the electrolyte: the road lithium ions travel on, between the two sides of the battery, every time you charge or drive.
+
+But it has two problems. It's flammable. And it forces the battery to use a bulky anode made of graphite.
+
+Now swap that liquid for a thin solid layer, like a sheet of ceramic. That's a solid-state battery.
+
+Here's what changes. No flammable liquid, so a lower fire risk. And the solid lets engineers swap the graphite for a thin layer of lithium metal, which can hold about ten times more charge for its weight.
+
+On paper, that could mean around forty percent more energy for the same weight. So why isn't it in your car yet?
+
+Solids are stubborn. Keeping the layers in tight contact is hard, cracks form, and tiny lithium spikes, called dendrites, can grow right through.
+
+So today, some cars in China use semi-solid cells that still keep a little liquid. Fully solid cells started pilot production in China in 2026, and carmakers are aiming for test cars around 2027.
+
+Would you wait for one?

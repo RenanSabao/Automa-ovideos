@@ -1,0 +1,219 @@
+1
+00:00:00,000 --> 00:00:01,426
+Cut open the battery
+
+2
+00:00:01,426 --> 00:00:02,852
+cell of an electric
+
+3
+00:00:02,852 --> 00:00:04,278
+car. Don't try this
+
+4
+00:00:04,278 --> 00:00:05,704
+at home. Inside, you'll
+
+5
+00:00:05,704 --> 00:00:07,130
+find thin layers, all
+
+6
+00:00:07,130 --> 00:00:08,200
+soaked in liquid.
+
+7
+00:00:08,200 --> 00:00:09,633
+That liquid is the
+
+8
+00:00:09,633 --> 00:00:11,067
+electrolyte: the road lithium
+
+9
+00:00:11,067 --> 00:00:12,500
+ions travel on, between
+
+10
+00:00:12,500 --> 00:00:13,933
+the two sides of
+
+11
+00:00:13,933 --> 00:00:15,367
+the battery, every time
+
+12
+00:00:15,367 --> 00:00:16,800
+you charge or drive.
+
+13
+00:00:16,800 --> 00:00:18,220
+But it has two
+
+14
+00:00:18,220 --> 00:00:19,640
+problems. It's flammable. And
+
+15
+00:00:19,640 --> 00:00:21,060
+it forces the battery
+
+16
+00:00:21,060 --> 00:00:22,480
+to use a bulky
+
+17
+00:00:22,480 --> 00:00:23,900
+anode made of graphite.
+
+18
+00:00:23,900 --> 00:00:25,322
+Now swap that liquid
+
+19
+00:00:25,322 --> 00:00:26,744
+for a thin solid
+
+20
+00:00:26,744 --> 00:00:28,167
+layer, like a sheet
+
+21
+00:00:28,167 --> 00:00:29,589
+of ceramic. That's a
+
+22
+00:00:29,589 --> 00:00:30,300
+solid-state battery.
+
+23
+00:00:30,300 --> 00:00:31,727
+Here's what changes. No
+
+24
+00:00:31,727 --> 00:00:33,154
+flammable liquid, so a
+
+25
+00:00:33,154 --> 00:00:34,581
+lower fire risk. And
+
+26
+00:00:34,581 --> 00:00:36,008
+the solid lets engineers
+
+27
+00:00:36,008 --> 00:00:37,435
+swap the graphite for
+
+28
+00:00:37,435 --> 00:00:38,862
+a thin layer of
+
+29
+00:00:38,862 --> 00:00:40,289
+lithium metal, which can
+
+30
+00:00:40,289 --> 00:00:41,716
+hold about ten times
+
+31
+00:00:41,716 --> 00:00:43,143
+more charge for its
+
+32
+00:00:43,143 --> 00:00:43,500
+weight.
+
+33
+00:00:43,500 --> 00:00:44,936
+On paper, that could
+
+34
+00:00:44,936 --> 00:00:46,373
+mean around forty percent
+
+35
+00:00:46,373 --> 00:00:47,809
+more energy for the
+
+36
+00:00:47,809 --> 00:00:49,245
+same weight. So why
+
+37
+00:00:49,245 --> 00:00:50,682
+isn't it in your
+
+38
+00:00:50,682 --> 00:00:51,400
+car yet?
+
+39
+00:00:51,400 --> 00:00:52,826
+Solids are stubborn. Keeping
+
+40
+00:00:52,826 --> 00:00:54,252
+the layers in tight
+
+41
+00:00:54,252 --> 00:00:55,678
+contact is hard, cracks
+
+42
+00:00:55,678 --> 00:00:57,104
+form, and tiny lithium
+
+43
+00:00:57,104 --> 00:00:58,530
+spikes, called dendrites, can
+
+44
+00:00:58,530 --> 00:00:59,600
+grow right through.
+
+45
+00:00:59,600 --> 00:01:01,024
+So today, some cars
+
+46
+00:01:01,024 --> 00:01:02,447
+in China use semi-solid
+
+47
+00:01:02,447 --> 00:01:03,871
+cells that still keep
+
+48
+00:01:03,871 --> 00:01:05,294
+a little liquid. Fully
+
+49
+00:01:05,294 --> 00:01:06,718
+solid cells started pilot
+
+50
+00:01:06,718 --> 00:01:08,141
+production in China in
+
+51
+00:01:08,141 --> 00:01:09,565
+2026, and carmakers are
+
+52
+00:01:09,565 --> 00:01:10,988
+aiming for test cars
+
+53
+00:01:10,988 --> 00:01:11,700
+around 2027.
+
+54
+00:01:11,700 --> 00:01:13,140
+Would you wait for
+
+55
+00:01:13,140 --> 00:01:13,500
+one?
