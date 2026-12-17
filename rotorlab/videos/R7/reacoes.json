@@ -1,0 +1,6 @@
+[
+ {"reacao": "confuso", "arquivo": "confuso_02.gif", "palavra": "problems", "duracao": 1.2, "x": 800, "y": 255, "largura": 220},
+ {"reacao": "mente_explodiu", "arquivo": "mente_explodiu_01.gif", "palavra": "more", "ocorrencia": 2, "duracao": 1.3, "x": 60, "y": 260, "largura": 220},
+ {"reacao": "carregando", "arquivo": "carregando_01.gif", "palavra": "why", "duracao": 1.5, "x": 800, "y": 270, "largura": 220},
+ {"reacao": "preso", "arquivo": "preso_01.gif", "palavra": "stubborn", "duracao": 1.4, "x": 800, "y": 255, "largura": 220}
+]

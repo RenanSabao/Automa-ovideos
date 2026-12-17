@@ -10,209 +10,209 @@ Style: Legenda,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CUT{\r} OPEN THE BATTERY
-Dialogue: 0,0:00:00.36,0:00:00.71,Legenda,,0,0,0,,CUT {\c&H0000E5FF&\fscx110\fscy110}OPEN{\r} THE BATTERY
-Dialogue: 0,0:00:00.71,0:00:01.07,Legenda,,0,0,0,,CUT OPEN {\c&H0000E5FF&\fscx110\fscy110}THE{\r} BATTERY
-Dialogue: 0,0:00:01.07,0:00:01.43,Legenda,,0,0,0,,CUT OPEN THE {\c&H0000E5FF&\fscx110\fscy110}BATTERY{\r}
-Dialogue: 0,0:00:01.43,0:00:01.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CELL{\r} OF AN ELECTRIC
-Dialogue: 0,0:00:01.78,0:00:02.14,Legenda,,0,0,0,,CELL {\c&H0000E5FF&\fscx110\fscy110}OF{\r} AN ELECTRIC
-Dialogue: 0,0:00:02.14,0:00:02.50,Legenda,,0,0,0,,CELL OF {\c&H0000E5FF&\fscx110\fscy110}AN{\r} ELECTRIC
-Dialogue: 0,0:00:02.50,0:00:02.85,Legenda,,0,0,0,,CELL OF AN {\c&H0000E5FF&\fscx110\fscy110}ELECTRIC{\r}
-Dialogue: 0,0:00:02.85,0:00:03.21,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CAR.{\r} DON'T TRY THIS
-Dialogue: 0,0:00:03.21,0:00:03.57,Legenda,,0,0,0,,CAR. {\c&H0000E5FF&\fscx110\fscy110}DON'T{\r} TRY THIS
-Dialogue: 0,0:00:03.57,0:00:03.92,Legenda,,0,0,0,,CAR. DON'T {\c&H0000E5FF&\fscx110\fscy110}TRY{\r} THIS
-Dialogue: 0,0:00:03.92,0:00:04.28,Legenda,,0,0,0,,CAR. DON'T TRY {\c&H0000E5FF&\fscx110\fscy110}THIS{\r}
-Dialogue: 0,0:00:04.28,0:00:04.63,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AT{\r} HOME. INSIDE, YOU'LL
-Dialogue: 0,0:00:04.63,0:00:04.99,Legenda,,0,0,0,,AT {\c&H0000E5FF&\fscx110\fscy110}HOME.{\r} INSIDE, YOU'LL
-Dialogue: 0,0:00:04.99,0:00:05.35,Legenda,,0,0,0,,AT HOME. {\c&H0000E5FF&\fscx110\fscy110}INSIDE,{\r} YOU'LL
-Dialogue: 0,0:00:05.35,0:00:05.70,Legenda,,0,0,0,,AT HOME. INSIDE, {\c&H0000E5FF&\fscx110\fscy110}YOU'LL{\r}
-Dialogue: 0,0:00:05.70,0:00:06.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FIND{\r} THIN LAYERS, ALL
-Dialogue: 0,0:00:06.06,0:00:06.42,Legenda,,0,0,0,,FIND {\c&H0000E5FF&\fscx110\fscy110}THIN{\r} LAYERS, ALL
-Dialogue: 0,0:00:06.42,0:00:06.77,Legenda,,0,0,0,,FIND THIN {\c&H0000E5FF&\fscx110\fscy110}LAYERS,{\r} ALL
-Dialogue: 0,0:00:06.77,0:00:07.13,Legenda,,0,0,0,,FIND THIN LAYERS, {\c&H0000E5FF&\fscx110\fscy110}ALL{\r}
-Dialogue: 0,0:00:07.13,0:00:07.49,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SOAKED{\r} IN LIQUID.
-Dialogue: 0,0:00:07.49,0:00:07.84,Legenda,,0,0,0,,SOAKED {\c&H0000E5FF&\fscx110\fscy110}IN{\r} LIQUID.
-Dialogue: 0,0:00:07.84,0:00:08.20,Legenda,,0,0,0,,SOAKED IN {\c&H0000E5FF&\fscx110\fscy110}LIQUID.{\r}
-Dialogue: 0,0:00:08.20,0:00:08.56,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAT{\r} LIQUID IS THE
-Dialogue: 0,0:00:08.56,0:00:08.92,Legenda,,0,0,0,,THAT {\c&H0000E5FF&\fscx110\fscy110}LIQUID{\r} IS THE
-Dialogue: 0,0:00:08.92,0:00:09.27,Legenda,,0,0,0,,THAT LIQUID {\c&H0000E5FF&\fscx110\fscy110}IS{\r} THE
-Dialogue: 0,0:00:09.27,0:00:09.63,Legenda,,0,0,0,,THAT LIQUID IS {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
-Dialogue: 0,0:00:09.63,0:00:09.99,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ELECTROLYTE:{\r} THE ROAD LITHIUM
-Dialogue: 0,0:00:09.99,0:00:10.35,Legenda,,0,0,0,,ELECTROLYTE: {\c&H0000E5FF&\fscx110\fscy110}THE{\r} ROAD LITHIUM
-Dialogue: 0,0:00:10.35,0:00:10.71,Legenda,,0,0,0,,ELECTROLYTE: THE {\c&H0000E5FF&\fscx110\fscy110}ROAD{\r} LITHIUM
-Dialogue: 0,0:00:10.71,0:00:11.07,Legenda,,0,0,0,,ELECTROLYTE: THE ROAD {\c&H0000E5FF&\fscx110\fscy110}LITHIUM{\r}
-Dialogue: 0,0:00:11.07,0:00:11.42,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IONS{\r} TRAVEL ON, BETWEEN
-Dialogue: 0,0:00:11.42,0:00:11.78,Legenda,,0,0,0,,IONS {\c&H0000E5FF&\fscx110\fscy110}TRAVEL{\r} ON, BETWEEN
-Dialogue: 0,0:00:11.78,0:00:12.14,Legenda,,0,0,0,,IONS TRAVEL {\c&H0000E5FF&\fscx110\fscy110}ON,{\r} BETWEEN
-Dialogue: 0,0:00:12.14,0:00:12.50,Legenda,,0,0,0,,IONS TRAVEL ON, {\c&H0000E5FF&\fscx110\fscy110}BETWEEN{\r}
-Dialogue: 0,0:00:12.50,0:00:12.86,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} TWO SIDES OF
-Dialogue: 0,0:00:12.86,0:00:13.22,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}TWO{\r} SIDES OF
-Dialogue: 0,0:00:13.22,0:00:13.58,Legenda,,0,0,0,,THE TWO {\c&H0000E5FF&\fscx110\fscy110}SIDES{\r} OF
-Dialogue: 0,0:00:13.58,0:00:13.93,Legenda,,0,0,0,,THE TWO SIDES {\c&H0000E5FF&\fscx110\fscy110}OF{\r}
-Dialogue: 0,0:00:13.93,0:00:14.29,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} BATTERY, EVERY TIME
-Dialogue: 0,0:00:14.29,0:00:14.65,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}BATTERY,{\r} EVERY TIME
-Dialogue: 0,0:00:14.65,0:00:15.01,Legenda,,0,0,0,,THE BATTERY, {\c&H0000E5FF&\fscx110\fscy110}EVERY{\r} TIME
-Dialogue: 0,0:00:15.01,0:00:15.37,Legenda,,0,0,0,,THE BATTERY, EVERY {\c&H0000E5FF&\fscx110\fscy110}TIME{\r}
-Dialogue: 0,0:00:15.37,0:00:15.73,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}YOU{\r} CHARGE OR DRIVE.
-Dialogue: 0,0:00:15.73,0:00:16.08,Legenda,,0,0,0,,YOU {\c&H0000E5FF&\fscx110\fscy110}CHARGE{\r} OR DRIVE.
-Dialogue: 0,0:00:16.08,0:00:16.44,Legenda,,0,0,0,,YOU CHARGE {\c&H0000E5FF&\fscx110\fscy110}OR{\r} DRIVE.
-Dialogue: 0,0:00:16.44,0:00:16.80,Legenda,,0,0,0,,YOU CHARGE OR {\c&H0000E5FF&\fscx110\fscy110}DRIVE.{\r}
-Dialogue: 0,0:00:16.80,0:00:17.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BUT{\r} IT HAS TWO
-Dialogue: 0,0:00:17.16,0:00:17.51,Legenda,,0,0,0,,BUT {\c&H0000E5FF&\fscx110\fscy110}IT{\r} HAS TWO
-Dialogue: 0,0:00:17.51,0:00:17.87,Legenda,,0,0,0,,BUT IT {\c&H0000E5FF&\fscx110\fscy110}HAS{\r} TWO
-Dialogue: 0,0:00:17.87,0:00:18.22,Legenda,,0,0,0,,BUT IT HAS {\c&H0000E5FF&\fscx110\fscy110}TWO{\r}
-Dialogue: 0,0:00:18.22,0:00:18.58,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PROBLEMS.{\r} IT'S FLAMMABLE. AND
-Dialogue: 0,0:00:18.58,0:00:18.93,Legenda,,0,0,0,,PROBLEMS. {\c&H0000E5FF&\fscx110\fscy110}IT'S{\r} FLAMMABLE. AND
-Dialogue: 0,0:00:18.93,0:00:19.28,Legenda,,0,0,0,,PROBLEMS. IT'S {\c&H0000E5FF&\fscx110\fscy110}FLAMMABLE.{\r} AND
-Dialogue: 0,0:00:19.28,0:00:19.64,Legenda,,0,0,0,,PROBLEMS. IT'S FLAMMABLE. {\c&H0000E5FF&\fscx110\fscy110}AND{\r}
-Dialogue: 0,0:00:19.64,0:00:20.00,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IT{\r} FORCES THE BATTERY
-Dialogue: 0,0:00:20.00,0:00:20.35,Legenda,,0,0,0,,IT {\c&H0000E5FF&\fscx110\fscy110}FORCES{\r} THE BATTERY
-Dialogue: 0,0:00:20.35,0:00:20.70,Legenda,,0,0,0,,IT FORCES {\c&H0000E5FF&\fscx110\fscy110}THE{\r} BATTERY
-Dialogue: 0,0:00:20.70,0:00:21.06,Legenda,,0,0,0,,IT FORCES THE {\c&H0000E5FF&\fscx110\fscy110}BATTERY{\r}
-Dialogue: 0,0:00:21.06,0:00:21.42,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TO{\r} USE A BULKY
-Dialogue: 0,0:00:21.42,0:00:21.77,Legenda,,0,0,0,,TO {\c&H0000E5FF&\fscx110\fscy110}USE{\r} A BULKY
-Dialogue: 0,0:00:21.77,0:00:22.12,Legenda,,0,0,0,,TO USE {\c&H0000E5FF&\fscx110\fscy110}A{\r} BULKY
-Dialogue: 0,0:00:22.12,0:00:22.48,Legenda,,0,0,0,,TO USE A {\c&H0000E5FF&\fscx110\fscy110}BULKY{\r}
-Dialogue: 0,0:00:22.48,0:00:22.83,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ANODE{\r} MADE OF GRAPHITE.
-Dialogue: 0,0:00:22.83,0:00:23.19,Legenda,,0,0,0,,ANODE {\c&H0000E5FF&\fscx110\fscy110}MADE{\r} OF GRAPHITE.
-Dialogue: 0,0:00:23.19,0:00:23.54,Legenda,,0,0,0,,ANODE MADE {\c&H0000E5FF&\fscx110\fscy110}OF{\r} GRAPHITE.
-Dialogue: 0,0:00:23.54,0:00:23.90,Legenda,,0,0,0,,ANODE MADE OF {\c&H0000E5FF&\fscx110\fscy110}GRAPHITE.{\r}
-Dialogue: 0,0:00:23.90,0:00:24.26,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NOW{\r} SWAP THAT LIQUID
-Dialogue: 0,0:00:24.26,0:00:24.61,Legenda,,0,0,0,,NOW {\c&H0000E5FF&\fscx110\fscy110}SWAP{\r} THAT LIQUID
-Dialogue: 0,0:00:24.61,0:00:24.97,Legenda,,0,0,0,,NOW SWAP {\c&H0000E5FF&\fscx110\fscy110}THAT{\r} LIQUID
-Dialogue: 0,0:00:24.97,0:00:25.32,Legenda,,0,0,0,,NOW SWAP THAT {\c&H0000E5FF&\fscx110\fscy110}LIQUID{\r}
-Dialogue: 0,0:00:25.32,0:00:25.68,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FOR{\r} A THIN SOLID
-Dialogue: 0,0:00:25.68,0:00:26.03,Legenda,,0,0,0,,FOR {\c&H0000E5FF&\fscx110\fscy110}A{\r} THIN SOLID
-Dialogue: 0,0:00:26.03,0:00:26.39,Legenda,,0,0,0,,FOR A {\c&H0000E5FF&\fscx110\fscy110}THIN{\r} SOLID
-Dialogue: 0,0:00:26.39,0:00:26.74,Legenda,,0,0,0,,FOR A THIN {\c&H0000E5FF&\fscx110\fscy110}SOLID{\r}
-Dialogue: 0,0:00:26.74,0:00:27.10,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LAYER,{\r} LIKE A SHEET
-Dialogue: 0,0:00:27.10,0:00:27.46,Legenda,,0,0,0,,LAYER, {\c&H0000E5FF&\fscx110\fscy110}LIKE{\r} A SHEET
-Dialogue: 0,0:00:27.46,0:00:27.81,Legenda,,0,0,0,,LAYER, LIKE {\c&H0000E5FF&\fscx110\fscy110}A{\r} SHEET
-Dialogue: 0,0:00:27.81,0:00:28.17,Legenda,,0,0,0,,LAYER, LIKE A {\c&H0000E5FF&\fscx110\fscy110}SHEET{\r}
-Dialogue: 0,0:00:28.17,0:00:28.52,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OF{\r} CERAMIC. THAT'S A
-Dialogue: 0,0:00:28.52,0:00:28.88,Legenda,,0,0,0,,OF {\c&H0000E5FF&\fscx110\fscy110}CERAMIC.{\r} THAT'S A
-Dialogue: 0,0:00:28.88,0:00:29.23,Legenda,,0,0,0,,OF CERAMIC. {\c&H0000E5FF&\fscx110\fscy110}THAT'S{\r} A
-Dialogue: 0,0:00:29.23,0:00:29.59,Legenda,,0,0,0,,OF CERAMIC. THAT'S {\c&H0000E5FF&\fscx110\fscy110}A{\r}
-Dialogue: 0,0:00:29.59,0:00:29.94,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SOLID-STATE{\r} BATTERY.
-Dialogue: 0,0:00:29.94,0:00:30.30,Legenda,,0,0,0,,SOLID-STATE {\c&H0000E5FF&\fscx110\fscy110}BATTERY.{\r}
-Dialogue: 0,0:00:30.30,0:00:30.66,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HERE'S{\r} WHAT CHANGES. NO
-Dialogue: 0,0:00:30.66,0:00:31.01,Legenda,,0,0,0,,HERE'S {\c&H0000E5FF&\fscx110\fscy110}WHAT{\r} CHANGES. NO
-Dialogue: 0,0:00:31.01,0:00:31.37,Legenda,,0,0,0,,HERE'S WHAT {\c&H0000E5FF&\fscx110\fscy110}CHANGES.{\r} NO
-Dialogue: 0,0:00:31.37,0:00:31.73,Legenda,,0,0,0,,HERE'S WHAT CHANGES. {\c&H0000E5FF&\fscx110\fscy110}NO{\r}
-Dialogue: 0,0:00:31.73,0:00:32.08,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FLAMMABLE{\r} LIQUID, SO A
-Dialogue: 0,0:00:32.08,0:00:32.44,Legenda,,0,0,0,,FLAMMABLE {\c&H0000E5FF&\fscx110\fscy110}LIQUID,{\r} SO A
-Dialogue: 0,0:00:32.44,0:00:32.80,Legenda,,0,0,0,,FLAMMABLE LIQUID, {\c&H0000E5FF&\fscx110\fscy110}SO{\r} A
-Dialogue: 0,0:00:32.80,0:00:33.15,Legenda,,0,0,0,,FLAMMABLE LIQUID, SO {\c&H0000E5FF&\fscx110\fscy110}A{\r}
-Dialogue: 0,0:00:33.15,0:00:33.51,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LOWER{\r} FIRE RISK. AND
-Dialogue: 0,0:00:33.51,0:00:33.87,Legenda,,0,0,0,,LOWER {\c&H0000E5FF&\fscx110\fscy110}FIRE{\r} RISK. AND
-Dialogue: 0,0:00:33.87,0:00:34.22,Legenda,,0,0,0,,LOWER FIRE {\c&H0000E5FF&\fscx110\fscy110}RISK.{\r} AND
-Dialogue: 0,0:00:34.22,0:00:34.58,Legenda,,0,0,0,,LOWER FIRE RISK. {\c&H0000E5FF&\fscx110\fscy110}AND{\r}
-Dialogue: 0,0:00:34.58,0:00:34.94,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} SOLID LETS ENGINEERS
-Dialogue: 0,0:00:34.94,0:00:35.29,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}SOLID{\r} LETS ENGINEERS
-Dialogue: 0,0:00:35.29,0:00:35.65,Legenda,,0,0,0,,THE SOLID {\c&H0000E5FF&\fscx110\fscy110}LETS{\r} ENGINEERS
-Dialogue: 0,0:00:35.65,0:00:36.01,Legenda,,0,0,0,,THE SOLID LETS {\c&H0000E5FF&\fscx110\fscy110}ENGINEERS{\r}
-Dialogue: 0,0:00:36.01,0:00:36.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SWAP{\r} THE GRAPHITE FOR
-Dialogue: 0,0:00:36.36,0:00:36.72,Legenda,,0,0,0,,SWAP {\c&H0000E5FF&\fscx110\fscy110}THE{\r} GRAPHITE FOR
-Dialogue: 0,0:00:36.72,0:00:37.08,Legenda,,0,0,0,,SWAP THE {\c&H0000E5FF&\fscx110\fscy110}GRAPHITE{\r} FOR
-Dialogue: 0,0:00:37.08,0:00:37.44,Legenda,,0,0,0,,SWAP THE GRAPHITE {\c&H0000E5FF&\fscx110\fscy110}FOR{\r}
-Dialogue: 0,0:00:37.44,0:00:37.79,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} THIN LAYER OF
-Dialogue: 0,0:00:37.79,0:00:38.15,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}THIN{\r} LAYER OF
-Dialogue: 0,0:00:38.15,0:00:38.51,Legenda,,0,0,0,,A THIN {\c&H0000E5FF&\fscx110\fscy110}LAYER{\r} OF
-Dialogue: 0,0:00:38.51,0:00:38.86,Legenda,,0,0,0,,A THIN LAYER {\c&H0000E5FF&\fscx110\fscy110}OF{\r}
-Dialogue: 0,0:00:38.86,0:00:39.22,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LITHIUM{\r} METAL, WHICH CAN
-Dialogue: 0,0:00:39.22,0:00:39.58,Legenda,,0,0,0,,LITHIUM {\c&H0000E5FF&\fscx110\fscy110}METAL,{\r} WHICH CAN
-Dialogue: 0,0:00:39.58,0:00:39.93,Legenda,,0,0,0,,LITHIUM METAL, {\c&H0000E5FF&\fscx110\fscy110}WHICH{\r} CAN
-Dialogue: 0,0:00:39.93,0:00:40.29,Legenda,,0,0,0,,LITHIUM METAL, WHICH {\c&H0000E5FF&\fscx110\fscy110}CAN{\r}
-Dialogue: 0,0:00:40.29,0:00:40.65,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HOLD{\r} ABOUT TEN TIMES
-Dialogue: 0,0:00:40.65,0:00:41.00,Legenda,,0,0,0,,HOLD {\c&H0000E5FF&\fscx110\fscy110}ABOUT{\r} TEN TIMES
-Dialogue: 0,0:00:41.00,0:00:41.36,Legenda,,0,0,0,,HOLD ABOUT {\c&H0000E5FF&\fscx110\fscy110}TEN{\r} TIMES
-Dialogue: 0,0:00:41.36,0:00:41.72,Legenda,,0,0,0,,HOLD ABOUT TEN {\c&H0000E5FF&\fscx110\fscy110}TIMES{\r}
-Dialogue: 0,0:00:41.72,0:00:42.07,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MORE{\r} CHARGE FOR ITS
-Dialogue: 0,0:00:42.07,0:00:42.43,Legenda,,0,0,0,,MORE {\c&H0000E5FF&\fscx110\fscy110}CHARGE{\r} FOR ITS
-Dialogue: 0,0:00:42.43,0:00:42.79,Legenda,,0,0,0,,MORE CHARGE {\c&H0000E5FF&\fscx110\fscy110}FOR{\r} ITS
-Dialogue: 0,0:00:42.79,0:00:43.14,Legenda,,0,0,0,,MORE CHARGE FOR {\c&H0000E5FF&\fscx110\fscy110}ITS{\r}
-Dialogue: 0,0:00:43.14,0:00:43.50,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WEIGHT.{\r}
-Dialogue: 0,0:00:43.50,0:00:43.86,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ON{\r} PAPER, THAT COULD
-Dialogue: 0,0:00:43.86,0:00:44.22,Legenda,,0,0,0,,ON {\c&H0000E5FF&\fscx110\fscy110}PAPER,{\r} THAT COULD
-Dialogue: 0,0:00:44.22,0:00:44.58,Legenda,,0,0,0,,ON PAPER, {\c&H0000E5FF&\fscx110\fscy110}THAT{\r} COULD
-Dialogue: 0,0:00:44.58,0:00:44.94,Legenda,,0,0,0,,ON PAPER, THAT {\c&H0000E5FF&\fscx110\fscy110}COULD{\r}
-Dialogue: 0,0:00:44.94,0:00:45.30,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MEAN{\r} AROUND FORTY PERCENT
-Dialogue: 0,0:00:45.30,0:00:45.65,Legenda,,0,0,0,,MEAN {\c&H0000E5FF&\fscx110\fscy110}AROUND{\r} FORTY PERCENT
-Dialogue: 0,0:00:45.65,0:00:46.01,Legenda,,0,0,0,,MEAN AROUND {\c&H0000E5FF&\fscx110\fscy110}FORTY{\r} PERCENT
-Dialogue: 0,0:00:46.01,0:00:46.37,Legenda,,0,0,0,,MEAN AROUND FORTY {\c&H0000E5FF&\fscx110\fscy110}PERCENT{\r}
-Dialogue: 0,0:00:46.37,0:00:46.73,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MORE{\r} ENERGY FOR THE
-Dialogue: 0,0:00:46.73,0:00:47.09,Legenda,,0,0,0,,MORE {\c&H0000E5FF&\fscx110\fscy110}ENERGY{\r} FOR THE
-Dialogue: 0,0:00:47.09,0:00:47.45,Legenda,,0,0,0,,MORE ENERGY {\c&H0000E5FF&\fscx110\fscy110}FOR{\r} THE
-Dialogue: 0,0:00:47.45,0:00:47.81,Legenda,,0,0,0,,MORE ENERGY FOR {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
-Dialogue: 0,0:00:47.81,0:00:48.17,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SAME{\r} WEIGHT. SO WHY
-Dialogue: 0,0:00:48.17,0:00:48.53,Legenda,,0,0,0,,SAME {\c&H0000E5FF&\fscx110\fscy110}WEIGHT.{\r} SO WHY
-Dialogue: 0,0:00:48.53,0:00:48.89,Legenda,,0,0,0,,SAME WEIGHT. {\c&H0000E5FF&\fscx110\fscy110}SO{\r} WHY
-Dialogue: 0,0:00:48.89,0:00:49.25,Legenda,,0,0,0,,SAME WEIGHT. SO {\c&H0000E5FF&\fscx110\fscy110}WHY{\r}
-Dialogue: 0,0:00:49.25,0:00:49.60,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ISN'T{\r} IT IN YOUR
-Dialogue: 0,0:00:49.60,0:00:49.96,Legenda,,0,0,0,,ISN'T {\c&H0000E5FF&\fscx110\fscy110}IT{\r} IN YOUR
-Dialogue: 0,0:00:49.96,0:00:50.32,Legenda,,0,0,0,,ISN'T IT {\c&H0000E5FF&\fscx110\fscy110}IN{\r} YOUR
-Dialogue: 0,0:00:50.32,0:00:50.68,Legenda,,0,0,0,,ISN'T IT IN {\c&H0000E5FF&\fscx110\fscy110}YOUR{\r}
-Dialogue: 0,0:00:50.68,0:00:51.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CAR{\r} YET?
-Dialogue: 0,0:00:51.04,0:00:51.40,Legenda,,0,0,0,,CAR {\c&H0000E5FF&\fscx110\fscy110}YET?{\r}
-Dialogue: 0,0:00:51.40,0:00:51.76,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SOLIDS{\r} ARE STUBBORN. KEEPING
-Dialogue: 0,0:00:51.76,0:00:52.11,Legenda,,0,0,0,,SOLIDS {\c&H0000E5FF&\fscx110\fscy110}ARE{\r} STUBBORN. KEEPING
-Dialogue: 0,0:00:52.11,0:00:52.47,Legenda,,0,0,0,,SOLIDS ARE {\c&H0000E5FF&\fscx110\fscy110}STUBBORN.{\r} KEEPING
-Dialogue: 0,0:00:52.47,0:00:52.83,Legenda,,0,0,0,,SOLIDS ARE STUBBORN. {\c&H0000E5FF&\fscx110\fscy110}KEEPING{\r}
-Dialogue: 0,0:00:52.83,0:00:53.18,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} LAYERS IN TIGHT
-Dialogue: 0,0:00:53.18,0:00:53.54,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}LAYERS{\r} IN TIGHT
-Dialogue: 0,0:00:53.54,0:00:53.90,Legenda,,0,0,0,,THE LAYERS {\c&H0000E5FF&\fscx110\fscy110}IN{\r} TIGHT
-Dialogue: 0,0:00:53.90,0:00:54.25,Legenda,,0,0,0,,THE LAYERS IN {\c&H0000E5FF&\fscx110\fscy110}TIGHT{\r}
-Dialogue: 0,0:00:54.25,0:00:54.61,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CONTACT{\r} IS HARD, CRACKS
-Dialogue: 0,0:00:54.61,0:00:54.97,Legenda,,0,0,0,,CONTACT {\c&H0000E5FF&\fscx110\fscy110}IS{\r} HARD, CRACKS
-Dialogue: 0,0:00:54.97,0:00:55.32,Legenda,,0,0,0,,CONTACT IS {\c&H0000E5FF&\fscx110\fscy110}HARD,{\r} CRACKS
-Dialogue: 0,0:00:55.32,0:00:55.68,Legenda,,0,0,0,,CONTACT IS HARD, {\c&H0000E5FF&\fscx110\fscy110}CRACKS{\r}
-Dialogue: 0,0:00:55.68,0:00:56.03,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FORM,{\r} AND TINY LITHIUM
-Dialogue: 0,0:00:56.03,0:00:56.39,Legenda,,0,0,0,,FORM, {\c&H0000E5FF&\fscx110\fscy110}AND{\r} TINY LITHIUM
-Dialogue: 0,0:00:56.39,0:00:56.75,Legenda,,0,0,0,,FORM, AND {\c&H0000E5FF&\fscx110\fscy110}TINY{\r} LITHIUM
-Dialogue: 0,0:00:56.75,0:00:57.10,Legenda,,0,0,0,,FORM, AND TINY {\c&H0000E5FF&\fscx110\fscy110}LITHIUM{\r}
-Dialogue: 0,0:00:57.10,0:00:57.46,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SPIKES,{\r} CALLED DENDRITES, CAN
-Dialogue: 0,0:00:57.46,0:00:57.82,Legenda,,0,0,0,,SPIKES, {\c&H0000E5FF&\fscx110\fscy110}CALLED{\r} DENDRITES, CAN
-Dialogue: 0,0:00:57.82,0:00:58.17,Legenda,,0,0,0,,SPIKES, CALLED {\c&H0000E5FF&\fscx110\fscy110}DENDRITES,{\r} CAN
-Dialogue: 0,0:00:58.17,0:00:58.53,Legenda,,0,0,0,,SPIKES, CALLED DENDRITES, {\c&H0000E5FF&\fscx110\fscy110}CAN{\r}
-Dialogue: 0,0:00:58.53,0:00:58.89,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}GROW{\r} RIGHT THROUGH.
-Dialogue: 0,0:00:58.89,0:00:59.24,Legenda,,0,0,0,,GROW {\c&H0000E5FF&\fscx110\fscy110}RIGHT{\r} THROUGH.
-Dialogue: 0,0:00:59.24,0:00:59.60,Legenda,,0,0,0,,GROW RIGHT {\c&H0000E5FF&\fscx110\fscy110}THROUGH.{\r}
-Dialogue: 0,0:00:59.60,0:00:59.96,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO{\r} TODAY, SOME CARS
-Dialogue: 0,0:00:59.96,0:01:00.31,Legenda,,0,0,0,,SO {\c&H0000E5FF&\fscx110\fscy110}TODAY,{\r} SOME CARS
-Dialogue: 0,0:01:00.31,0:01:00.67,Legenda,,0,0,0,,SO TODAY, {\c&H0000E5FF&\fscx110\fscy110}SOME{\r} CARS
-Dialogue: 0,0:01:00.67,0:01:01.02,Legenda,,0,0,0,,SO TODAY, SOME {\c&H0000E5FF&\fscx110\fscy110}CARS{\r}
-Dialogue: 0,0:01:01.02,0:01:01.38,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} CHINA USE SEMI-SOLID
-Dialogue: 0,0:01:01.38,0:01:01.74,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}CHINA{\r} USE SEMI-SOLID
-Dialogue: 0,0:01:01.74,0:01:02.09,Legenda,,0,0,0,,IN CHINA {\c&H0000E5FF&\fscx110\fscy110}USE{\r} SEMI-SOLID
-Dialogue: 0,0:01:02.09,0:01:02.45,Legenda,,0,0,0,,IN CHINA USE {\c&H0000E5FF&\fscx110\fscy110}SEMI-SOLID{\r}
-Dialogue: 0,0:01:02.45,0:01:02.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CELLS{\r} THAT STILL KEEP
-Dialogue: 0,0:01:02.80,0:01:03.16,Legenda,,0,0,0,,CELLS {\c&H0000E5FF&\fscx110\fscy110}THAT{\r} STILL KEEP
-Dialogue: 0,0:01:03.16,0:01:03.51,Legenda,,0,0,0,,CELLS THAT {\c&H0000E5FF&\fscx110\fscy110}STILL{\r} KEEP
-Dialogue: 0,0:01:03.51,0:01:03.87,Legenda,,0,0,0,,CELLS THAT STILL {\c&H0000E5FF&\fscx110\fscy110}KEEP{\r}
-Dialogue: 0,0:01:03.87,0:01:04.23,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} LITTLE LIQUID. FULLY
-Dialogue: 0,0:01:04.23,0:01:04.58,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}LITTLE{\r} LIQUID. FULLY
-Dialogue: 0,0:01:04.58,0:01:04.94,Legenda,,0,0,0,,A LITTLE {\c&H0000E5FF&\fscx110\fscy110}LIQUID.{\r} FULLY
-Dialogue: 0,0:01:04.94,0:01:05.29,Legenda,,0,0,0,,A LITTLE LIQUID. {\c&H0000E5FF&\fscx110\fscy110}FULLY{\r}
-Dialogue: 0,0:01:05.29,0:01:05.65,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SOLID{\r} CELLS STARTED PILOT
-Dialogue: 0,0:01:05.65,0:01:06.01,Legenda,,0,0,0,,SOLID {\c&H0000E5FF&\fscx110\fscy110}CELLS{\r} STARTED PILOT
-Dialogue: 0,0:01:06.01,0:01:06.36,Legenda,,0,0,0,,SOLID CELLS {\c&H0000E5FF&\fscx110\fscy110}STARTED{\r} PILOT
-Dialogue: 0,0:01:06.36,0:01:06.72,Legenda,,0,0,0,,SOLID CELLS STARTED {\c&H0000E5FF&\fscx110\fscy110}PILOT{\r}
-Dialogue: 0,0:01:06.72,0:01:07.07,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PRODUCTION{\r} IN CHINA IN
-Dialogue: 0,0:01:07.07,0:01:07.43,Legenda,,0,0,0,,PRODUCTION {\c&H0000E5FF&\fscx110\fscy110}IN{\r} CHINA IN
-Dialogue: 0,0:01:07.43,0:01:07.79,Legenda,,0,0,0,,PRODUCTION IN {\c&H0000E5FF&\fscx110\fscy110}CHINA{\r} IN
-Dialogue: 0,0:01:07.79,0:01:08.14,Legenda,,0,0,0,,PRODUCTION IN CHINA {\c&H0000E5FF&\fscx110\fscy110}IN{\r}
-Dialogue: 0,0:01:08.14,0:01:08.50,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}2026,{\r} AND CARMAKERS ARE
-Dialogue: 0,0:01:08.50,0:01:08.85,Legenda,,0,0,0,,2026, {\c&H0000E5FF&\fscx110\fscy110}AND{\r} CARMAKERS ARE
-Dialogue: 0,0:01:08.85,0:01:09.21,Legenda,,0,0,0,,2026, AND {\c&H0000E5FF&\fscx110\fscy110}CARMAKERS{\r} ARE
-Dialogue: 0,0:01:09.21,0:01:09.56,Legenda,,0,0,0,,2026, AND CARMAKERS {\c&H0000E5FF&\fscx110\fscy110}ARE{\r}
-Dialogue: 0,0:01:09.56,0:01:09.92,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AIMING{\r} FOR TEST CARS
-Dialogue: 0,0:01:09.92,0:01:10.28,Legenda,,0,0,0,,AIMING {\c&H0000E5FF&\fscx110\fscy110}FOR{\r} TEST CARS
-Dialogue: 0,0:01:10.28,0:01:10.63,Legenda,,0,0,0,,AIMING FOR {\c&H0000E5FF&\fscx110\fscy110}TEST{\r} CARS
-Dialogue: 0,0:01:10.63,0:01:10.99,Legenda,,0,0,0,,AIMING FOR TEST {\c&H0000E5FF&\fscx110\fscy110}CARS{\r}
-Dialogue: 0,0:01:10.99,0:01:11.34,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AROUND{\r} 2027.
-Dialogue: 0,0:01:11.34,0:01:11.70,Legenda,,0,0,0,,AROUND {\c&H0000E5FF&\fscx110\fscy110}2027.{\r}
-Dialogue: 0,0:01:11.70,0:01:12.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WOULD{\r} YOU WAIT FOR
-Dialogue: 0,0:01:12.06,0:01:12.42,Legenda,,0,0,0,,WOULD {\c&H0000E5FF&\fscx110\fscy110}YOU{\r} WAIT FOR
-Dialogue: 0,0:01:12.42,0:01:12.78,Legenda,,0,0,0,,WOULD YOU {\c&H0000E5FF&\fscx110\fscy110}WAIT{\r} FOR
-Dialogue: 0,0:01:12.78,0:01:13.14,Legenda,,0,0,0,,WOULD YOU WAIT {\c&H0000E5FF&\fscx110\fscy110}FOR{\r}
-Dialogue: 0,0:01:13.14,0:01:13.50,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ONE?{\r}
+Dialogue: 0,0:00:00.00,0:00:00.18,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CUT{\r} OPEN THE BATTERY
+Dialogue: 0,0:00:00.18,0:00:00.40,Legenda,,0,0,0,,CUT {\c&H0000E5FF&\fscx110\fscy110}OPEN{\r} THE BATTERY
+Dialogue: 0,0:00:00.40,0:00:00.52,Legenda,,0,0,0,,CUT OPEN {\c&H0000E5FF&\fscx110\fscy110}THE{\r} BATTERY
+Dialogue: 0,0:00:00.52,0:00:00.84,Legenda,,0,0,0,,CUT OPEN THE {\c&H0000E5FF&\fscx110\fscy110}BATTERY{\r}
+Dialogue: 0,0:00:00.84,0:00:01.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CELL{\r} OF AN ELECTRIC
+Dialogue: 0,0:00:01.16,0:00:01.32,Legenda,,0,0,0,,CELL {\c&H0000E5FF&\fscx110\fscy110}OF{\r} AN ELECTRIC
+Dialogue: 0,0:00:01.32,0:00:01.42,Legenda,,0,0,0,,CELL OF {\c&H0000E5FF&\fscx110\fscy110}AN{\r} ELECTRIC
+Dialogue: 0,0:00:01.42,0:00:01.68,Legenda,,0,0,0,,CELL OF AN {\c&H0000E5FF&\fscx110\fscy110}ELECTRIC{\r}
+Dialogue: 0,0:00:01.68,0:00:02.40,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CAR.{\r}
+Dialogue: 0,0:00:02.58,0:00:02.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DON'T{\r} TRY THIS AT
+Dialogue: 0,0:00:02.90,0:00:03.10,Legenda,,0,0,0,,DON'T {\c&H0000E5FF&\fscx110\fscy110}TRY{\r} THIS AT
+Dialogue: 0,0:00:03.10,0:00:03.28,Legenda,,0,0,0,,DON'T TRY {\c&H0000E5FF&\fscx110\fscy110}THIS{\r} AT
+Dialogue: 0,0:00:03.28,0:00:03.40,Legenda,,0,0,0,,DON'T TRY THIS {\c&H0000E5FF&\fscx110\fscy110}AT{\r}
+Dialogue: 0,0:00:03.40,0:00:03.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HOME.{\r}
+Dialogue: 0,0:00:04.18,0:00:04.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}INSIDE,{\r}
+Dialogue: 0,0:00:04.88,0:00:04.98,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}YOU'LL{\r} FIND THIN LAYERS,
+Dialogue: 0,0:00:04.98,0:00:05.16,Legenda,,0,0,0,,YOU'LL {\c&H0000E5FF&\fscx110\fscy110}FIND{\r} THIN LAYERS,
+Dialogue: 0,0:00:05.16,0:00:05.58,Legenda,,0,0,0,,YOU'LL FIND {\c&H0000E5FF&\fscx110\fscy110}THIN{\r} LAYERS,
+Dialogue: 0,0:00:05.58,0:00:06.28,Legenda,,0,0,0,,YOU'LL FIND THIN {\c&H0000E5FF&\fscx110\fscy110}LAYERS,{\r}
+Dialogue: 0,0:00:06.30,0:00:06.54,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ALL{\r} SOAKED IN LIQUID.
+Dialogue: 0,0:00:06.54,0:00:06.88,Legenda,,0,0,0,,ALL {\c&H0000E5FF&\fscx110\fscy110}SOAKED{\r} IN LIQUID.
+Dialogue: 0,0:00:06.88,0:00:07.16,Legenda,,0,0,0,,ALL SOAKED {\c&H0000E5FF&\fscx110\fscy110}IN{\r} LIQUID.
+Dialogue: 0,0:00:07.16,0:00:07.74,Legenda,,0,0,0,,ALL SOAKED IN {\c&H0000E5FF&\fscx110\fscy110}LIQUID.{\r}
+Dialogue: 0,0:00:08.06,0:00:08.24,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAT{\r} LIQUID IS THE
+Dialogue: 0,0:00:08.24,0:00:08.54,Legenda,,0,0,0,,THAT {\c&H0000E5FF&\fscx110\fscy110}LIQUID{\r} IS THE
+Dialogue: 0,0:00:08.54,0:00:08.84,Legenda,,0,0,0,,THAT LIQUID {\c&H0000E5FF&\fscx110\fscy110}IS{\r} THE
+Dialogue: 0,0:00:08.84,0:00:08.98,Legenda,,0,0,0,,THAT LIQUID IS {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:00:08.98,0:00:09.98,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ELECTROLYTE:{\r} THE ROAD LITHIUM
+Dialogue: 0,0:00:09.98,0:00:10.04,Legenda,,0,0,0,,ELECTROLYTE: {\c&H0000E5FF&\fscx110\fscy110}THE{\r} ROAD LITHIUM
+Dialogue: 0,0:00:10.04,0:00:10.28,Legenda,,0,0,0,,ELECTROLYTE: THE {\c&H0000E5FF&\fscx110\fscy110}ROAD{\r} LITHIUM
+Dialogue: 0,0:00:10.28,0:00:10.60,Legenda,,0,0,0,,ELECTROLYTE: THE ROAD {\c&H0000E5FF&\fscx110\fscy110}LITHIUM{\r}
+Dialogue: 0,0:00:10.60,0:00:10.94,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IONS{\r} TRAVEL ON, BETWEEN
+Dialogue: 0,0:00:10.94,0:00:11.34,Legenda,,0,0,0,,IONS {\c&H0000E5FF&\fscx110\fscy110}TRAVEL{\r} ON, BETWEEN
+Dialogue: 0,0:00:11.34,0:00:11.64,Legenda,,0,0,0,,IONS TRAVEL {\c&H0000E5FF&\fscx110\fscy110}ON,{\r} BETWEEN
+Dialogue: 0,0:00:11.64,0:00:12.06,Legenda,,0,0,0,,IONS TRAVEL ON, {\c&H0000E5FF&\fscx110\fscy110}BETWEEN{\r}
+Dialogue: 0,0:00:12.06,0:00:12.28,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} TWO SIDES OF
+Dialogue: 0,0:00:12.28,0:00:12.48,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}TWO{\r} SIDES OF
+Dialogue: 0,0:00:12.48,0:00:12.72,Legenda,,0,0,0,,THE TWO {\c&H0000E5FF&\fscx110\fscy110}SIDES{\r} OF
+Dialogue: 0,0:00:12.72,0:00:12.86,Legenda,,0,0,0,,THE TWO SIDES {\c&H0000E5FF&\fscx110\fscy110}OF{\r}
+Dialogue: 0,0:00:12.86,0:00:12.96,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} BATTERY, EVERY TIME
+Dialogue: 0,0:00:12.96,0:00:13.34,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}BATTERY,{\r} EVERY TIME
+Dialogue: 0,0:00:13.34,0:00:13.82,Legenda,,0,0,0,,THE BATTERY, {\c&H0000E5FF&\fscx110\fscy110}EVERY{\r} TIME
+Dialogue: 0,0:00:13.82,0:00:14.10,Legenda,,0,0,0,,THE BATTERY, EVERY {\c&H0000E5FF&\fscx110\fscy110}TIME{\r}
+Dialogue: 0,0:00:14.10,0:00:14.24,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}YOU{\r} CHARGE OR DRIVE.
+Dialogue: 0,0:00:14.24,0:00:14.54,Legenda,,0,0,0,,YOU {\c&H0000E5FF&\fscx110\fscy110}CHARGE{\r} OR DRIVE.
+Dialogue: 0,0:00:14.54,0:00:14.76,Legenda,,0,0,0,,YOU CHARGE {\c&H0000E5FF&\fscx110\fscy110}OR{\r} DRIVE.
+Dialogue: 0,0:00:14.76,0:00:15.42,Legenda,,0,0,0,,YOU CHARGE OR {\c&H0000E5FF&\fscx110\fscy110}DRIVE.{\r}
+Dialogue: 0,0:00:15.52,0:00:15.74,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BUT{\r} IT HAS TWO
+Dialogue: 0,0:00:15.74,0:00:15.86,Legenda,,0,0,0,,BUT {\c&H0000E5FF&\fscx110\fscy110}IT{\r} HAS TWO
+Dialogue: 0,0:00:15.86,0:00:16.02,Legenda,,0,0,0,,BUT IT {\c&H0000E5FF&\fscx110\fscy110}HAS{\r} TWO
+Dialogue: 0,0:00:16.02,0:00:16.30,Legenda,,0,0,0,,BUT IT HAS {\c&H0000E5FF&\fscx110\fscy110}TWO{\r}
+Dialogue: 0,0:00:16.30,0:00:17.08,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PROBLEMS.{\r}
+Dialogue: 0,0:00:17.36,0:00:17.52,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IT'S{\r} FLAMMABLE.
+Dialogue: 0,0:00:17.52,0:00:18.34,Legenda,,0,0,0,,IT'S {\c&H0000E5FF&\fscx110\fscy110}FLAMMABLE.{\r}
+Dialogue: 0,0:00:18.46,0:00:18.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} IT FORCES THE
+Dialogue: 0,0:00:18.78,0:00:19.00,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}IT{\r} FORCES THE
+Dialogue: 0,0:00:19.00,0:00:19.34,Legenda,,0,0,0,,AND IT {\c&H0000E5FF&\fscx110\fscy110}FORCES{\r} THE
+Dialogue: 0,0:00:19.34,0:00:19.58,Legenda,,0,0,0,,AND IT FORCES {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:00:19.58,0:00:19.88,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BATTERY{\r} TO USE A
+Dialogue: 0,0:00:19.88,0:00:20.06,Legenda,,0,0,0,,BATTERY {\c&H0000E5FF&\fscx110\fscy110}TO{\r} USE A
+Dialogue: 0,0:00:20.06,0:00:20.24,Legenda,,0,0,0,,BATTERY TO {\c&H0000E5FF&\fscx110\fscy110}USE{\r} A
+Dialogue: 0,0:00:20.24,0:00:20.32,Legenda,,0,0,0,,BATTERY TO USE {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:20.32,0:00:20.66,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BULKY{\r} ANODE MADE OF
+Dialogue: 0,0:00:20.66,0:00:21.16,Legenda,,0,0,0,,BULKY {\c&H0000E5FF&\fscx110\fscy110}ANODE{\r} MADE OF
+Dialogue: 0,0:00:21.16,0:00:21.38,Legenda,,0,0,0,,BULKY ANODE {\c&H0000E5FF&\fscx110\fscy110}MADE{\r} OF
+Dialogue: 0,0:00:21.38,0:00:21.50,Legenda,,0,0,0,,BULKY ANODE MADE {\c&H0000E5FF&\fscx110\fscy110}OF{\r}
+Dialogue: 0,0:00:21.50,0:00:22.34,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}GRAPHITE.{\r}
+Dialogue: 0,0:00:22.58,0:00:22.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NOW{\r} SWAP THAT LIQUID
+Dialogue: 0,0:00:22.78,0:00:23.06,Legenda,,0,0,0,,NOW {\c&H0000E5FF&\fscx110\fscy110}SWAP{\r} THAT LIQUID
+Dialogue: 0,0:00:23.06,0:00:23.36,Legenda,,0,0,0,,NOW SWAP {\c&H0000E5FF&\fscx110\fscy110}THAT{\r} LIQUID
+Dialogue: 0,0:00:23.36,0:00:23.66,Legenda,,0,0,0,,NOW SWAP THAT {\c&H0000E5FF&\fscx110\fscy110}LIQUID{\r}
+Dialogue: 0,0:00:23.66,0:00:23.92,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FOR{\r} A THIN SOLID
+Dialogue: 0,0:00:23.92,0:00:24.10,Legenda,,0,0,0,,FOR {\c&H0000E5FF&\fscx110\fscy110}A{\r} THIN SOLID
+Dialogue: 0,0:00:24.10,0:00:24.34,Legenda,,0,0,0,,FOR A {\c&H0000E5FF&\fscx110\fscy110}THIN{\r} SOLID
+Dialogue: 0,0:00:24.34,0:00:24.80,Legenda,,0,0,0,,FOR A THIN {\c&H0000E5FF&\fscx110\fscy110}SOLID{\r}
+Dialogue: 0,0:00:24.80,0:00:25.34,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LAYER,{\r} LIKE A SHEET
+Dialogue: 0,0:00:25.34,0:00:25.50,Legenda,,0,0,0,,LAYER, {\c&H0000E5FF&\fscx110\fscy110}LIKE{\r} A SHEET
+Dialogue: 0,0:00:25.50,0:00:25.62,Legenda,,0,0,0,,LAYER, LIKE {\c&H0000E5FF&\fscx110\fscy110}A{\r} SHEET
+Dialogue: 0,0:00:25.62,0:00:25.78,Legenda,,0,0,0,,LAYER, LIKE A {\c&H0000E5FF&\fscx110\fscy110}SHEET{\r}
+Dialogue: 0,0:00:25.78,0:00:25.88,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OF{\r} CERAMIC.
+Dialogue: 0,0:00:25.88,0:00:26.54,Legenda,,0,0,0,,OF {\c&H0000E5FF&\fscx110\fscy110}CERAMIC.{\r}
+Dialogue: 0,0:00:26.76,0:00:27.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THAT'S{\r} A SOLID-STATE BATTERY.
+Dialogue: 0,0:00:27.16,0:00:27.30,Legenda,,0,0,0,,THAT'S {\c&H0000E5FF&\fscx110\fscy110}A{\r} SOLID-STATE BATTERY.
+Dialogue: 0,0:00:27.30,0:00:27.90,Legenda,,0,0,0,,THAT'S A {\c&H0000E5FF&\fscx110\fscy110}SOLID-STATE{\r} BATTERY.
+Dialogue: 0,0:00:27.90,0:00:28.26,Legenda,,0,0,0,,THAT'S A SOLID-STATE {\c&H0000E5FF&\fscx110\fscy110}BATTERY.{\r}
+Dialogue: 0,0:00:28.26,0:00:29.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HERE'S{\r} WHAT CHANGES.
+Dialogue: 0,0:00:29.04,0:00:29.16,Legenda,,0,0,0,,HERE'S {\c&H0000E5FF&\fscx110\fscy110}WHAT{\r} CHANGES.
+Dialogue: 0,0:00:29.16,0:00:29.78,Legenda,,0,0,0,,HERE'S WHAT {\c&H0000E5FF&\fscx110\fscy110}CHANGES.{\r}
+Dialogue: 0,0:00:30.02,0:00:30.30,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NO{\r} FLAMMABLE LIQUID, SO
+Dialogue: 0,0:00:30.30,0:00:30.72,Legenda,,0,0,0,,NO {\c&H0000E5FF&\fscx110\fscy110}FLAMMABLE{\r} LIQUID, SO
+Dialogue: 0,0:00:30.72,0:00:31.30,Legenda,,0,0,0,,NO FLAMMABLE {\c&H0000E5FF&\fscx110\fscy110}LIQUID,{\r} SO
+Dialogue: 0,0:00:31.30,0:00:31.52,Legenda,,0,0,0,,NO FLAMMABLE LIQUID, {\c&H0000E5FF&\fscx110\fscy110}SO{\r}
+Dialogue: 0,0:00:31.52,0:00:31.72,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} LOWER FIRE RISK.
+Dialogue: 0,0:00:31.72,0:00:31.88,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}LOWER{\r} FIRE RISK.
+Dialogue: 0,0:00:31.88,0:00:32.18,Legenda,,0,0,0,,A LOWER {\c&H0000E5FF&\fscx110\fscy110}FIRE{\r} RISK.
+Dialogue: 0,0:00:32.18,0:00:32.84,Legenda,,0,0,0,,A LOWER FIRE {\c&H0000E5FF&\fscx110\fscy110}RISK.{\r}
+Dialogue: 0,0:00:32.98,0:00:33.08,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} THE SOLID LETS
+Dialogue: 0,0:00:33.08,0:00:33.22,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}THE{\r} SOLID LETS
+Dialogue: 0,0:00:33.22,0:00:33.54,Legenda,,0,0,0,,AND THE {\c&H0000E5FF&\fscx110\fscy110}SOLID{\r} LETS
+Dialogue: 0,0:00:33.54,0:00:33.82,Legenda,,0,0,0,,AND THE SOLID {\c&H0000E5FF&\fscx110\fscy110}LETS{\r}
+Dialogue: 0,0:00:33.82,0:00:34.20,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ENGINEERS{\r} SWAP THE GRAPHITE
+Dialogue: 0,0:00:34.20,0:00:34.64,Legenda,,0,0,0,,ENGINEERS {\c&H0000E5FF&\fscx110\fscy110}SWAP{\r} THE GRAPHITE
+Dialogue: 0,0:00:34.64,0:00:34.86,Legenda,,0,0,0,,ENGINEERS SWAP {\c&H0000E5FF&\fscx110\fscy110}THE{\r} GRAPHITE
+Dialogue: 0,0:00:34.86,0:00:35.32,Legenda,,0,0,0,,ENGINEERS SWAP THE {\c&H0000E5FF&\fscx110\fscy110}GRAPHITE{\r}
+Dialogue: 0,0:00:35.32,0:00:35.52,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FOR{\r} A THIN LAYER
+Dialogue: 0,0:00:35.52,0:00:35.70,Legenda,,0,0,0,,FOR {\c&H0000E5FF&\fscx110\fscy110}A{\r} THIN LAYER
+Dialogue: 0,0:00:35.70,0:00:35.92,Legenda,,0,0,0,,FOR A {\c&H0000E5FF&\fscx110\fscy110}THIN{\r} LAYER
+Dialogue: 0,0:00:35.92,0:00:36.18,Legenda,,0,0,0,,FOR A THIN {\c&H0000E5FF&\fscx110\fscy110}LAYER{\r}
+Dialogue: 0,0:00:36.18,0:00:36.42,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OF{\r} LITHIUM METAL, WHICH
+Dialogue: 0,0:00:36.42,0:00:36.72,Legenda,,0,0,0,,OF {\c&H0000E5FF&\fscx110\fscy110}LITHIUM{\r} METAL, WHICH
+Dialogue: 0,0:00:36.72,0:00:37.50,Legenda,,0,0,0,,OF LITHIUM {\c&H0000E5FF&\fscx110\fscy110}METAL,{\r} WHICH
+Dialogue: 0,0:00:37.50,0:00:37.66,Legenda,,0,0,0,,OF LITHIUM METAL, {\c&H0000E5FF&\fscx110\fscy110}WHICH{\r}
+Dialogue: 0,0:00:37.66,0:00:37.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CAN{\r} HOLD ABOUT TEN
+Dialogue: 0,0:00:37.80,0:00:38.02,Legenda,,0,0,0,,CAN {\c&H0000E5FF&\fscx110\fscy110}HOLD{\r} ABOUT TEN
+Dialogue: 0,0:00:38.02,0:00:38.20,Legenda,,0,0,0,,CAN HOLD {\c&H0000E5FF&\fscx110\fscy110}ABOUT{\r} TEN
+Dialogue: 0,0:00:38.20,0:00:38.58,Legenda,,0,0,0,,CAN HOLD ABOUT {\c&H0000E5FF&\fscx110\fscy110}TEN{\r}
+Dialogue: 0,0:00:38.58,0:00:38.92,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TIMES{\r} MORE CHARGE FOR
+Dialogue: 0,0:00:38.92,0:00:39.16,Legenda,,0,0,0,,TIMES {\c&H0000E5FF&\fscx110\fscy110}MORE{\r} CHARGE FOR
+Dialogue: 0,0:00:39.16,0:00:39.54,Legenda,,0,0,0,,TIMES MORE {\c&H0000E5FF&\fscx110\fscy110}CHARGE{\r} FOR
+Dialogue: 0,0:00:39.54,0:00:39.76,Legenda,,0,0,0,,TIMES MORE CHARGE {\c&H0000E5FF&\fscx110\fscy110}FOR{\r}
+Dialogue: 0,0:00:39.76,0:00:39.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ITS{\r} WEIGHT.
+Dialogue: 0,0:00:39.90,0:00:40.42,Legenda,,0,0,0,,ITS {\c&H0000E5FF&\fscx110\fscy110}WEIGHT.{\r}
+Dialogue: 0,0:00:40.60,0:00:40.72,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ON{\r} PAPER, THAT COULD
+Dialogue: 0,0:00:40.72,0:00:41.34,Legenda,,0,0,0,,ON {\c&H0000E5FF&\fscx110\fscy110}PAPER,{\r} THAT COULD
+Dialogue: 0,0:00:41.34,0:00:41.48,Legenda,,0,0,0,,ON PAPER, {\c&H0000E5FF&\fscx110\fscy110}THAT{\r} COULD
+Dialogue: 0,0:00:41.48,0:00:41.60,Legenda,,0,0,0,,ON PAPER, THAT {\c&H0000E5FF&\fscx110\fscy110}COULD{\r}
+Dialogue: 0,0:00:41.60,0:00:41.74,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MEAN{\r} AROUND FORTY PERCENT
+Dialogue: 0,0:00:41.74,0:00:41.96,Legenda,,0,0,0,,MEAN {\c&H0000E5FF&\fscx110\fscy110}AROUND{\r} FORTY PERCENT
+Dialogue: 0,0:00:41.96,0:00:42.25,Legenda,,0,0,0,,MEAN AROUND {\c&H0000E5FF&\fscx110\fscy110}FORTY{\r} PERCENT
+Dialogue: 0,0:00:42.25,0:00:42.82,Legenda,,0,0,0,,MEAN AROUND FORTY {\c&H0000E5FF&\fscx110\fscy110}PERCENT{\r}
+Dialogue: 0,0:00:42.82,0:00:43.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MORE{\r} ENERGY FOR THE
+Dialogue: 0,0:00:43.04,0:00:43.48,Legenda,,0,0,0,,MORE {\c&H0000E5FF&\fscx110\fscy110}ENERGY{\r} FOR THE
+Dialogue: 0,0:00:43.48,0:00:43.66,Legenda,,0,0,0,,MORE ENERGY {\c&H0000E5FF&\fscx110\fscy110}FOR{\r} THE
+Dialogue: 0,0:00:43.66,0:00:43.78,Legenda,,0,0,0,,MORE ENERGY FOR {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:00:43.78,0:00:44.02,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SAME{\r} WEIGHT.
+Dialogue: 0,0:00:44.02,0:00:44.62,Legenda,,0,0,0,,SAME {\c&H0000E5FF&\fscx110\fscy110}WEIGHT.{\r}
+Dialogue: 0,0:00:44.74,0:00:45.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO{\r} WHY ISN'T IT
+Dialogue: 0,0:00:45.06,0:00:45.48,Legenda,,0,0,0,,SO {\c&H0000E5FF&\fscx110\fscy110}WHY{\r} ISN'T IT
+Dialogue: 0,0:00:45.48,0:00:45.66,Legenda,,0,0,0,,SO WHY {\c&H0000E5FF&\fscx110\fscy110}ISN'T{\r} IT
+Dialogue: 0,0:00:45.66,0:00:45.80,Legenda,,0,0,0,,SO WHY ISN'T {\c&H0000E5FF&\fscx110\fscy110}IT{\r}
+Dialogue: 0,0:00:45.80,0:00:45.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} YOUR CAR YET?
+Dialogue: 0,0:00:45.90,0:00:46.02,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}YOUR{\r} CAR YET?
+Dialogue: 0,0:00:46.02,0:00:46.22,Legenda,,0,0,0,,IN YOUR {\c&H0000E5FF&\fscx110\fscy110}CAR{\r} YET?
+Dialogue: 0,0:00:46.22,0:00:46.74,Legenda,,0,0,0,,IN YOUR CAR {\c&H0000E5FF&\fscx110\fscy110}YET?{\r}
+Dialogue: 0,0:00:47.00,0:00:47.52,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SOLIDS{\r} ARE STUBBORN.
+Dialogue: 0,0:00:47.52,0:00:47.72,Legenda,,0,0,0,,SOLIDS {\c&H0000E5FF&\fscx110\fscy110}ARE{\r} STUBBORN.
+Dialogue: 0,0:00:47.72,0:00:48.46,Legenda,,0,0,0,,SOLIDS ARE {\c&H0000E5FF&\fscx110\fscy110}STUBBORN.{\r}
+Dialogue: 0,0:00:48.72,0:00:48.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}KEEPING{\r} THE LAYERS IN
+Dialogue: 0,0:00:48.90,0:00:49.12,Legenda,,0,0,0,,KEEPING {\c&H0000E5FF&\fscx110\fscy110}THE{\r} LAYERS IN
+Dialogue: 0,0:00:49.12,0:00:49.36,Legenda,,0,0,0,,KEEPING THE {\c&H0000E5FF&\fscx110\fscy110}LAYERS{\r} IN
+Dialogue: 0,0:00:49.36,0:00:49.54,Legenda,,0,0,0,,KEEPING THE LAYERS {\c&H0000E5FF&\fscx110\fscy110}IN{\r}
+Dialogue: 0,0:00:49.54,0:00:49.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TIGHT{\r} CONTACT IS HARD,
+Dialogue: 0,0:00:49.78,0:00:50.22,Legenda,,0,0,0,,TIGHT {\c&H0000E5FF&\fscx110\fscy110}CONTACT{\r} IS HARD,
+Dialogue: 0,0:00:50.22,0:00:50.50,Legenda,,0,0,0,,TIGHT CONTACT {\c&H0000E5FF&\fscx110\fscy110}IS{\r} HARD,
+Dialogue: 0,0:00:50.50,0:00:51.16,Legenda,,0,0,0,,TIGHT CONTACT IS {\c&H0000E5FF&\fscx110\fscy110}HARD,{\r}
+Dialogue: 0,0:00:51.36,0:00:51.64,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CRACKS{\r} FORM, AND TINY
+Dialogue: 0,0:00:51.64,0:00:51.98,Legenda,,0,0,0,,CRACKS {\c&H0000E5FF&\fscx110\fscy110}FORM,{\r} AND TINY
+Dialogue: 0,0:00:51.98,0:00:52.28,Legenda,,0,0,0,,CRACKS FORM, {\c&H0000E5FF&\fscx110\fscy110}AND{\r} TINY
+Dialogue: 0,0:00:52.28,0:00:52.66,Legenda,,0,0,0,,CRACKS FORM, AND {\c&H0000E5FF&\fscx110\fscy110}TINY{\r}
+Dialogue: 0,0:00:52.66,0:00:52.96,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LITHIUM{\r} SPIKES, CALLED DENDRITES,
+Dialogue: 0,0:00:52.96,0:00:53.80,Legenda,,0,0,0,,LITHIUM {\c&H0000E5FF&\fscx110\fscy110}SPIKES,{\r} CALLED DENDRITES,
+Dialogue: 0,0:00:53.80,0:00:53.94,Legenda,,0,0,0,,LITHIUM SPIKES, {\c&H0000E5FF&\fscx110\fscy110}CALLED{\r} DENDRITES,
+Dialogue: 0,0:00:53.94,0:00:54.70,Legenda,,0,0,0,,LITHIUM SPIKES, CALLED {\c&H0000E5FF&\fscx110\fscy110}DENDRITES,{\r}
+Dialogue: 0,0:00:54.74,0:00:54.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CAN{\r} GROW RIGHT THROUGH.
+Dialogue: 0,0:00:54.90,0:00:55.18,Legenda,,0,0,0,,CAN {\c&H0000E5FF&\fscx110\fscy110}GROW{\r} RIGHT THROUGH.
+Dialogue: 0,0:00:55.18,0:00:55.44,Legenda,,0,0,0,,CAN GROW {\c&H0000E5FF&\fscx110\fscy110}RIGHT{\r} THROUGH.
+Dialogue: 0,0:00:55.44,0:00:55.74,Legenda,,0,0,0,,CAN GROW RIGHT {\c&H0000E5FF&\fscx110\fscy110}THROUGH.{\r}
+Dialogue: 0,0:00:55.74,0:00:56.42,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO{\r} TODAY,
+Dialogue: 0,0:00:56.42,0:00:57.00,Legenda,,0,0,0,,SO {\c&H0000E5FF&\fscx110\fscy110}TODAY,{\r}
+Dialogue: 0,0:00:57.06,0:00:57.20,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SOME{\r} CARS IN CHINA
+Dialogue: 0,0:00:57.20,0:00:57.42,Legenda,,0,0,0,,SOME {\c&H0000E5FF&\fscx110\fscy110}CARS{\r} IN CHINA
+Dialogue: 0,0:00:57.42,0:00:57.58,Legenda,,0,0,0,,SOME CARS {\c&H0000E5FF&\fscx110\fscy110}IN{\r} CHINA
+Dialogue: 0,0:00:57.58,0:00:57.90,Legenda,,0,0,0,,SOME CARS IN {\c&H0000E5FF&\fscx110\fscy110}CHINA{\r}
+Dialogue: 0,0:00:57.90,0:00:58.18,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}USE{\r} SEMI-SOLID
+Dialogue: 0,0:00:58.18,0:00:58.88,Legenda,,0,0,0,,USE {\c&H0000E5FF&\fscx110\fscy110}SEMI-SOLID{\r}
+Dialogue: 0,0:00:58.98,0:00:59.22,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CELLS{\r} THAT STILL KEEP
+Dialogue: 0,0:00:59.22,0:00:59.50,Legenda,,0,0,0,,CELLS {\c&H0000E5FF&\fscx110\fscy110}THAT{\r} STILL KEEP
+Dialogue: 0,0:00:59.50,0:00:59.84,Legenda,,0,0,0,,CELLS THAT {\c&H0000E5FF&\fscx110\fscy110}STILL{\r} KEEP
+Dialogue: 0,0:00:59.84,0:01:00.06,Legenda,,0,0,0,,CELLS THAT STILL {\c&H0000E5FF&\fscx110\fscy110}KEEP{\r}
+Dialogue: 0,0:01:00.06,0:01:00.22,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} LITTLE LIQUID.
+Dialogue: 0,0:01:00.22,0:01:00.44,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}LITTLE{\r} LIQUID.
+Dialogue: 0,0:01:00.44,0:01:01.10,Legenda,,0,0,0,,A LITTLE {\c&H0000E5FF&\fscx110\fscy110}LIQUID.{\r}
+Dialogue: 0,0:01:01.26,0:01:01.58,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FULLY{\r} SOLID CELLS STARTED
+Dialogue: 0,0:01:01.58,0:01:01.86,Legenda,,0,0,0,,FULLY {\c&H0000E5FF&\fscx110\fscy110}SOLID{\r} CELLS STARTED
+Dialogue: 0,0:01:01.86,0:01:02.22,Legenda,,0,0,0,,FULLY SOLID {\c&H0000E5FF&\fscx110\fscy110}CELLS{\r} STARTED
+Dialogue: 0,0:01:02.22,0:01:02.54,Legenda,,0,0,0,,FULLY SOLID CELLS {\c&H0000E5FF&\fscx110\fscy110}STARTED{\r}
+Dialogue: 0,0:01:02.54,0:01:02.88,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PILOT{\r} PRODUCTION IN CHINA
+Dialogue: 0,0:01:02.88,0:01:03.30,Legenda,,0,0,0,,PILOT {\c&H0000E5FF&\fscx110\fscy110}PRODUCTION{\r} IN CHINA
+Dialogue: 0,0:01:03.30,0:01:03.48,Legenda,,0,0,0,,PILOT PRODUCTION {\c&H0000E5FF&\fscx110\fscy110}IN{\r} CHINA
+Dialogue: 0,0:01:03.48,0:01:03.76,Legenda,,0,0,0,,PILOT PRODUCTION IN {\c&H0000E5FF&\fscx110\fscy110}CHINA{\r}
+Dialogue: 0,0:01:03.76,0:01:03.94,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} 2026,
+Dialogue: 0,0:01:03.94,0:01:05.02,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}2026,{\r}
+Dialogue: 0,0:01:05.22,0:01:05.28,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} CARMAKERS ARE AIMING
+Dialogue: 0,0:01:05.28,0:01:05.68,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}CARMAKERS{\r} ARE AIMING
+Dialogue: 0,0:01:05.68,0:01:05.88,Legenda,,0,0,0,,AND CARMAKERS {\c&H0000E5FF&\fscx110\fscy110}ARE{\r} AIMING
+Dialogue: 0,0:01:05.88,0:01:06.10,Legenda,,0,0,0,,AND CARMAKERS ARE {\c&H0000E5FF&\fscx110\fscy110}AIMING{\r}
+Dialogue: 0,0:01:06.10,0:01:06.30,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FOR{\r} TEST CARS AROUND
+Dialogue: 0,0:01:06.30,0:01:06.54,Legenda,,0,0,0,,FOR {\c&H0000E5FF&\fscx110\fscy110}TEST{\r} CARS AROUND
+Dialogue: 0,0:01:06.54,0:01:06.84,Legenda,,0,0,0,,FOR TEST {\c&H0000E5FF&\fscx110\fscy110}CARS{\r} AROUND
+Dialogue: 0,0:01:06.84,0:01:07.16,Legenda,,0,0,0,,FOR TEST CARS {\c&H0000E5FF&\fscx110\fscy110}AROUND{\r}
+Dialogue: 0,0:01:07.16,0:01:08.26,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}2027.{\r}
+Dialogue: 0,0:01:08.58,0:01:08.72,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WOULD{\r} YOU WAIT FOR
+Dialogue: 0,0:01:08.72,0:01:08.86,Legenda,,0,0,0,,WOULD {\c&H0000E5FF&\fscx110\fscy110}YOU{\r} WAIT FOR
+Dialogue: 0,0:01:08.86,0:01:09.04,Legenda,,0,0,0,,WOULD YOU {\c&H0000E5FF&\fscx110\fscy110}WAIT{\r} FOR
+Dialogue: 0,0:01:09.04,0:01:09.20,Legenda,,0,0,0,,WOULD YOU WAIT {\c&H0000E5FF&\fscx110\fscy110}FOR{\r}
+Dialogue: 0,0:01:09.20,0:01:09.66,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ONE?{\r}
