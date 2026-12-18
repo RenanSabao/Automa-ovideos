@@ -1,0 +1,197 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Legenda,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}STAND{\r} FAR FROM A
+Dialogue: 0,0:00:00.36,0:00:00.71,Legenda,,0,0,0,,STAND {\c&H0000E5FF&\fscx110\fscy110}FAR{\r} FROM A
+Dialogue: 0,0:00:00.71,0:00:01.07,Legenda,,0,0,0,,STAND FAR {\c&H0000E5FF&\fscx110\fscy110}FROM{\r} A
+Dialogue: 0,0:00:01.07,0:00:01.43,Legenda,,0,0,0,,STAND FAR FROM {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:01.43,0:00:01.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BIG{\r} WALL AND CLAP
+Dialogue: 0,0:00:01.78,0:00:02.14,Legenda,,0,0,0,,BIG {\c&H0000E5FF&\fscx110\fscy110}WALL{\r} AND CLAP
+Dialogue: 0,0:00:02.14,0:00:02.50,Legenda,,0,0,0,,BIG WALL {\c&H0000E5FF&\fscx110\fscy110}AND{\r} CLAP
+Dialogue: 0,0:00:02.50,0:00:02.85,Legenda,,0,0,0,,BIG WALL AND {\c&H0000E5FF&\fscx110\fscy110}CLAP{\r}
+Dialogue: 0,0:00:02.85,0:00:03.21,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ONCE.{\r} HEAR THE ECHO?
+Dialogue: 0,0:00:03.21,0:00:03.57,Legenda,,0,0,0,,ONCE. {\c&H0000E5FF&\fscx110\fscy110}HEAR{\r} THE ECHO?
+Dialogue: 0,0:00:03.57,0:00:03.92,Legenda,,0,0,0,,ONCE. HEAR {\c&H0000E5FF&\fscx110\fscy110}THE{\r} ECHO?
+Dialogue: 0,0:00:03.92,0:00:04.28,Legenda,,0,0,0,,ONCE. HEAR THE {\c&H0000E5FF&\fscx110\fscy110}ECHO?{\r}
+Dialogue: 0,0:00:04.28,0:00:04.63,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NOW{\r} WALK BACK AND
+Dialogue: 0,0:00:04.63,0:00:04.99,Legenda,,0,0,0,,NOW {\c&H0000E5FF&\fscx110\fscy110}WALK{\r} BACK AND
+Dialogue: 0,0:00:04.99,0:00:05.35,Legenda,,0,0,0,,NOW WALK {\c&H0000E5FF&\fscx110\fscy110}BACK{\r} AND
+Dialogue: 0,0:00:05.35,0:00:05.70,Legenda,,0,0,0,,NOW WALK BACK {\c&H0000E5FF&\fscx110\fscy110}AND{\r}
+Dialogue: 0,0:00:05.70,0:00:06.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}CLAP{\r} AGAIN. THE ECHO
+Dialogue: 0,0:00:06.06,0:00:06.42,Legenda,,0,0,0,,CLAP {\c&H0000E5FF&\fscx110\fscy110}AGAIN.{\r} THE ECHO
+Dialogue: 0,0:00:06.42,0:00:06.77,Legenda,,0,0,0,,CLAP AGAIN. {\c&H0000E5FF&\fscx110\fscy110}THE{\r} ECHO
+Dialogue: 0,0:00:06.77,0:00:07.13,Legenda,,0,0,0,,CLAP AGAIN. THE {\c&H0000E5FF&\fscx110\fscy110}ECHO{\r}
+Dialogue: 0,0:00:07.13,0:00:07.49,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}COMES{\r} BACK LATER.
+Dialogue: 0,0:00:07.49,0:00:07.84,Legenda,,0,0,0,,COMES {\c&H0000E5FF&\fscx110\fscy110}BACK{\r} LATER.
+Dialogue: 0,0:00:07.84,0:00:08.20,Legenda,,0,0,0,,COMES BACK {\c&H0000E5FF&\fscx110\fscy110}LATER.{\r}
+Dialogue: 0,0:00:08.20,0:00:08.56,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} FARTHER THE WALL,
+Dialogue: 0,0:00:08.56,0:00:08.92,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}FARTHER{\r} THE WALL,
+Dialogue: 0,0:00:08.92,0:00:09.27,Legenda,,0,0,0,,THE FARTHER {\c&H0000E5FF&\fscx110\fscy110}THE{\r} WALL,
+Dialogue: 0,0:00:09.27,0:00:09.63,Legenda,,0,0,0,,THE FARTHER THE {\c&H0000E5FF&\fscx110\fscy110}WALL,{\r}
+Dialogue: 0,0:00:09.63,0:00:09.99,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} LONGER THE SOUND
+Dialogue: 0,0:00:09.99,0:00:10.35,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}LONGER{\r} THE SOUND
+Dialogue: 0,0:00:10.35,0:00:10.71,Legenda,,0,0,0,,THE LONGER {\c&H0000E5FF&\fscx110\fscy110}THE{\r} SOUND
+Dialogue: 0,0:00:10.71,0:00:11.06,Legenda,,0,0,0,,THE LONGER THE {\c&H0000E5FF&\fscx110\fscy110}SOUND{\r}
+Dialogue: 0,0:00:11.06,0:00:11.42,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TAKES{\r} TO BOUNCE BACK.
+Dialogue: 0,0:00:11.42,0:00:11.78,Legenda,,0,0,0,,TAKES {\c&H0000E5FF&\fscx110\fscy110}TO{\r} BOUNCE BACK.
+Dialogue: 0,0:00:11.78,0:00:12.14,Legenda,,0,0,0,,TAKES TO {\c&H0000E5FF&\fscx110\fscy110}BOUNCE{\r} BACK.
+Dialogue: 0,0:00:12.14,0:00:12.49,Legenda,,0,0,0,,TAKES TO BOUNCE {\c&H0000E5FF&\fscx110\fscy110}BACK.{\r}
+Dialogue: 0,0:00:12.49,0:00:12.85,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TIME{\r} IT, AND YOU
+Dialogue: 0,0:00:12.85,0:00:13.21,Legenda,,0,0,0,,TIME {\c&H0000E5FF&\fscx110\fscy110}IT,{\r} AND YOU
+Dialogue: 0,0:00:13.21,0:00:13.57,Legenda,,0,0,0,,TIME IT, {\c&H0000E5FF&\fscx110\fscy110}AND{\r} YOU
+Dialogue: 0,0:00:13.57,0:00:13.93,Legenda,,0,0,0,,TIME IT, AND {\c&H0000E5FF&\fscx110\fscy110}YOU{\r}
+Dialogue: 0,0:00:13.93,0:00:14.28,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}KNOW{\r} THE DISTANCE.
+Dialogue: 0,0:00:14.28,0:00:14.64,Legenda,,0,0,0,,KNOW {\c&H0000E5FF&\fscx110\fscy110}THE{\r} DISTANCE.
+Dialogue: 0,0:00:14.64,0:00:15.00,Legenda,,0,0,0,,KNOW THE {\c&H0000E5FF&\fscx110\fscy110}DISTANCE.{\r}
+Dialogue: 0,0:00:15.00,0:00:15.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} ROBOTAXI PLAYS THE
+Dialogue: 0,0:00:15.36,0:00:15.71,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}ROBOTAXI{\r} PLAYS THE
+Dialogue: 0,0:00:15.71,0:00:16.07,Legenda,,0,0,0,,A ROBOTAXI {\c&H0000E5FF&\fscx110\fscy110}PLAYS{\r} THE
+Dialogue: 0,0:00:16.07,0:00:16.42,Legenda,,0,0,0,,A ROBOTAXI PLAYS {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:00:16.42,0:00:16.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SAME{\r} TRICK, WITH LIGHT.
+Dialogue: 0,0:00:16.78,0:00:17.13,Legenda,,0,0,0,,SAME {\c&H0000E5FF&\fscx110\fscy110}TRICK,{\r} WITH LIGHT.
+Dialogue: 0,0:00:17.13,0:00:17.49,Legenda,,0,0,0,,SAME TRICK, {\c&H0000E5FF&\fscx110\fscy110}WITH{\r} LIGHT.
+Dialogue: 0,0:00:17.49,0:00:17.84,Legenda,,0,0,0,,SAME TRICK, WITH {\c&H0000E5FF&\fscx110\fscy110}LIGHT.{\r}
+Dialogue: 0,0:00:17.84,0:00:18.20,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} SPINNING SENSOR ON
+Dialogue: 0,0:00:18.20,0:00:18.56,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}SPINNING{\r} SENSOR ON
+Dialogue: 0,0:00:18.56,0:00:18.91,Legenda,,0,0,0,,A SPINNING {\c&H0000E5FF&\fscx110\fscy110}SENSOR{\r} ON
+Dialogue: 0,0:00:18.91,0:00:19.27,Legenda,,0,0,0,,A SPINNING SENSOR {\c&H0000E5FF&\fscx110\fscy110}ON{\r}
+Dialogue: 0,0:00:19.27,0:00:19.62,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} ROOF, CALLED LIDAR,
+Dialogue: 0,0:00:19.62,0:00:19.98,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}ROOF,{\r} CALLED LIDAR,
+Dialogue: 0,0:00:19.98,0:00:20.33,Legenda,,0,0,0,,THE ROOF, {\c&H0000E5FF&\fscx110\fscy110}CALLED{\r} LIDAR,
+Dialogue: 0,0:00:20.33,0:00:20.69,Legenda,,0,0,0,,THE ROOF, CALLED {\c&H0000E5FF&\fscx110\fscy110}LIDAR,{\r}
+Dialogue: 0,0:00:20.69,0:00:21.04,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FIRES{\r} LASER PULSES ALL
+Dialogue: 0,0:00:21.04,0:00:21.40,Legenda,,0,0,0,,FIRES {\c&H0000E5FF&\fscx110\fscy110}LASER{\r} PULSES ALL
+Dialogue: 0,0:00:21.40,0:00:21.76,Legenda,,0,0,0,,FIRES LASER {\c&H0000E5FF&\fscx110\fscy110}PULSES{\r} ALL
+Dialogue: 0,0:00:21.76,0:00:22.11,Legenda,,0,0,0,,FIRES LASER PULSES {\c&H0000E5FF&\fscx110\fscy110}ALL{\r}
+Dialogue: 0,0:00:22.11,0:00:22.47,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AROUND{\r} THE CAR AND
+Dialogue: 0,0:00:22.47,0:00:22.82,Legenda,,0,0,0,,AROUND {\c&H0000E5FF&\fscx110\fscy110}THE{\r} CAR AND
+Dialogue: 0,0:00:22.82,0:00:23.18,Legenda,,0,0,0,,AROUND THE {\c&H0000E5FF&\fscx110\fscy110}CAR{\r} AND
+Dialogue: 0,0:00:23.18,0:00:23.53,Legenda,,0,0,0,,AROUND THE CAR {\c&H0000E5FF&\fscx110\fscy110}AND{\r}
+Dialogue: 0,0:00:23.53,0:00:23.89,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TIMES{\r} EVERY BOUNCE.
+Dialogue: 0,0:00:23.89,0:00:24.24,Legenda,,0,0,0,,TIMES {\c&H0000E5FF&\fscx110\fscy110}EVERY{\r} BOUNCE.
+Dialogue: 0,0:00:24.24,0:00:24.60,Legenda,,0,0,0,,TIMES EVERY {\c&H0000E5FF&\fscx110\fscy110}BOUNCE.{\r}
+Dialogue: 0,0:00:24.60,0:00:24.96,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}EACH{\r} BOUNCE BECOMES A
+Dialogue: 0,0:00:24.96,0:00:25.32,Legenda,,0,0,0,,EACH {\c&H0000E5FF&\fscx110\fscy110}BOUNCE{\r} BECOMES A
+Dialogue: 0,0:00:25.32,0:00:25.67,Legenda,,0,0,0,,EACH BOUNCE {\c&H0000E5FF&\fscx110\fscy110}BECOMES{\r} A
+Dialogue: 0,0:00:25.67,0:00:26.03,Legenda,,0,0,0,,EACH BOUNCE BECOMES {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:26.03,0:00:26.39,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DOT.{\r} TOGETHER, THE DOTS
+Dialogue: 0,0:00:26.39,0:00:26.75,Legenda,,0,0,0,,DOT. {\c&H0000E5FF&\fscx110\fscy110}TOGETHER,{\r} THE DOTS
+Dialogue: 0,0:00:26.75,0:00:27.11,Legenda,,0,0,0,,DOT. TOGETHER, {\c&H0000E5FF&\fscx110\fscy110}THE{\r} DOTS
+Dialogue: 0,0:00:27.11,0:00:27.46,Legenda,,0,0,0,,DOT. TOGETHER, THE {\c&H0000E5FF&\fscx110\fscy110}DOTS{\r}
+Dialogue: 0,0:00:27.46,0:00:27.82,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FORM{\r} A 3D PICTURE
+Dialogue: 0,0:00:27.82,0:00:28.18,Legenda,,0,0,0,,FORM {\c&H0000E5FF&\fscx110\fscy110}A{\r} 3D PICTURE
+Dialogue: 0,0:00:28.18,0:00:28.54,Legenda,,0,0,0,,FORM A {\c&H0000E5FF&\fscx110\fscy110}3D{\r} PICTURE
+Dialogue: 0,0:00:28.54,0:00:28.89,Legenda,,0,0,0,,FORM A 3D {\c&H0000E5FF&\fscx110\fscy110}PICTURE{\r}
+Dialogue: 0,0:00:28.89,0:00:29.25,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OF{\r} EVERY CAR, CURB
+Dialogue: 0,0:00:29.25,0:00:29.61,Legenda,,0,0,0,,OF {\c&H0000E5FF&\fscx110\fscy110}EVERY{\r} CAR, CURB
+Dialogue: 0,0:00:29.61,0:00:29.97,Legenda,,0,0,0,,OF EVERY {\c&H0000E5FF&\fscx110\fscy110}CAR,{\r} CURB
+Dialogue: 0,0:00:29.97,0:00:30.33,Legenda,,0,0,0,,OF EVERY CAR, {\c&H0000E5FF&\fscx110\fscy110}CURB{\r}
+Dialogue: 0,0:00:30.33,0:00:30.68,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} PERSON NEARBY.
+Dialogue: 0,0:00:30.68,0:00:31.04,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}PERSON{\r} NEARBY.
+Dialogue: 0,0:00:31.04,0:00:31.40,Legenda,,0,0,0,,AND PERSON {\c&H0000E5FF&\fscx110\fscy110}NEARBY.{\r}
+Dialogue: 0,0:00:31.40,0:00:31.76,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BUT{\r} DOTS DON'T READ
+Dialogue: 0,0:00:31.76,0:00:32.12,Legenda,,0,0,0,,BUT {\c&H0000E5FF&\fscx110\fscy110}DOTS{\r} DON'T READ
+Dialogue: 0,0:00:32.12,0:00:32.47,Legenda,,0,0,0,,BUT DOTS {\c&H0000E5FF&\fscx110\fscy110}DON'T{\r} READ
+Dialogue: 0,0:00:32.47,0:00:32.83,Legenda,,0,0,0,,BUT DOTS DON'T {\c&H0000E5FF&\fscx110\fscy110}READ{\r}
+Dialogue: 0,0:00:32.83,0:00:33.19,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SIGNS.{\r} SO CAMERAS ALL
+Dialogue: 0,0:00:33.19,0:00:33.55,Legenda,,0,0,0,,SIGNS. {\c&H0000E5FF&\fscx110\fscy110}SO{\r} CAMERAS ALL
+Dialogue: 0,0:00:33.55,0:00:33.91,Legenda,,0,0,0,,SIGNS. SO {\c&H0000E5FF&\fscx110\fscy110}CAMERAS{\r} ALL
+Dialogue: 0,0:00:33.91,0:00:34.26,Legenda,,0,0,0,,SIGNS. SO CAMERAS {\c&H0000E5FF&\fscx110\fscy110}ALL{\r}
+Dialogue: 0,0:00:34.26,0:00:34.62,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AROUND{\r} THE CAR SPOT
+Dialogue: 0,0:00:34.62,0:00:34.98,Legenda,,0,0,0,,AROUND {\c&H0000E5FF&\fscx110\fscy110}THE{\r} CAR SPOT
+Dialogue: 0,0:00:34.98,0:00:35.34,Legenda,,0,0,0,,AROUND THE {\c&H0000E5FF&\fscx110\fscy110}CAR{\r} SPOT
+Dialogue: 0,0:00:35.34,0:00:35.69,Legenda,,0,0,0,,AROUND THE CAR {\c&H0000E5FF&\fscx110\fscy110}SPOT{\r}
+Dialogue: 0,0:00:35.69,0:00:36.05,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TRAFFIC-LIGHT{\r} COLORS, STOP SIGNS
+Dialogue: 0,0:00:36.05,0:00:36.41,Legenda,,0,0,0,,TRAFFIC-LIGHT {\c&H0000E5FF&\fscx110\fscy110}COLORS,{\r} STOP SIGNS
+Dialogue: 0,0:00:36.41,0:00:36.77,Legenda,,0,0,0,,TRAFFIC-LIGHT COLORS, {\c&H0000E5FF&\fscx110\fscy110}STOP{\r} SIGNS
+Dialogue: 0,0:00:36.77,0:00:37.13,Legenda,,0,0,0,,TRAFFIC-LIGHT COLORS, STOP {\c&H0000E5FF&\fscx110\fscy110}SIGNS{\r}
+Dialogue: 0,0:00:37.13,0:00:37.48,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} PEOPLE CROSSING.
+Dialogue: 0,0:00:37.48,0:00:37.84,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}PEOPLE{\r} CROSSING.
+Dialogue: 0,0:00:37.84,0:00:38.20,Legenda,,0,0,0,,AND PEOPLE {\c&H0000E5FF&\fscx110\fscy110}CROSSING.{\r}
+Dialogue: 0,0:00:38.20,0:00:38.56,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AND{\r} WHEN HEAVY RAIN
+Dialogue: 0,0:00:38.56,0:00:38.91,Legenda,,0,0,0,,AND {\c&H0000E5FF&\fscx110\fscy110}WHEN{\r} HEAVY RAIN
+Dialogue: 0,0:00:38.91,0:00:39.27,Legenda,,0,0,0,,AND WHEN {\c&H0000E5FF&\fscx110\fscy110}HEAVY{\r} RAIN
+Dialogue: 0,0:00:39.27,0:00:39.62,Legenda,,0,0,0,,AND WHEN HEAVY {\c&H0000E5FF&\fscx110\fscy110}RAIN{\r}
+Dialogue: 0,0:00:39.62,0:00:39.98,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OR{\r} SNOW GETS IN
+Dialogue: 0,0:00:39.98,0:00:40.34,Legenda,,0,0,0,,OR {\c&H0000E5FF&\fscx110\fscy110}SNOW{\r} GETS IN
+Dialogue: 0,0:00:40.34,0:00:40.69,Legenda,,0,0,0,,OR SNOW {\c&H0000E5FF&\fscx110\fscy110}GETS{\r} IN
+Dialogue: 0,0:00:40.69,0:00:41.05,Legenda,,0,0,0,,OR SNOW GETS {\c&H0000E5FF&\fscx110\fscy110}IN{\r}
+Dialogue: 0,0:00:41.05,0:00:41.40,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} WAY? RADAR. ITS
+Dialogue: 0,0:00:41.40,0:00:41.76,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}WAY?{\r} RADAR. ITS
+Dialogue: 0,0:00:41.76,0:00:42.12,Legenda,,0,0,0,,THE WAY? {\c&H0000E5FF&\fscx110\fscy110}RADAR.{\r} ITS
+Dialogue: 0,0:00:42.12,0:00:42.47,Legenda,,0,0,0,,THE WAY? RADAR. {\c&H0000E5FF&\fscx110\fscy110}ITS{\r}
+Dialogue: 0,0:00:42.47,0:00:42.83,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}RADIO{\r} WAVES CUT THROUGH
+Dialogue: 0,0:00:42.83,0:00:43.18,Legenda,,0,0,0,,RADIO {\c&H0000E5FF&\fscx110\fscy110}WAVES{\r} CUT THROUGH
+Dialogue: 0,0:00:43.18,0:00:43.54,Legenda,,0,0,0,,RADIO WAVES {\c&H0000E5FF&\fscx110\fscy110}CUT{\r} THROUGH
+Dialogue: 0,0:00:43.54,0:00:43.90,Legenda,,0,0,0,,RADIO WAVES CUT {\c&H0000E5FF&\fscx110\fscy110}THROUGH{\r}
+Dialogue: 0,0:00:43.90,0:00:44.25,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BAD{\r} WEATHER AND MEASURE
+Dialogue: 0,0:00:44.25,0:00:44.61,Legenda,,0,0,0,,BAD {\c&H0000E5FF&\fscx110\fscy110}WEATHER{\r} AND MEASURE
+Dialogue: 0,0:00:44.61,0:00:44.96,Legenda,,0,0,0,,BAD WEATHER {\c&H0000E5FF&\fscx110\fscy110}AND{\r} MEASURE
+Dialogue: 0,0:00:44.96,0:00:45.32,Legenda,,0,0,0,,BAD WEATHER AND {\c&H0000E5FF&\fscx110\fscy110}MEASURE{\r}
+Dialogue: 0,0:00:45.32,0:00:45.68,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HOW{\r} FAST THINGS ARE
+Dialogue: 0,0:00:45.68,0:00:46.03,Legenda,,0,0,0,,HOW {\c&H0000E5FF&\fscx110\fscy110}FAST{\r} THINGS ARE
+Dialogue: 0,0:00:46.03,0:00:46.39,Legenda,,0,0,0,,HOW FAST {\c&H0000E5FF&\fscx110\fscy110}THINGS{\r} ARE
+Dialogue: 0,0:00:46.39,0:00:46.74,Legenda,,0,0,0,,HOW FAST THINGS {\c&H0000E5FF&\fscx110\fscy110}ARE{\r}
+Dialogue: 0,0:00:46.74,0:00:47.10,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MOVING.{\r}
+Dialogue: 0,0:00:47.10,0:00:47.46,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THEN{\r} THE CAR CHECKS
+Dialogue: 0,0:00:47.46,0:00:47.81,Legenda,,0,0,0,,THEN {\c&H0000E5FF&\fscx110\fscy110}THE{\r} CAR CHECKS
+Dialogue: 0,0:00:47.81,0:00:48.17,Legenda,,0,0,0,,THEN THE {\c&H0000E5FF&\fscx110\fscy110}CAR{\r} CHECKS
+Dialogue: 0,0:00:48.17,0:00:48.53,Legenda,,0,0,0,,THEN THE CAR {\c&H0000E5FF&\fscx110\fscy110}CHECKS{\r}
+Dialogue: 0,0:00:48.53,0:00:48.88,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ALL{\r} OF IT AGAINST
+Dialogue: 0,0:00:48.88,0:00:49.24,Legenda,,0,0,0,,ALL {\c&H0000E5FF&\fscx110\fscy110}OF{\r} IT AGAINST
+Dialogue: 0,0:00:49.24,0:00:49.60,Legenda,,0,0,0,,ALL OF {\c&H0000E5FF&\fscx110\fscy110}IT{\r} AGAINST
+Dialogue: 0,0:00:49.60,0:00:49.95,Legenda,,0,0,0,,ALL OF IT {\c&H0000E5FF&\fscx110\fscy110}AGAINST{\r}
+Dialogue: 0,0:00:49.95,0:00:50.31,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} DETAILED MAP, MADE
+Dialogue: 0,0:00:50.31,0:00:50.67,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}DETAILED{\r} MAP, MADE
+Dialogue: 0,0:00:50.67,0:00:51.02,Legenda,,0,0,0,,A DETAILED {\c&H0000E5FF&\fscx110\fscy110}MAP,{\r} MADE
+Dialogue: 0,0:00:51.02,0:00:51.38,Legenda,,0,0,0,,A DETAILED MAP, {\c&H0000E5FF&\fscx110\fscy110}MADE{\r}
+Dialogue: 0,0:00:51.38,0:00:51.74,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BEFORE{\r} IT EVER DRIVES
+Dialogue: 0,0:00:51.74,0:00:52.09,Legenda,,0,0,0,,BEFORE {\c&H0000E5FF&\fscx110\fscy110}IT{\r} EVER DRIVES
+Dialogue: 0,0:00:52.09,0:00:52.45,Legenda,,0,0,0,,BEFORE IT {\c&H0000E5FF&\fscx110\fscy110}EVER{\r} DRIVES
+Dialogue: 0,0:00:52.45,0:00:52.81,Legenda,,0,0,0,,BEFORE IT EVER {\c&H0000E5FF&\fscx110\fscy110}DRIVES{\r}
+Dialogue: 0,0:00:52.81,0:00:53.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} NEW AREA. IT
+Dialogue: 0,0:00:53.16,0:00:53.52,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}NEW{\r} AREA. IT
+Dialogue: 0,0:00:53.52,0:00:53.88,Legenda,,0,0,0,,A NEW {\c&H0000E5FF&\fscx110\fscy110}AREA.{\r} IT
+Dialogue: 0,0:00:53.88,0:00:54.23,Legenda,,0,0,0,,A NEW AREA. {\c&H0000E5FF&\fscx110\fscy110}IT{\r}
+Dialogue: 0,0:00:54.23,0:00:54.59,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TRACKS{\r} WHERE EVERYONE NEARBY
+Dialogue: 0,0:00:54.59,0:00:54.95,Legenda,,0,0,0,,TRACKS {\c&H0000E5FF&\fscx110\fscy110}WHERE{\r} EVERYONE NEARBY
+Dialogue: 0,0:00:54.95,0:00:55.30,Legenda,,0,0,0,,TRACKS WHERE {\c&H0000E5FF&\fscx110\fscy110}EVERYONE{\r} NEARBY
+Dialogue: 0,0:00:55.30,0:00:55.66,Legenda,,0,0,0,,TRACKS WHERE EVERYONE {\c&H0000E5FF&\fscx110\fscy110}NEARBY{\r}
+Dialogue: 0,0:00:55.66,0:00:56.02,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IS{\r} HEADED, AND PICKS
+Dialogue: 0,0:00:56.02,0:00:56.37,Legenda,,0,0,0,,IS {\c&H0000E5FF&\fscx110\fscy110}HEADED,{\r} AND PICKS
+Dialogue: 0,0:00:56.37,0:00:56.73,Legenda,,0,0,0,,IS HEADED, {\c&H0000E5FF&\fscx110\fscy110}AND{\r} PICKS
+Dialogue: 0,0:00:56.73,0:00:57.09,Legenda,,0,0,0,,IS HEADED, AND {\c&H0000E5FF&\fscx110\fscy110}PICKS{\r}
+Dialogue: 0,0:00:57.09,0:00:57.44,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ITS{\r} PATH.
+Dialogue: 0,0:00:57.44,0:00:57.80,Legenda,,0,0,0,,ITS {\c&H0000E5FF&\fscx110\fscy110}PATH.{\r}
+Dialogue: 0,0:00:57.80,0:00:58.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}TODAY,{\r} WAYMO'S CARS CARRY
+Dialogue: 0,0:00:58.16,0:00:58.51,Legenda,,0,0,0,,TODAY, {\c&H0000E5FF&\fscx110\fscy110}WAYMO'S{\r} CARS CARRY
+Dialogue: 0,0:00:58.51,0:00:58.87,Legenda,,0,0,0,,TODAY, WAYMO'S {\c&H0000E5FF&\fscx110\fscy110}CARS{\r} CARRY
+Dialogue: 0,0:00:58.87,0:00:59.22,Legenda,,0,0,0,,TODAY, WAYMO'S CARS {\c&H0000E5FF&\fscx110\fscy110}CARRY{\r}
+Dialogue: 0,0:00:59.22,0:00:59.58,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}RIDERS{\r} WITH NOBODY AT
+Dialogue: 0,0:00:59.58,0:00:59.94,Legenda,,0,0,0,,RIDERS {\c&H0000E5FF&\fscx110\fscy110}WITH{\r} NOBODY AT
+Dialogue: 0,0:00:59.94,0:01:00.29,Legenda,,0,0,0,,RIDERS WITH {\c&H0000E5FF&\fscx110\fscy110}NOBODY{\r} AT
+Dialogue: 0,0:01:00.29,0:01:00.65,Legenda,,0,0,0,,RIDERS WITH NOBODY {\c&H0000E5FF&\fscx110\fscy110}AT{\r}
+Dialogue: 0,0:01:00.65,0:01:01.01,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}THE{\r} WHEEL IN ABOUT
+Dialogue: 0,0:01:01.01,0:01:01.36,Legenda,,0,0,0,,THE {\c&H0000E5FF&\fscx110\fscy110}WHEEL{\r} IN ABOUT
+Dialogue: 0,0:01:01.36,0:01:01.72,Legenda,,0,0,0,,THE WHEEL {\c&H0000E5FF&\fscx110\fscy110}IN{\r} ABOUT
+Dialogue: 0,0:01:01.72,0:01:02.08,Legenda,,0,0,0,,THE WHEEL IN {\c&H0000E5FF&\fscx110\fscy110}ABOUT{\r}
+Dialogue: 0,0:01:02.08,0:01:02.43,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FIFTEEN{\r} AMERICAN METRO AREAS.
+Dialogue: 0,0:01:02.43,0:01:02.79,Legenda,,0,0,0,,FIFTEEN {\c&H0000E5FF&\fscx110\fscy110}AMERICAN{\r} METRO AREAS.
+Dialogue: 0,0:01:02.79,0:01:03.14,Legenda,,0,0,0,,FIFTEEN AMERICAN {\c&H0000E5FF&\fscx110\fscy110}METRO{\r} AREAS.
+Dialogue: 0,0:01:03.14,0:01:03.50,Legenda,,0,0,0,,FIFTEEN AMERICAN METRO {\c&H0000E5FF&\fscx110\fscy110}AREAS.{\r}
+Dialogue: 0,0:01:03.50,0:01:03.86,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WOULD{\r} YOU TAKE A
+Dialogue: 0,0:01:03.86,0:01:04.21,Legenda,,0,0,0,,WOULD {\c&H0000E5FF&\fscx110\fscy110}YOU{\r} TAKE A
+Dialogue: 0,0:01:04.21,0:01:04.57,Legenda,,0,0,0,,WOULD YOU {\c&H0000E5FF&\fscx110\fscy110}TAKE{\r} A
+Dialogue: 0,0:01:04.57,0:01:04.93,Legenda,,0,0,0,,WOULD YOU TAKE {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:01:04.93,0:01:05.29,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}RIDE{\r} IN ONE?
+Dialogue: 0,0:01:05.29,0:01:05.64,Legenda,,0,0,0,,RIDE {\c&H0000E5FF&\fscx110\fscy110}IN{\r} ONE?
+Dialogue: 0,0:01:05.64,0:01:06.00,Legenda,,0,0,0,,RIDE IN {\c&H0000E5FF&\fscx110\fscy110}ONE?{\r}

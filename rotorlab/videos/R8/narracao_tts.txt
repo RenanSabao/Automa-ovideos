@@ -1,0 +1,17 @@
+Stand far from a big wall and clap once. Hear the echo? Now walk back and clap again. The echo comes back later.
+
+The farther the wall, the longer the sound takes to bounce back. Time it, and you know the distance.
+
+A robotaxi plays the same trick, with light. A spinning sensor on the roof, called lidar, fires laser pulses all around the car and times every bounce.
+
+Each bounce becomes a dot. Together, the dots form a 3D picture of every car, curb and person nearby.
+
+But dots don't read signs. So cameras all around the car spot traffic-light colors, stop signs and people crossing.
+
+And when heavy rain or snow gets in the way? Radar. Its radio waves cut through bad weather and measure how fast things are moving.
+
+Then the car checks all of it against a detailed map, made before it ever drives a new area. It tracks where everyone nearby is headed, and picks its path.
+
+Today, Waymo's cars carry riders with nobody at the wheel in about fifteen American metro areas.
+
+Would you take a ride in one?

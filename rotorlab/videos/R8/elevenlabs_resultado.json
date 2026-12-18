@@ -1,0 +1,18 @@
+{
+  "generation_id": "3FPoCuXbXw9CJfJ4FP5X",
+  "kind": "audio",
+  "url": "https://elevenlabsusercontent.com/database/workspace/c72235a80de1493f84f85e097ae3c9d9/content_generation/742ec85IK6VD1HXvuH4E/3FPoCuXbXw9CJfJ4FP5X/content.mp3?Expires=1797811200&KeyName=assets-cdn-key-1&Signature=g_gsGdPsQp_bpifH7cS9pcRURNA=",
+  "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?historyItemId=b8MS41yuf7FTpnFDj7L9&mode=switchWorkspace&oobCode=c72235a80de1493f84f85e097ae3c9d9"
+  },
+  "prompt": "Stand far from a big wall and clap once. Hear the echo? Now walk back and clap again. The echo comes back later.\n\nThe farther the wall, the longer the sound takes to bounce back. Time it, and you know the distance.\n\nA robotaxi plays the same trick, with light. A spinning sensor on the roof, called lidar, fires laser pulses all around the car and times every bounce.\n\nEach bounce becomes a dot. Together, the dots form a 3D picture of every car, curb and person nearby.\n\nBut dots don't read signs. So cameras all around the car spot traffic-light colors, stop signs and people crossing.\n\nAnd when heavy rain or snow gets in the way? Radar. Its radio waves cut through bad weather and measure how fast things are moving.\n\nThen the car checks all of it against a detailed map, made before it ever drives a new area. It tracks where everyone nearby is headed, and picks its path.\n\nToday, Waymo's cars carry riders with nobody at the wheel in about fifteen American metro areas.\n\nWould you take a ride in one?",
+  "duration_secs": 61.52,
+  "master_url": "https://elevenlabsusercontent.com/database/workspace/c72235a80de1493f84f85e097ae3c9d9/content_generation/742ec85IK6VD1HXvuH4E/3FPoCuXbXw9CJfJ4FP5X/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_Stand%20far%20from%20_2026-12-18T23%3A15%3A42.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_Stand%2520far%2520from%2520_2026-12-18T23%253A15%253A42.mp3&Expires=1797811200&KeyName=assets-cdn-key-1&Signature=CDQ0r2GBGjj0OlSf6E_eGhNFi4w=",
+  "model_id": "eleven_v4",
+  "voice": {
+    "voice_id": "g14YnDYCsy3k7XLlcKlO",
+    "name": "Todd - Clear, Engaging and Educational",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/4c276422f63944548ae062831f9873a6/voice/g14YnDYCsy3k7XLlcKlO/orb/thumbnail_64.webp?Expires=1798243200&KeyName=assets-cdn-key-1&Signature=laeSQTgutvl1UiTJ3oXgl1ohwgw="
+  }
+}
