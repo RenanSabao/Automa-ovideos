@@ -1,65 +1,9 @@
 [
-  {
-    "cena": 1,
-    "inicio": 0.0,
-    "fim": 8.2,
-    "narracao": "Stand far from a big wall and clap once. Hear the echo? Now walk back and clap again. The echo comes back later.",
-    "visual": "Bonequinho de giz (silhueta simples) diante de um muro de tijolos; ondas de som em arcos indo e voltando; ele recua, as ondas demoram mais. **CLAP → ECHO**"
-  },
-  {
-    "cena": 2,
-    "inicio": 8.2,
-    "fim": 15.0,
-    "narracao": "The farther the wall, the longer the sound takes to bounce back. Time it, and you know the distance.",
-    "visual": "Cronômetro de giz ao lado; duas linhas: perto = tempo curto, longe = tempo longo. **TIME = DISTANCE**"
-  },
-  {
-    "cena": 3,
-    "inicio": 15.0,
-    "fim": 24.6,
-    "narracao": "A robotaxi plays the same trick, with light. A spinning sensor on the roof, called lidar, fires laser pulses all around the car and times every bounce.",
-    "visual": "Carro de giz genérico com o sensor girando no teto; raios finos em todas as direções batendo num poste, numa pessoa, num carro e voltando. **LIDAR = LASER ECHO**"
-  },
-  {
-    "cena": 4,
-    "inicio": 24.6,
-    "fim": 31.4,
-    "narracao": "Each bounce becomes a dot. Together, the dots form a 3D picture of every car, curb and person nearby.",
-    "visual": "Os raios viram pontinhos que desenham a rua em 3D (carro, meio-fio, pedestre). **3D DOTS**"
-  },
-  {
-    "cena": 5,
-    "inicio": 31.4,
-    "fim": 38.2,
-    "narracao": "But dots don't read signs. So cameras all around the car spot traffic-light colors, stop signs and people crossing.",
-    "visual": "Câmeras em volta do carro; semáforo trocando de vermelho para verde; placa STOP; pedestre na faixa. **CAMERAS: LIGHTS & SIGNS**"
-  },
-  {
-    "cena": 6,
-    "inicio": 38.2,
-    "fim": 47.1,
-    "narracao": "And when heavy rain or snow gets in the way? Radar. Its radio waves cut through bad weather and measure how fast things are moving.",
-    "visual": "Chuva e neve de giz cobrindo a cena; ondas largas de rádio atravessando; carro à frente com seta \"35 mph\". **RADAR: RAIN, SNOW, SPEED**"
-  },
-  {
-    "cena": 7,
-    "inicio": 47.1,
-    "fim": 57.8,
-    "narracao": "Then the car checks all of it against a detailed map, made before it ever drives a new area. It tracks where everyone nearby is headed, and picks its path.",
-    "visual": "Mapa de giz detalhado se sobrepõe à rua; setas pontilhadas saindo de cada carro e pedestre; caminho verde escolhido. **MAP + TRACK + PLAN**"
-  },
-  {
-    "cena": 8,
-    "inicio": 57.8,
-    "fim": 63.5,
-    "narracao": "Today, Waymo's cars carry riders with nobody at the wheel in about fifteen American metro areas.",
-    "visual": "Mapa simples dos EUA com ~15 pontinhos acendendo; carro sem motorista com passageiro atrás. **~15 US METROS**"
-  },
-  {
-    "cena": 9,
-    "inicio": 63.5,
-    "fim": 66.0,
-    "narracao": "Would you take a ride in one?",
-    "visual": "Carro de giz parando na calçada, porta se abrindo; interrogação."
-  }
+ {
+  "cena": 1,
+  "inicio": 0,
+  "fim": 61.57,
+  "narracao": "Stand far from a big wall and clap once. Hear the echo? Now walk back and clap again. The echo comes back later. The farther the wall, the longer the sound takes to bounce back. Time it, and you know the distance. A robotaxi plays the same trick, with light. A spinning sensor on the roof, called lidar, fires laser pulses all around the car and times every bounce. Each bounce becomes a dot. Together, the dots form a 3D picture of every car, curb and person nearby. But dots don't read signs. So cameras all around the car spot traffic-light colors, stop signs and people crossing. And when heavy rain or snow gets in the way? Radar. Its radio waves cut through bad weather and measure how fast things are moving. Then the car checks all of it against a detailed map, made before it ever drives a new area. It tracks where everyone nearby is headed, and picks its path. Today, Waymo's cars carry riders with nobody at the wheel in about fifteen American metro areas. Would you take a ride in one?",
+  "visual": "cena única, ver roteiro.md"
+ }
 ]
