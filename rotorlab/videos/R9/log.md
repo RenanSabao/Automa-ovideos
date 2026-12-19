@@ -7,4 +7,4 @@
 - Reações: "twenty" não está na transcrição (o Whisper escreveu "20"); a reação usa `inicio` 47,6 s. Faltou GIF de "triste" (mito derrubado), usado "desconfiado".
 - Vídeo pronto: saida/R9_final.mp4 (1080x1920, 67,4 s). Não vai pro git; refazer com `filmar_cena.py` + `legendas_alinhadas.py` + `montar_video.py`.
 - Upload de `saida/R9_upload.mp4` (3,4 MB). Agendado para 19/12 21:00 GMT-3 (19:00 NY), próximo horário livre depois do R8 (12:00 NY): https://youtube.com/shorts/cZhOKUzexOQ. Confirmado como "Programado" na lista de Shorts. Desta vez o horário aceitou digitação direto (sem abrir "Fuso horário" antes de digitar). O Studio agora pergunta "Uso de IA" (Sim/Não) em "Mostrar mais": marcado "Não" (cartoon, `conteudo_sintetico_realista: false`).
-- Fila: resta 1 pauta aprovada (R10), abaixo do mínimo de 3; R11–R17 aguardam aprovação. Sem horário livre amanhã de manhã ocupado: R10 iria para 20/12 12:00 NY.
+- Fila: resta 1 pauta aprovada (R10), abaixo do mínimo de 3; R11–R17 aguardam aprovação. Próximo horário livre: 20/12 12:00 NY.
