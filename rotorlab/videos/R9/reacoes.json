@@ -1,0 +1,5 @@
+[
+ {"reacao": "desconfiado", "arquivo": "desconfiado_02.gif", "palavra": "all", "ocorrencia": 1, "duracao": 1.2, "x": 60, "y": 255, "largura": 220},
+ {"reacao": "carregando", "arquivo": "carregando_01.gif", "palavra": "why", "duracao": 1.2, "x": 780, "y": 270, "largura": 220},
+ {"reacao": "mente_explodiu", "arquivo": "mente_explodiu_01.gif", "inicio": 47.6, "duracao": 1.3, "x": 790, "y": 255, "largura": 220}
+]

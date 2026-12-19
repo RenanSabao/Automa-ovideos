@@ -1,65 +1,9 @@
 [
-  {
-    "cena": 1,
-    "inicio": 0.0,
-    "fim": 6.1,
-    "narracao": "It's 2 a.m. The factory lights are off. Nobody's inside. And the machines are still cutting metal.",
-    "visual": "Relógio 2:00 AM; fábrica de giz com luzes apagando; máquina CNC soltando faíscas no escuro. **2 A.M.**"
-  },
-  {
-    "cena": 2,
-    "inicio": 6.1,
-    "fim": 11.5,
-    "narracao": "So, are there factories in America that run with no people at all? Mostly myth.",
-    "visual": "Carimbo MYTH / FACT gira e para em MOSTLY MYTH. **MOSTLY MYTH**"
-  },
-  {
-    "cena": 3,
-    "inicio": 11.5,
-    "fim": 22.6,
-    "narracao": "Here's what's real. In lots of American machine shops, workers load the machines before the shift ends. Then everyone goes home, and the machines keep working all night, in the dark.",
-    "visual": "Trabalhador de giz enche a máquina de peças, sai pela porta; lua; máquina continua girando. **LIGHTS-OUT SHIFT**"
-  },
-  {
-    "cena": 4,
-    "inicio": 22.6,
-    "fim": 25.8,
-    "narracao": "It's called lights-out production. Robots don't need to see.",
-    "visual": "Interruptor desliga; braço robótico continua trabalhando, olhos de sensor brilhando."
-  },
-  {
-    "cena": 5,
-    "inicio": 25.8,
-    "fim": 31.9,
-    "narracao": "But a big factory with no humans at all? Experts say America doesn't really have one yet.",
-    "visual": "Mapa dos EUA com ponto de interrogação; fábrica grande riscada. **NOT YET**"
-  },
-  {
-    "cena": 6,
-    "inicio": 31.9,
-    "fim": 41.9,
-    "narracao": "Why not? Most American plants are older buildings designed for people. And when the product changes, or a machine jams, you still need a person to fix it.",
-    "visual": "Prédio antigo com portas e escadas; peça muda de formato; máquina emperra com fumacinha; chave inglesa. **BUILT FOR PEOPLE**"
-  },
-  {
-    "cena": 7,
-    "inicio": 41.9,
-    "fim": 58.7,
-    "narracao": "Abroad, it's a different story. In Japan, robots have been building other robots for over twenty years, reportedly running for up to a month without supervision. In China, a phone factory runs around the clock, finishing a phone every few seconds, with no workers on the floor.",
-    "visual": "Placa JAPAN: robô monta robô, calendário vira 30 dias. Placa CHINA: esteira de celulares, relógio 24/7. **UP TO A MONTH** · **24/7**"
-  },
-  {
-    "cena": 8,
-    "inicio": 58.7,
-    "fim": 63.0,
-    "narracao": "So America isn't dark. It's gray: robots at night, people by day.",
-    "visual": "Fábrica metade escura (lua) e metade clara (sol). **GRAY, NOT DARK**"
-  },
-  {
-    "cena": 9,
-    "inicio": 63.0,
-    "fim": 66.9,
-    "narracao": "Would you take the day shift in a factory like that?",
-    "visual": "Sol nascendo; ponto de interrogação."
-  }
+ {
+  "cena": 1,
+  "inicio": 0,
+  "fim": 67.4,
+  "narracao": "It's 2 a.m. The factory lights are off. Nobody's inside. And the machines are still cutting metal. So, are there factories in America that run with no people at all? Mostly myth. Here's what's real. In lots of American machine shops, workers load the machines before the shift ends. Then everyone goes home, and the machines keep working all night, in the dark. It's called lights-out production. Robots don't need to see. But a big factory with no humans at all? Experts say America doesn't really have one yet. Why not? Most American plants are older buildings designed for people. And when the product changes, or a machine jams, you still need a person to fix it. Abroad, it's a different story. In Japan, robots have been building other robots for over twenty years, reportedly running for up to a month without supervision. In China, a phone factory runs around the clock, finishing a phone every few seconds, with no workers on the floor. So America isn't dark. It's gray: robots at night, people by day. Would you take the day shift in a factory like that?",
+  "visual": "cena única, ver roteiro.md"
+ }
 ]
