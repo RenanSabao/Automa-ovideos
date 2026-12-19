@@ -1,0 +1,18 @@
+{
+  "generation_id": "VooW0Vd0xH0bgUAcxrPQ",
+  "kind": "audio",
+  "url": "https://elevenlabsusercontent.com/database/workspace/c72235a80de1493f84f85e097ae3c9d9/content_generation/sShYoxWDDE1MN3pIPXhw/VooW0Vd0xH0bgUAcxrPQ/content.mp3?Expires=1797858000&KeyName=assets-cdn-key-1&Signature=msNiIxwx5wqRk-VD8vqvDa9oIh0=",
+  "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?historyItemId=UIWNGcTVcOpxhngJXmPL&mode=switchWorkspace&oobCode=c72235a80de1493f84f85e097ae3c9d9"
+  },
+  "prompt": "It's 2 a.m. The factory lights are off. Nobody's inside. And the machines are still cutting metal.\n\nSo, are there factories in America that run with no people at all? Mostly myth.\n\nHere's what's real. In lots of American machine shops, workers load the machines before the shift ends. Then everyone goes home, and the machines keep working all night, in the dark.\n\nIt's called lights-out production. Robots don't need to see.\n\nBut a big factory with no humans at all? Experts say America doesn't really have one yet.\n\nWhy not? Most American plants are older buildings designed for people. And when the product changes, or a machine jams, you still need a person to fix it.\n\nAbroad, it's a different story. In Japan, robots have been building other robots for over twenty years, reportedly running for up to a month without supervision. In China, a phone factory runs around the clock, finishing a phone every few seconds, with no workers on the floor.\n\nSo America isn't dark. It's gray: robots at night, people by day.\n\nWould you take the day shift in a factory like that?",
+  "duration_secs": 67.36,
+  "master_url": "https://elevenlabsusercontent.com/database/workspace/c72235a80de1493f84f85e097ae3c9d9/content_generation/sShYoxWDDE1MN3pIPXhw/VooW0Vd0xH0bgUAcxrPQ/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_It%27s%202%20a.m.%20The_2026-12-19T12%3A01%3A35.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_It%2527s%25202%2520a.m.%2520The_2026-12-19T12%253A01%253A35.mp3&Expires=1797858000&KeyName=assets-cdn-key-1&Signature=lfpD8xndmG-36YerP-4zUbbAftE=",
+  "model_id": "eleven_v4",
+  "voice": {
+    "voice_id": "g14YnDYCsy3k7XLlcKlO",
+    "name": "Todd - Clear, Engaging and Educational",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/4c276422f63944548ae062831f9873a6/voice/g14YnDYCsy3k7XLlcKlO/orb/thumbnail_64.webp?Expires=1798290000&KeyName=assets-cdn-key-1&Signature=Kke-FUfWWqj84wX3NOc_bKuS7FU="
+  }
+}
