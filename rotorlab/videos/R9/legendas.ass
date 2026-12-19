@@ -1,0 +1,199 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Legenda,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.36,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IT'S{\r} 2 A.M. THE
+Dialogue: 0,0:00:00.36,0:00:00.72,Legenda,,0,0,0,,IT'S {\c&H0000E5FF&\fscx110\fscy110}2{\r} A.M. THE
+Dialogue: 0,0:00:00.72,0:00:01.08,Legenda,,0,0,0,,IT'S 2 {\c&H0000E5FF&\fscx110\fscy110}A.M.{\r} THE
+Dialogue: 0,0:00:01.08,0:00:01.44,Legenda,,0,0,0,,IT'S 2 A.M. {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:00:01.44,0:00:01.79,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FACTORY{\r} LIGHTS ARE OFF.
+Dialogue: 0,0:00:01.79,0:00:02.15,Legenda,,0,0,0,,FACTORY {\c&H0000E5FF&\fscx110\fscy110}LIGHTS{\r} ARE OFF.
+Dialogue: 0,0:00:02.15,0:00:02.51,Legenda,,0,0,0,,FACTORY LIGHTS {\c&H0000E5FF&\fscx110\fscy110}ARE{\r} OFF.
+Dialogue: 0,0:00:02.51,0:00:02.87,Legenda,,0,0,0,,FACTORY LIGHTS ARE {\c&H0000E5FF&\fscx110\fscy110}OFF.{\r}
+Dialogue: 0,0:00:02.87,0:00:03.23,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NOBODY'S{\r} INSIDE. AND THE
+Dialogue: 0,0:00:03.23,0:00:03.59,Legenda,,0,0,0,,NOBODY'S {\c&H0000E5FF&\fscx110\fscy110}INSIDE.{\r} AND THE
+Dialogue: 0,0:00:03.59,0:00:03.95,Legenda,,0,0,0,,NOBODY'S INSIDE. {\c&H0000E5FF&\fscx110\fscy110}AND{\r} THE
+Dialogue: 0,0:00:03.95,0:00:04.31,Legenda,,0,0,0,,NOBODY'S INSIDE. AND {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:00:04.31,0:00:04.66,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MACHINES{\r} ARE STILL CUTTING
+Dialogue: 0,0:00:04.66,0:00:05.02,Legenda,,0,0,0,,MACHINES {\c&H0000E5FF&\fscx110\fscy110}ARE{\r} STILL CUTTING
+Dialogue: 0,0:00:05.02,0:00:05.38,Legenda,,0,0,0,,MACHINES ARE {\c&H0000E5FF&\fscx110\fscy110}STILL{\r} CUTTING
+Dialogue: 0,0:00:05.38,0:00:05.74,Legenda,,0,0,0,,MACHINES ARE STILL {\c&H0000E5FF&\fscx110\fscy110}CUTTING{\r}
+Dialogue: 0,0:00:05.74,0:00:06.10,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}METAL.{\r}
+Dialogue: 0,0:00:06.10,0:00:06.46,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO,{\r} ARE THERE FACTORIES
+Dialogue: 0,0:00:06.46,0:00:06.82,Legenda,,0,0,0,,SO, {\c&H0000E5FF&\fscx110\fscy110}ARE{\r} THERE FACTORIES
+Dialogue: 0,0:00:06.82,0:00:07.18,Legenda,,0,0,0,,SO, ARE {\c&H0000E5FF&\fscx110\fscy110}THERE{\r} FACTORIES
+Dialogue: 0,0:00:07.18,0:00:07.54,Legenda,,0,0,0,,SO, ARE THERE {\c&H0000E5FF&\fscx110\fscy110}FACTORIES{\r}
+Dialogue: 0,0:00:07.54,0:00:07.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} AMERICA THAT RUN
+Dialogue: 0,0:00:07.90,0:00:08.26,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}AMERICA{\r} THAT RUN
+Dialogue: 0,0:00:08.26,0:00:08.62,Legenda,,0,0,0,,IN AMERICA {\c&H0000E5FF&\fscx110\fscy110}THAT{\r} RUN
+Dialogue: 0,0:00:08.62,0:00:08.98,Legenda,,0,0,0,,IN AMERICA THAT {\c&H0000E5FF&\fscx110\fscy110}RUN{\r}
+Dialogue: 0,0:00:08.98,0:00:09.34,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WITH{\r} NO PEOPLE AT
+Dialogue: 0,0:00:09.34,0:00:09.70,Legenda,,0,0,0,,WITH {\c&H0000E5FF&\fscx110\fscy110}NO{\r} PEOPLE AT
+Dialogue: 0,0:00:09.70,0:00:10.06,Legenda,,0,0,0,,WITH NO {\c&H0000E5FF&\fscx110\fscy110}PEOPLE{\r} AT
+Dialogue: 0,0:00:10.06,0:00:10.42,Legenda,,0,0,0,,WITH NO PEOPLE {\c&H0000E5FF&\fscx110\fscy110}AT{\r}
+Dialogue: 0,0:00:10.42,0:00:10.78,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ALL?{\r} MOSTLY MYTH.
+Dialogue: 0,0:00:10.78,0:00:11.14,Legenda,,0,0,0,,ALL? {\c&H0000E5FF&\fscx110\fscy110}MOSTLY{\r} MYTH.
+Dialogue: 0,0:00:11.14,0:00:11.50,Legenda,,0,0,0,,ALL? MOSTLY {\c&H0000E5FF&\fscx110\fscy110}MYTH.{\r}
+Dialogue: 0,0:00:11.50,0:00:11.86,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HERE'S{\r} WHAT'S REAL. IN
+Dialogue: 0,0:00:11.86,0:00:12.22,Legenda,,0,0,0,,HERE'S {\c&H0000E5FF&\fscx110\fscy110}WHAT'S{\r} REAL. IN
+Dialogue: 0,0:00:12.22,0:00:12.57,Legenda,,0,0,0,,HERE'S WHAT'S {\c&H0000E5FF&\fscx110\fscy110}REAL.{\r} IN
+Dialogue: 0,0:00:12.57,0:00:12.93,Legenda,,0,0,0,,HERE'S WHAT'S REAL. {\c&H0000E5FF&\fscx110\fscy110}IN{\r}
+Dialogue: 0,0:00:12.93,0:00:13.29,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}LOTS{\r} OF AMERICAN MACHINE
+Dialogue: 0,0:00:13.29,0:00:13.65,Legenda,,0,0,0,,LOTS {\c&H0000E5FF&\fscx110\fscy110}OF{\r} AMERICAN MACHINE
+Dialogue: 0,0:00:13.65,0:00:14.01,Legenda,,0,0,0,,LOTS OF {\c&H0000E5FF&\fscx110\fscy110}AMERICAN{\r} MACHINE
+Dialogue: 0,0:00:14.01,0:00:14.36,Legenda,,0,0,0,,LOTS OF AMERICAN {\c&H0000E5FF&\fscx110\fscy110}MACHINE{\r}
+Dialogue: 0,0:00:14.36,0:00:14.72,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SHOPS,{\r} WORKERS LOAD THE
+Dialogue: 0,0:00:14.72,0:00:15.08,Legenda,,0,0,0,,SHOPS, {\c&H0000E5FF&\fscx110\fscy110}WORKERS{\r} LOAD THE
+Dialogue: 0,0:00:15.08,0:00:15.44,Legenda,,0,0,0,,SHOPS, WORKERS {\c&H0000E5FF&\fscx110\fscy110}LOAD{\r} THE
+Dialogue: 0,0:00:15.44,0:00:15.80,Legenda,,0,0,0,,SHOPS, WORKERS LOAD {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:00:15.80,0:00:16.15,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}MACHINES{\r} BEFORE THE SHIFT
+Dialogue: 0,0:00:16.15,0:00:16.51,Legenda,,0,0,0,,MACHINES {\c&H0000E5FF&\fscx110\fscy110}BEFORE{\r} THE SHIFT
+Dialogue: 0,0:00:16.51,0:00:16.87,Legenda,,0,0,0,,MACHINES BEFORE {\c&H0000E5FF&\fscx110\fscy110}THE{\r} SHIFT
+Dialogue: 0,0:00:16.87,0:00:17.23,Legenda,,0,0,0,,MACHINES BEFORE THE {\c&H0000E5FF&\fscx110\fscy110}SHIFT{\r}
+Dialogue: 0,0:00:17.23,0:00:17.59,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ENDS.{\r} THEN EVERYONE GOES
+Dialogue: 0,0:00:17.59,0:00:17.95,Legenda,,0,0,0,,ENDS. {\c&H0000E5FF&\fscx110\fscy110}THEN{\r} EVERYONE GOES
+Dialogue: 0,0:00:17.95,0:00:18.30,Legenda,,0,0,0,,ENDS. THEN {\c&H0000E5FF&\fscx110\fscy110}EVERYONE{\r} GOES
+Dialogue: 0,0:00:18.30,0:00:18.66,Legenda,,0,0,0,,ENDS. THEN EVERYONE {\c&H0000E5FF&\fscx110\fscy110}GOES{\r}
+Dialogue: 0,0:00:18.66,0:00:19.02,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HOME,{\r} AND THE MACHINES
+Dialogue: 0,0:00:19.02,0:00:19.38,Legenda,,0,0,0,,HOME, {\c&H0000E5FF&\fscx110\fscy110}AND{\r} THE MACHINES
+Dialogue: 0,0:00:19.38,0:00:19.74,Legenda,,0,0,0,,HOME, AND {\c&H0000E5FF&\fscx110\fscy110}THE{\r} MACHINES
+Dialogue: 0,0:00:19.74,0:00:20.09,Legenda,,0,0,0,,HOME, AND THE {\c&H0000E5FF&\fscx110\fscy110}MACHINES{\r}
+Dialogue: 0,0:00:20.09,0:00:20.45,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}KEEP{\r} WORKING ALL NIGHT,
+Dialogue: 0,0:00:20.45,0:00:20.81,Legenda,,0,0,0,,KEEP {\c&H0000E5FF&\fscx110\fscy110}WORKING{\r} ALL NIGHT,
+Dialogue: 0,0:00:20.81,0:00:21.17,Legenda,,0,0,0,,KEEP WORKING {\c&H0000E5FF&\fscx110\fscy110}ALL{\r} NIGHT,
+Dialogue: 0,0:00:21.17,0:00:21.53,Legenda,,0,0,0,,KEEP WORKING ALL {\c&H0000E5FF&\fscx110\fscy110}NIGHT,{\r}
+Dialogue: 0,0:00:21.53,0:00:21.88,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IN{\r} THE DARK.
+Dialogue: 0,0:00:21.88,0:00:22.24,Legenda,,0,0,0,,IN {\c&H0000E5FF&\fscx110\fscy110}THE{\r} DARK.
+Dialogue: 0,0:00:22.24,0:00:22.60,Legenda,,0,0,0,,IN THE {\c&H0000E5FF&\fscx110\fscy110}DARK.{\r}
+Dialogue: 0,0:00:22.60,0:00:22.96,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IT'S{\r} CALLED LIGHTS-OUT PRODUCTION.
+Dialogue: 0,0:00:22.96,0:00:23.31,Legenda,,0,0,0,,IT'S {\c&H0000E5FF&\fscx110\fscy110}CALLED{\r} LIGHTS-OUT PRODUCTION.
+Dialogue: 0,0:00:23.31,0:00:23.67,Legenda,,0,0,0,,IT'S CALLED {\c&H0000E5FF&\fscx110\fscy110}LIGHTS-OUT{\r} PRODUCTION.
+Dialogue: 0,0:00:23.67,0:00:24.02,Legenda,,0,0,0,,IT'S CALLED LIGHTS-OUT {\c&H0000E5FF&\fscx110\fscy110}PRODUCTION.{\r}
+Dialogue: 0,0:00:24.02,0:00:24.38,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ROBOTS{\r} DON'T NEED TO
+Dialogue: 0,0:00:24.38,0:00:24.73,Legenda,,0,0,0,,ROBOTS {\c&H0000E5FF&\fscx110\fscy110}DON'T{\r} NEED TO
+Dialogue: 0,0:00:24.73,0:00:25.09,Legenda,,0,0,0,,ROBOTS DON'T {\c&H0000E5FF&\fscx110\fscy110}NEED{\r} TO
+Dialogue: 0,0:00:25.09,0:00:25.44,Legenda,,0,0,0,,ROBOTS DON'T NEED {\c&H0000E5FF&\fscx110\fscy110}TO{\r}
+Dialogue: 0,0:00:25.44,0:00:25.80,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SEE.{\r}
+Dialogue: 0,0:00:25.80,0:00:26.16,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}BUT{\r} A BIG FACTORY
+Dialogue: 0,0:00:26.16,0:00:26.52,Legenda,,0,0,0,,BUT {\c&H0000E5FF&\fscx110\fscy110}A{\r} BIG FACTORY
+Dialogue: 0,0:00:26.52,0:00:26.88,Legenda,,0,0,0,,BUT A {\c&H0000E5FF&\fscx110\fscy110}BIG{\r} FACTORY
+Dialogue: 0,0:00:26.88,0:00:27.24,Legenda,,0,0,0,,BUT A BIG {\c&H0000E5FF&\fscx110\fscy110}FACTORY{\r}
+Dialogue: 0,0:00:27.24,0:00:27.59,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WITH{\r} NO HUMANS AT
+Dialogue: 0,0:00:27.59,0:00:27.95,Legenda,,0,0,0,,WITH {\c&H0000E5FF&\fscx110\fscy110}NO{\r} HUMANS AT
+Dialogue: 0,0:00:27.95,0:00:28.31,Legenda,,0,0,0,,WITH NO {\c&H0000E5FF&\fscx110\fscy110}HUMANS{\r} AT
+Dialogue: 0,0:00:28.31,0:00:28.67,Legenda,,0,0,0,,WITH NO HUMANS {\c&H0000E5FF&\fscx110\fscy110}AT{\r}
+Dialogue: 0,0:00:28.67,0:00:29.03,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ALL?{\r} EXPERTS SAY AMERICA
+Dialogue: 0,0:00:29.03,0:00:29.39,Legenda,,0,0,0,,ALL? {\c&H0000E5FF&\fscx110\fscy110}EXPERTS{\r} SAY AMERICA
+Dialogue: 0,0:00:29.39,0:00:29.75,Legenda,,0,0,0,,ALL? EXPERTS {\c&H0000E5FF&\fscx110\fscy110}SAY{\r} AMERICA
+Dialogue: 0,0:00:29.75,0:00:30.11,Legenda,,0,0,0,,ALL? EXPERTS SAY {\c&H0000E5FF&\fscx110\fscy110}AMERICA{\r}
+Dialogue: 0,0:00:30.11,0:00:30.46,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DOESN'T{\r} REALLY HAVE ONE
+Dialogue: 0,0:00:30.46,0:00:30.82,Legenda,,0,0,0,,DOESN'T {\c&H0000E5FF&\fscx110\fscy110}REALLY{\r} HAVE ONE
+Dialogue: 0,0:00:30.82,0:00:31.18,Legenda,,0,0,0,,DOESN'T REALLY {\c&H0000E5FF&\fscx110\fscy110}HAVE{\r} ONE
+Dialogue: 0,0:00:31.18,0:00:31.54,Legenda,,0,0,0,,DOESN'T REALLY HAVE {\c&H0000E5FF&\fscx110\fscy110}ONE{\r}
+Dialogue: 0,0:00:31.54,0:00:31.90,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}YET.{\r}
+Dialogue: 0,0:00:31.90,0:00:32.26,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WHY{\r} NOT? MOST AMERICAN
+Dialogue: 0,0:00:32.26,0:00:32.61,Legenda,,0,0,0,,WHY {\c&H0000E5FF&\fscx110\fscy110}NOT?{\r} MOST AMERICAN
+Dialogue: 0,0:00:32.61,0:00:32.97,Legenda,,0,0,0,,WHY NOT? {\c&H0000E5FF&\fscx110\fscy110}MOST{\r} AMERICAN
+Dialogue: 0,0:00:32.97,0:00:33.33,Legenda,,0,0,0,,WHY NOT? MOST {\c&H0000E5FF&\fscx110\fscy110}AMERICAN{\r}
+Dialogue: 0,0:00:33.33,0:00:33.69,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PLANTS{\r} ARE OLDER BUILDINGS
+Dialogue: 0,0:00:33.69,0:00:34.04,Legenda,,0,0,0,,PLANTS {\c&H0000E5FF&\fscx110\fscy110}ARE{\r} OLDER BUILDINGS
+Dialogue: 0,0:00:34.04,0:00:34.40,Legenda,,0,0,0,,PLANTS ARE {\c&H0000E5FF&\fscx110\fscy110}OLDER{\r} BUILDINGS
+Dialogue: 0,0:00:34.40,0:00:34.76,Legenda,,0,0,0,,PLANTS ARE OLDER {\c&H0000E5FF&\fscx110\fscy110}BUILDINGS{\r}
+Dialogue: 0,0:00:34.76,0:00:35.11,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DESIGNED{\r} FOR PEOPLE. AND
+Dialogue: 0,0:00:35.11,0:00:35.47,Legenda,,0,0,0,,DESIGNED {\c&H0000E5FF&\fscx110\fscy110}FOR{\r} PEOPLE. AND
+Dialogue: 0,0:00:35.47,0:00:35.83,Legenda,,0,0,0,,DESIGNED FOR {\c&H0000E5FF&\fscx110\fscy110}PEOPLE.{\r} AND
+Dialogue: 0,0:00:35.83,0:00:36.19,Legenda,,0,0,0,,DESIGNED FOR PEOPLE. {\c&H0000E5FF&\fscx110\fscy110}AND{\r}
+Dialogue: 0,0:00:36.19,0:00:36.54,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WHEN{\r} THE PRODUCT CHANGES,
+Dialogue: 0,0:00:36.54,0:00:36.90,Legenda,,0,0,0,,WHEN {\c&H0000E5FF&\fscx110\fscy110}THE{\r} PRODUCT CHANGES,
+Dialogue: 0,0:00:36.90,0:00:37.26,Legenda,,0,0,0,,WHEN THE {\c&H0000E5FF&\fscx110\fscy110}PRODUCT{\r} CHANGES,
+Dialogue: 0,0:00:37.26,0:00:37.61,Legenda,,0,0,0,,WHEN THE PRODUCT {\c&H0000E5FF&\fscx110\fscy110}CHANGES,{\r}
+Dialogue: 0,0:00:37.61,0:00:37.97,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}OR{\r} A MACHINE JAMS,
+Dialogue: 0,0:00:37.97,0:00:38.33,Legenda,,0,0,0,,OR {\c&H0000E5FF&\fscx110\fscy110}A{\r} MACHINE JAMS,
+Dialogue: 0,0:00:38.33,0:00:38.69,Legenda,,0,0,0,,OR A {\c&H0000E5FF&\fscx110\fscy110}MACHINE{\r} JAMS,
+Dialogue: 0,0:00:38.69,0:00:39.04,Legenda,,0,0,0,,OR A MACHINE {\c&H0000E5FF&\fscx110\fscy110}JAMS,{\r}
+Dialogue: 0,0:00:39.04,0:00:39.40,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}YOU{\r} STILL NEED A
+Dialogue: 0,0:00:39.40,0:00:39.76,Legenda,,0,0,0,,YOU {\c&H0000E5FF&\fscx110\fscy110}STILL{\r} NEED A
+Dialogue: 0,0:00:39.76,0:00:40.11,Legenda,,0,0,0,,YOU STILL {\c&H0000E5FF&\fscx110\fscy110}NEED{\r} A
+Dialogue: 0,0:00:40.11,0:00:40.47,Legenda,,0,0,0,,YOU STILL NEED {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:00:40.47,0:00:40.83,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}PERSON{\r} TO FIX IT.
+Dialogue: 0,0:00:40.83,0:00:41.19,Legenda,,0,0,0,,PERSON {\c&H0000E5FF&\fscx110\fscy110}TO{\r} FIX IT.
+Dialogue: 0,0:00:41.19,0:00:41.54,Legenda,,0,0,0,,PERSON TO {\c&H0000E5FF&\fscx110\fscy110}FIX{\r} IT.
+Dialogue: 0,0:00:41.54,0:00:41.90,Legenda,,0,0,0,,PERSON TO FIX {\c&H0000E5FF&\fscx110\fscy110}IT.{\r}
+Dialogue: 0,0:00:41.90,0:00:42.26,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ABROAD,{\r} IT'S A DIFFERENT
+Dialogue: 0,0:00:42.26,0:00:42.61,Legenda,,0,0,0,,ABROAD, {\c&H0000E5FF&\fscx110\fscy110}IT'S{\r} A DIFFERENT
+Dialogue: 0,0:00:42.61,0:00:42.97,Legenda,,0,0,0,,ABROAD, IT'S {\c&H0000E5FF&\fscx110\fscy110}A{\r} DIFFERENT
+Dialogue: 0,0:00:42.97,0:00:43.33,Legenda,,0,0,0,,ABROAD, IT'S A {\c&H0000E5FF&\fscx110\fscy110}DIFFERENT{\r}
+Dialogue: 0,0:00:43.33,0:00:43.69,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}STORY.{\r} IN JAPAN, ROBOTS
+Dialogue: 0,0:00:43.69,0:00:44.04,Legenda,,0,0,0,,STORY. {\c&H0000E5FF&\fscx110\fscy110}IN{\r} JAPAN, ROBOTS
+Dialogue: 0,0:00:44.04,0:00:44.40,Legenda,,0,0,0,,STORY. IN {\c&H0000E5FF&\fscx110\fscy110}JAPAN,{\r} ROBOTS
+Dialogue: 0,0:00:44.40,0:00:44.76,Legenda,,0,0,0,,STORY. IN JAPAN, {\c&H0000E5FF&\fscx110\fscy110}ROBOTS{\r}
+Dialogue: 0,0:00:44.76,0:00:45.12,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}HAVE{\r} BEEN BUILDING OTHER
+Dialogue: 0,0:00:45.12,0:00:45.47,Legenda,,0,0,0,,HAVE {\c&H0000E5FF&\fscx110\fscy110}BEEN{\r} BUILDING OTHER
+Dialogue: 0,0:00:45.47,0:00:45.83,Legenda,,0,0,0,,HAVE BEEN {\c&H0000E5FF&\fscx110\fscy110}BUILDING{\r} OTHER
+Dialogue: 0,0:00:45.83,0:00:46.19,Legenda,,0,0,0,,HAVE BEEN BUILDING {\c&H0000E5FF&\fscx110\fscy110}OTHER{\r}
+Dialogue: 0,0:00:46.19,0:00:46.55,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ROBOTS{\r} FOR OVER TWENTY
+Dialogue: 0,0:00:46.55,0:00:46.90,Legenda,,0,0,0,,ROBOTS {\c&H0000E5FF&\fscx110\fscy110}FOR{\r} OVER TWENTY
+Dialogue: 0,0:00:46.90,0:00:47.26,Legenda,,0,0,0,,ROBOTS FOR {\c&H0000E5FF&\fscx110\fscy110}OVER{\r} TWENTY
+Dialogue: 0,0:00:47.26,0:00:47.62,Legenda,,0,0,0,,ROBOTS FOR OVER {\c&H0000E5FF&\fscx110\fscy110}TWENTY{\r}
+Dialogue: 0,0:00:47.62,0:00:47.98,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}YEARS,{\r} REPORTEDLY RUNNING FOR
+Dialogue: 0,0:00:47.98,0:00:48.33,Legenda,,0,0,0,,YEARS, {\c&H0000E5FF&\fscx110\fscy110}REPORTEDLY{\r} RUNNING FOR
+Dialogue: 0,0:00:48.33,0:00:48.69,Legenda,,0,0,0,,YEARS, REPORTEDLY {\c&H0000E5FF&\fscx110\fscy110}RUNNING{\r} FOR
+Dialogue: 0,0:00:48.69,0:00:49.05,Legenda,,0,0,0,,YEARS, REPORTEDLY RUNNING {\c&H0000E5FF&\fscx110\fscy110}FOR{\r}
+Dialogue: 0,0:00:49.05,0:00:49.41,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}UP{\r} TO A MONTH
+Dialogue: 0,0:00:49.41,0:00:49.76,Legenda,,0,0,0,,UP {\c&H0000E5FF&\fscx110\fscy110}TO{\r} A MONTH
+Dialogue: 0,0:00:49.76,0:00:50.12,Legenda,,0,0,0,,UP TO {\c&H0000E5FF&\fscx110\fscy110}A{\r} MONTH
+Dialogue: 0,0:00:50.12,0:00:50.48,Legenda,,0,0,0,,UP TO A {\c&H0000E5FF&\fscx110\fscy110}MONTH{\r}
+Dialogue: 0,0:00:50.48,0:00:50.84,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WITHOUT{\r} SUPERVISION. IN CHINA,
+Dialogue: 0,0:00:50.84,0:00:51.19,Legenda,,0,0,0,,WITHOUT {\c&H0000E5FF&\fscx110\fscy110}SUPERVISION.{\r} IN CHINA,
+Dialogue: 0,0:00:51.19,0:00:51.55,Legenda,,0,0,0,,WITHOUT SUPERVISION. {\c&H0000E5FF&\fscx110\fscy110}IN{\r} CHINA,
+Dialogue: 0,0:00:51.55,0:00:51.91,Legenda,,0,0,0,,WITHOUT SUPERVISION. IN {\c&H0000E5FF&\fscx110\fscy110}CHINA,{\r}
+Dialogue: 0,0:00:51.91,0:00:52.27,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} PHONE FACTORY RUNS
+Dialogue: 0,0:00:52.27,0:00:52.62,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}PHONE{\r} FACTORY RUNS
+Dialogue: 0,0:00:52.62,0:00:52.98,Legenda,,0,0,0,,A PHONE {\c&H0000E5FF&\fscx110\fscy110}FACTORY{\r} RUNS
+Dialogue: 0,0:00:52.98,0:00:53.34,Legenda,,0,0,0,,A PHONE FACTORY {\c&H0000E5FF&\fscx110\fscy110}RUNS{\r}
+Dialogue: 0,0:00:53.34,0:00:53.70,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}AROUND{\r} THE CLOCK, FINISHING
+Dialogue: 0,0:00:53.70,0:00:54.05,Legenda,,0,0,0,,AROUND {\c&H0000E5FF&\fscx110\fscy110}THE{\r} CLOCK, FINISHING
+Dialogue: 0,0:00:54.05,0:00:54.41,Legenda,,0,0,0,,AROUND THE {\c&H0000E5FF&\fscx110\fscy110}CLOCK,{\r} FINISHING
+Dialogue: 0,0:00:54.41,0:00:54.77,Legenda,,0,0,0,,AROUND THE CLOCK, {\c&H0000E5FF&\fscx110\fscy110}FINISHING{\r}
+Dialogue: 0,0:00:54.77,0:00:55.13,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}A{\r} PHONE EVERY FEW
+Dialogue: 0,0:00:55.13,0:00:55.48,Legenda,,0,0,0,,A {\c&H0000E5FF&\fscx110\fscy110}PHONE{\r} EVERY FEW
+Dialogue: 0,0:00:55.48,0:00:55.84,Legenda,,0,0,0,,A PHONE {\c&H0000E5FF&\fscx110\fscy110}EVERY{\r} FEW
+Dialogue: 0,0:00:55.84,0:00:56.20,Legenda,,0,0,0,,A PHONE EVERY {\c&H0000E5FF&\fscx110\fscy110}FEW{\r}
+Dialogue: 0,0:00:56.20,0:00:56.56,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SECONDS,{\r} WITH NO WORKERS
+Dialogue: 0,0:00:56.56,0:00:56.91,Legenda,,0,0,0,,SECONDS, {\c&H0000E5FF&\fscx110\fscy110}WITH{\r} NO WORKERS
+Dialogue: 0,0:00:56.91,0:00:57.27,Legenda,,0,0,0,,SECONDS, WITH {\c&H0000E5FF&\fscx110\fscy110}NO{\r} WORKERS
+Dialogue: 0,0:00:57.27,0:00:57.63,Legenda,,0,0,0,,SECONDS, WITH NO {\c&H0000E5FF&\fscx110\fscy110}WORKERS{\r}
+Dialogue: 0,0:00:57.63,0:00:57.99,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}ON{\r} THE FLOOR.
+Dialogue: 0,0:00:57.99,0:00:58.34,Legenda,,0,0,0,,ON {\c&H0000E5FF&\fscx110\fscy110}THE{\r} FLOOR.
+Dialogue: 0,0:00:58.34,0:00:58.70,Legenda,,0,0,0,,ON THE {\c&H0000E5FF&\fscx110\fscy110}FLOOR.{\r}
+Dialogue: 0,0:00:58.70,0:00:59.06,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}SO{\r} AMERICA ISN'T DARK.
+Dialogue: 0,0:00:59.06,0:00:59.42,Legenda,,0,0,0,,SO {\c&H0000E5FF&\fscx110\fscy110}AMERICA{\r} ISN'T DARK.
+Dialogue: 0,0:00:59.42,0:00:59.78,Legenda,,0,0,0,,SO AMERICA {\c&H0000E5FF&\fscx110\fscy110}ISN'T{\r} DARK.
+Dialogue: 0,0:00:59.78,0:01:00.13,Legenda,,0,0,0,,SO AMERICA ISN'T {\c&H0000E5FF&\fscx110\fscy110}DARK.{\r}
+Dialogue: 0,0:01:00.13,0:01:00.49,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}IT'S{\r} GRAY: ROBOTS AT
+Dialogue: 0,0:01:00.49,0:01:00.85,Legenda,,0,0,0,,IT'S {\c&H0000E5FF&\fscx110\fscy110}GRAY:{\r} ROBOTS AT
+Dialogue: 0,0:01:00.85,0:01:01.21,Legenda,,0,0,0,,IT'S GRAY: {\c&H0000E5FF&\fscx110\fscy110}ROBOTS{\r} AT
+Dialogue: 0,0:01:01.21,0:01:01.57,Legenda,,0,0,0,,IT'S GRAY: ROBOTS {\c&H0000E5FF&\fscx110\fscy110}AT{\r}
+Dialogue: 0,0:01:01.57,0:01:01.92,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}NIGHT,{\r} PEOPLE BY DAY.
+Dialogue: 0,0:01:01.92,0:01:02.28,Legenda,,0,0,0,,NIGHT, {\c&H0000E5FF&\fscx110\fscy110}PEOPLE{\r} BY DAY.
+Dialogue: 0,0:01:02.28,0:01:02.64,Legenda,,0,0,0,,NIGHT, PEOPLE {\c&H0000E5FF&\fscx110\fscy110}BY{\r} DAY.
+Dialogue: 0,0:01:02.64,0:01:03.00,Legenda,,0,0,0,,NIGHT, PEOPLE BY {\c&H0000E5FF&\fscx110\fscy110}DAY.{\r}
+Dialogue: 0,0:01:03.00,0:01:03.35,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}WOULD{\r} YOU TAKE THE
+Dialogue: 0,0:01:03.35,0:01:03.71,Legenda,,0,0,0,,WOULD {\c&H0000E5FF&\fscx110\fscy110}YOU{\r} TAKE THE
+Dialogue: 0,0:01:03.71,0:01:04.06,Legenda,,0,0,0,,WOULD YOU {\c&H0000E5FF&\fscx110\fscy110}TAKE{\r} THE
+Dialogue: 0,0:01:04.06,0:01:04.42,Legenda,,0,0,0,,WOULD YOU TAKE {\c&H0000E5FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:01:04.42,0:01:04.77,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}DAY{\r} SHIFT IN A
+Dialogue: 0,0:01:04.77,0:01:05.13,Legenda,,0,0,0,,DAY {\c&H0000E5FF&\fscx110\fscy110}SHIFT{\r} IN A
+Dialogue: 0,0:01:05.13,0:01:05.48,Legenda,,0,0,0,,DAY SHIFT {\c&H0000E5FF&\fscx110\fscy110}IN{\r} A
+Dialogue: 0,0:01:05.48,0:01:05.84,Legenda,,0,0,0,,DAY SHIFT IN {\c&H0000E5FF&\fscx110\fscy110}A{\r}
+Dialogue: 0,0:01:05.84,0:01:06.19,Legenda,,0,0,0,,{\c&H0000E5FF&\fscx110\fscy110}FACTORY{\r} LIKE THAT?
+Dialogue: 0,0:01:06.19,0:01:06.55,Legenda,,0,0,0,,FACTORY {\c&H0000E5FF&\fscx110\fscy110}LIKE{\r} THAT?
+Dialogue: 0,0:01:06.55,0:01:06.90,Legenda,,0,0,0,,FACTORY LIKE {\c&H0000E5FF&\fscx110\fscy110}THAT?{\r}
